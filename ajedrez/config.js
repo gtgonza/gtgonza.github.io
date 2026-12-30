@@ -1,7 +1,8 @@
 /** Números del plan Woodpecker. Cámbialos aquí y el calendario se recalcula. */
 export const CONFIG = {
   storageKey: 'woodpecker-tactics-v1',
-  defaultStartDate: '2026-12-31',
+  defaultStartDate: '2026-12-30',
+  previousDefaultStartDate: '2026-12-31',
   restDaysBetweenCycles: 1,
   targetPuzzleCount: 300,
   cycles: [

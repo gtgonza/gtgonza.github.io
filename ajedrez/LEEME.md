@@ -4,7 +4,7 @@ Entrenador estático para GitHub Pages. Reemplaza la app anterior de `/ajedrez/`
 
 Resuelves un set fijo de puzles de la [base abierta de Lichess](https://database.lichess.org/#puzzles) (CC0) y lo repites en ciclos cada vez más cortos, con un día de descanso entre ciclos.
 
-El plan parte, por defecto, el 31 de diciembre de 2026. Puedes cambiar la fecha en Ajustes.
+El plan parte, por defecto, el 30 de diciembre de 2026. Puedes cambiar la fecha en Ajustes.
 
 ## Cómo entrenar
 

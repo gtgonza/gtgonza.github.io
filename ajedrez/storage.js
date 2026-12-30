@@ -4,9 +4,21 @@ function emptyProgress(startDate = CONFIG.defaultStartDate) {
   return {
     version: 1,
     startDate,
+    startDateCustom: false,
     cycles: {},
     updatedAt: new Date().toISOString(),
   };
+}
+
+/** Si el navegador guardó el default anterior y nadie cambió la fecha, pasa al default nuevo. */
+export function migrateStartDate(progress) {
+  if (!progress || progress.startDateCustom) return progress;
+  if (!progress.startDate || progress.startDate === CONFIG.previousDefaultStartDate) {
+    progress.startDate = CONFIG.defaultStartDate;
+  } else if (progress.startDate !== CONFIG.defaultStartDate) {
+    progress.startDateCustom = true;
+  }
+  return progress;
 }
 
 function clone(value) {
@@ -20,7 +32,10 @@ export function loadProgress() {
     const data = JSON.parse(raw);
     if (!data || data.version !== 1) return emptyProgress();
     data.cycles ||= {};
-    data.startDate ||= CONFIG.defaultStartDate;
+    const before = data.startDate;
+    const customBefore = data.startDateCustom;
+    migrateStartDate(data);
+    if (data.startDate !== before || data.startDateCustom !== customBefore) saveProgress(data);
     return data;
   } catch {
     return emptyProgress();
@@ -132,6 +147,7 @@ export function importProgress(text) {
   if (!progress || typeof progress !== 'object') throw new Error('El archivo no tiene progreso válido.');
   if (!progress.cycles || typeof progress.cycles !== 'object') throw new Error('Faltan los ciclos en el respaldo.');
   progress.version = 1;
+  migrateStartDate(progress);
   progress.startDate ||= CONFIG.defaultStartDate;
   return progress;
 }
