@@ -3,6 +3,7 @@ import { Chess } from './vendor/chess.js';
 import { PuzzleSession, validatePuzzleLine } from './puzzle-engine.js';
 import { buildSchedule } from './plan.js';
 import { CONFIG } from './config.js';
+import { migrateStartDate } from './storage.js';
 
 const data = JSON.parse(readFileSync(new URL('./puzzles.json', import.meta.url)));
 const puzzles = data.puzzles;
@@ -70,10 +71,22 @@ const trainDays = schedule.days.filter((d) => d.type === 'train');
 const restDays = schedule.days.filter((d) => d.type === 'rest');
 if (trainDays.length !== 41) throw new Error('Días de entrenamiento: ' + trainDays.length);
 if (restDays.length !== 5) throw new Error('Días de descanso: ' + restDays.length);
-if (schedule.startDate !== '2026-12-31') throw new Error('Fecha de inicio');
+if (schedule.startDate !== '2026-12-30') throw new Error('Fecha de inicio');
+if (schedule.endDate !== '2027-02-13') throw new Error('Fecha de término: ' + schedule.endDate);
+if (schedule.byDate['2026-12-30']?.cycle !== 1) throw new Error('El 30 de diciembre debe ser el primer día');
+if (schedule.byDate['2026-12-31']?.type !== 'train') throw new Error('El 31 de diciembre debe seguir en el ciclo 1');
 const cycle1 = trainDays.filter((d) => d.cycle === 1);
 if (cycle1.reduce((n, d) => n + d.puzzleCount, 0) !== puzzles.length) {
   throw new Error('El ciclo 1 no cubre el set completo');
+}
+
+{
+  const untouched = migrateStartDate({ startDate: '2026-12-31', cycles: {} });
+  if (untouched.startDate !== '2026-12-30') throw new Error('El default anterior debía migrar');
+  const custom = migrateStartDate({ startDate: '2026-12-31', startDateCustom: true, cycles: {} });
+  if (custom.startDate !== '2026-12-31') throw new Error('Una fecha elegida en Ajustes no debe cambiar');
+  const other = migrateStartDate({ startDate: '2027-01-05', cycles: {} });
+  if (other.startDate !== '2027-01-05' || !other.startDateCustom) throw new Error('Una fecha distinta al default anterior debe conservarse');
 }
 
 console.log(`OK ${puzzles.length} puzles, líneas legales, checker, mates alternativos=${mateAlts}, calendario ${schedule.startDate} → ${schedule.endDate}`);

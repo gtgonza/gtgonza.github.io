@@ -475,6 +475,7 @@ function bind() {
     const value = $('startDate').value;
     if (!value) return;
     progress.startDate = value;
+    progress.startDateCustom = true;
     saveProgress(progress);
     rebuildSchedule();
     viewMonth = parseISODate(value);
