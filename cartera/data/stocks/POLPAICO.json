@@ -12010,8 +12010,10 @@
           {
             "date": "2010-05-18",
             "amount": 94.590385,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12024,8 +12026,10 @@
           {
             "date": "2011-05-16",
             "amount": 9.459038,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12038,8 +12042,10 @@
           {
             "date": "2013-04-30",
             "amount": 32.160732,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12052,8 +12058,10 @@
           {
             "date": "2014-04-23",
             "amount": 291.33838,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12066,20 +12074,26 @@
           {
             "date": "2015-04-27",
             "amount": 66.21327,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2015-08-10",
             "amount": 76.96241,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2015-10-26",
             "amount": 76.96242,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12092,8 +12106,10 @@
           {
             "date": "2016-04-25",
             "amount": 61.618515,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12106,8 +12122,10 @@
           {
             "date": "2017-04-26",
             "amount": 60.22764,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12120,8 +12138,10 @@
           {
             "date": "2020-04-23",
             "amount": 305.34647,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12134,8 +12154,10 @@
           {
             "date": "2022-10-21",
             "amount": 334.53226,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12148,8 +12170,10 @@
           {
             "date": "2023-05-15",
             "amount": 145.32516,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12162,8 +12186,15 @@
           {
             "date": "2025-05-19",
             "amount": 3.022625,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2025-05-23",
+            "cmf_type": "2",
+            "number": "110"
           }
         ]
       },
@@ -12176,8 +12207,15 @@
           {
             "date": "2026-05-11",
             "amount": 45.49,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2026-05-15",
+            "cmf_type": "2",
+            "number": "111"
           }
         ]
       }
@@ -12185,6 +12223,16 @@
     "flagged": [],
     "n_payments": 14,
     "normalized": {
+      "dps": 24.256312,
+      "last_year": 2026,
+      "last_ordinary": 45.49,
+      "median_3y": 24.256312,
+      "years_used": [
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 24.256312,
       "last_year": 2026,
       "last_ordinary": 45.49,
@@ -13238,7 +13286,7 @@
   "metrics": {
     "price": 7661.0,
     "price_date": "2026-12-29",
-    "shares": 37228486.0,
+    "shares": null,
     "currency_eeff": "CLP",
     "fx_used": null,
     "revenue": 380981208000.0,
@@ -13250,18 +13298,18 @@
     "cash": 3373631000.0,
     "net_debt": 91847490000.0,
     "net_debt_ebitda": 2.467,
-    "eps": 151.6421323177096,
-    "bvps": 5617.636666718061,
-    "pe": 50.5203,
-    "pb": 1.3637,
-    "ev_ebitda": 10.1275,
-    "market_cap": 285207431246.0,
+    "eps": null,
+    "bvps": null,
+    "pe": null,
+    "pb": null,
+    "ev_ebitda": null,
+    "market_cap": null,
     "roe": 0.026994,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 24.256312,
     "yield_norm": 0.003166,
-    "payout": 0.019933,
-    "fcf_cover": 0.0776,
+    "payout": null,
+    "fcf_cover": null,
     "fcf_positive_years": 4,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -13373,7 +13421,9 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "fail",
-        "detail": "El flujo libre cubre 0.08 veces el dividendo; se pide al menos 1.2x."
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
       },
       {
         "name": "ROE",
@@ -13385,7 +13435,9 @@
         "name": "Payout",
         "group": "quality",
         "status": "fail",
-        "detail": "Payout de 2%: se busca un rango 40–80%."
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13403,7 +13455,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 50.5x: el máximo de referencia es 12x."
+        "detail": "Falta P/U o la utilidad no es positiva."
       },
       {
         "name": "Precio máximo",
@@ -13414,19 +13466,22 @@
     ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 2.47x: el máximo es 2.0x.",
-      "El flujo libre cubre 0.08 veces el dividendo; se pide al menos 1.2x.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 2.7%: el mínimo es 15%.",
-      "Payout de 2%: se busca un rango 40–80%.",
+      "Falta payout; no se imputa un valor.",
       "El dividendo real (ajustado por UF) cayó -7.3% anual entre 2016 y 2026.",
       "Rentabilidad normalizada de 0.3%: el mínimo de precio es 6%.",
-      "P/U de 50.5x: el máximo de referencia es 12x.",
+      "Falta P/U o la utilidad no es positiva.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Flujo libre positivo en 4 de los últimos 5 años."
     ],
     "reasons_casi": [],
-    "missing": [],
+    "missing": [
+      "cobertura del dividendo con flujo libre",
+      "payout"
+    ],
     "sentence": "Polpaico no calza hoy: Deuda neta / EBITDA de 2.47x: el máximo es 2.0x."
   },
   "note": {
@@ -13444,5 +13499,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-11",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

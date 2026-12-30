@@ -12013,8 +12013,10 @@
           {
             "date": "2019-05-10",
             "amount": 2.462352,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12027,8 +12029,10 @@
           {
             "date": "2020-05-08",
             "amount": 2.529041,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12041,8 +12045,10 @@
           {
             "date": "2022-05-05",
             "amount": 2.47056,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12055,8 +12061,10 @@
           {
             "date": "2023-05-05",
             "amount": 4.926755,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12069,8 +12077,10 @@
           {
             "date": "2024-05-03",
             "amount": 1.165513,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12083,8 +12093,10 @@
           {
             "date": "2025-05-05",
             "amount": 2.590599,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12097,8 +12109,10 @@
           {
             "date": "2026-05-11",
             "amount": 2.652034,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
@@ -12106,6 +12120,17 @@
     "flagged": [],
     "n_payments": 7,
     "normalized": {
+      "dps": 2.590599,
+      "last_year": 2026,
+      "last_ordinary": 2.652034,
+      "median_3y": 2.590599,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 2.590599,
       "last_year": 2026,
       "last_ordinary": 2.652034,
@@ -13366,5 +13391,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-11",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

@@ -6673,8 +6673,10 @@
           {
             "date": "2018-05-17",
             "amount": 46.10248,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6687,8 +6689,10 @@
           {
             "date": "2019-05-08",
             "amount": 326.78198,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6701,8 +6705,10 @@
           {
             "date": "2020-05-07",
             "amount": 231.64813,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6715,8 +6721,10 @@
           {
             "date": "2023-05-03",
             "amount": 335.52362,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6729,8 +6737,10 @@
           {
             "date": "2025-04-30",
             "amount": 39.538067,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6743,8 +6753,10 @@
           {
             "date": "2026-05-07",
             "amount": 152.21817,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
@@ -6752,6 +6764,16 @@
     "flagged": [],
     "n_payments": 6,
     "normalized": {
+      "dps": 95.878118,
+      "last_year": 2026,
+      "last_ordinary": 152.21817,
+      "median_3y": 95.878118,
+      "years_used": [
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 95.878118,
       "last_year": 2026,
       "last_ordinary": 152.21817,
@@ -7731,5 +7753,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-07",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

@@ -12005,6 +12005,26 @@
   "dividends": {
     "annual": [
       {
+        "year": 2010,
+        "dps_total": 0.38,
+        "dps_ordinary": 0.38,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2010-05-25",
+            "amount": 0.38,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "23"
+          }
+        ]
+      },
+      {
         "year": 2011,
         "dps_total": 3.2,
         "dps_ordinary": 3.2,
@@ -12013,8 +12033,10 @@
           {
             "date": "2011-05-13",
             "amount": 3.2,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12027,8 +12049,10 @@
           {
             "date": "2012-05-07",
             "amount": 3.9,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12041,8 +12065,15 @@
           {
             "date": "2013-05-03",
             "amount": 3.0,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2013-05-08",
+            "cmf_type": "2",
+            "number": "26"
           }
         ]
       },
@@ -12055,8 +12086,15 @@
           {
             "date": "2014-05-19",
             "amount": 3.1,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2014-05-23",
+            "cmf_type": "2",
+            "number": "27"
           }
         ]
       },
@@ -12069,8 +12107,15 @@
           {
             "date": "2015-05-15",
             "amount": 7.5,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2015-05-20",
+            "cmf_type": "2",
+            "number": "28"
           }
         ]
       },
@@ -12083,8 +12128,15 @@
           {
             "date": "2016-05-13",
             "amount": 9.0,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2016-05-18",
+            "cmf_type": "2",
+            "number": "29"
           }
         ]
       },
@@ -12097,8 +12149,15 @@
           {
             "date": "2017-05-05",
             "amount": 11.6,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2017-05-10",
+            "cmf_type": "2",
+            "number": "30"
           }
         ]
       },
@@ -12111,8 +12170,15 @@
           {
             "date": "2018-04-30",
             "amount": 14.5,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2018-05-08",
+            "cmf_type": "2",
+            "number": "31"
           }
         ]
       },
@@ -12125,8 +12191,15 @@
           {
             "date": "2019-05-10",
             "amount": 12.8,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2019-05-15",
+            "cmf_type": "2",
+            "number": "32"
           }
         ]
       },
@@ -12139,8 +12212,15 @@
           {
             "date": "2020-05-11",
             "amount": 5.75,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2020-05-15",
+            "cmf_type": "2",
+            "number": "33"
           }
         ]
       },
@@ -12153,8 +12233,15 @@
           {
             "date": "2021-05-10",
             "amount": 3.1588,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2021-05-13",
+            "cmf_type": "2",
+            "number": "31"
           }
         ]
       },
@@ -12167,8 +12254,15 @@
           {
             "date": "2022-05-06",
             "amount": 13.5,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2022-05-11",
+            "cmf_type": "2",
+            "number": "35"
           }
         ]
       },
@@ -12181,15 +12275,33 @@
           {
             "date": "2023-05-05",
             "amount": 1.56605,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2023-05-10",
+            "cmf_type": "2",
+            "number": "36"
           }
         ]
       }
     ],
     "flagged": [],
-    "n_payments": 13,
+    "n_payments": 14,
     "normalized": {
+      "dps": 1.56605,
+      "last_year": 2023,
+      "last_ordinary": 1.56605,
+      "median_3y": 3.1588,
+      "years_used": [
+        2021,
+        2022,
+        2023
+      ]
+    },
+    "normalized_total": {
       "dps": 1.56605,
       "last_year": 2023,
       "last_ordinary": 1.56605,
@@ -13342,7 +13454,7 @@
       "real": -0.104739,
       "from": 2013,
       "to": 2023,
-      "n": 13,
+      "n": 14,
       "span": 10
     },
     "liquidity": {
@@ -13454,5 +13566,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2023-05-05",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

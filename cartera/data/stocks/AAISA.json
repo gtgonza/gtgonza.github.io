@@ -3400,8 +3400,10 @@
           {
             "date": "2022-08-03",
             "amount": 3.5,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -3414,8 +3416,10 @@
           {
             "date": "2023-05-02",
             "amount": 10.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -3428,8 +3432,10 @@
           {
             "date": "2024-05-13",
             "amount": 10.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -3442,8 +3448,10 @@
           {
             "date": "2025-05-12",
             "amount": 11.5,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -3456,8 +3464,10 @@
           {
             "date": "2026-05-11",
             "amount": 16.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
@@ -3465,6 +3475,17 @@
     "flagged": [],
     "n_payments": 5,
     "normalized": {
+      "dps": 11.5,
+      "last_year": 2026,
+      "last_ordinary": 16.0,
+      "median_3y": 11.5,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 11.5,
       "last_year": 2026,
       "last_ordinary": 16.0,
@@ -4102,5 +4123,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-11",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

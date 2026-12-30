@@ -11330,6 +11330,26 @@
   "dividends": {
     "annual": [
       {
+        "year": 2011,
+        "dps_total": 17963.93648,
+        "dps_ordinary": 0.0,
+        "dps_eventual": 17963.93648,
+        "payments": [
+          {
+            "date": "2011-04-14",
+            "amount": 17963.93648,
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "3",
+            "number": "22"
+          }
+        ]
+      },
+      {
         "year": 2012,
         "dps_total": 31.0,
         "dps_ordinary": 31.0,
@@ -11338,8 +11358,10 @@
           {
             "date": "2012-05-14",
             "amount": 31.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11352,8 +11374,10 @@
           {
             "date": "2013-05-13",
             "amount": 42.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11366,8 +11390,10 @@
           {
             "date": "2014-05-12",
             "amount": 35.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11380,8 +11406,10 @@
           {
             "date": "2015-05-13",
             "amount": 43.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11394,8 +11422,10 @@
           {
             "date": "2016-05-13",
             "amount": 58.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11408,8 +11438,10 @@
           {
             "date": "2017-05-15",
             "amount": 42.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11422,8 +11454,15 @@
           {
             "date": "2018-05-07",
             "amount": 44.999996,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2018-05-14",
+            "cmf_type": "2",
+            "number": "8"
           }
         ]
       },
@@ -11436,8 +11475,10 @@
           {
             "date": "2019-05-08",
             "amount": 46.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11450,8 +11491,10 @@
           {
             "date": "2020-05-11",
             "amount": 47.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11464,14 +11507,18 @@
           {
             "date": "2021-05-13",
             "amount": 60.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2021-10-29",
             "amount": 162.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11484,8 +11531,10 @@
           {
             "date": "2022-05-09",
             "amount": 63.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11498,8 +11547,10 @@
           {
             "date": "2023-05-08",
             "amount": 89.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11512,8 +11563,10 @@
           {
             "date": "2024-05-09",
             "amount": 112.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11526,8 +11579,10 @@
           {
             "date": "2025-05-02",
             "amount": 138.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -11540,15 +11595,41 @@
           {
             "date": "2026-05-04",
             "amount": 129.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
     ],
-    "flagged": [],
-    "n_payments": 16,
+    "flagged": [
+      {
+        "date": "2011-04-14",
+        "amount": 17963.93648,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "pago registrado por la CMF y ausente en Yahoo"
+        ],
+        "source": "cmf",
+        "cmf_type": "3",
+        "number": "22"
+      }
+    ],
+    "n_payments": 17,
     "normalized": {
+      "dps": 129.0,
+      "last_year": 2026,
+      "last_ordinary": 129.0,
+      "median_3y": 129.0,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 129.0,
       "last_year": 2026,
       "last_ordinary": 129.0,
@@ -12809,5 +12890,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-04",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

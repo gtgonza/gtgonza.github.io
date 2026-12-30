@@ -5627,6 +5627,26 @@
   "dividends": {
     "annual": [
       {
+        "year": 2019,
+        "dps_total": 205.8746,
+        "dps_ordinary": 0.0,
+        "dps_eventual": 205.8746,
+        "payments": [
+          {
+            "date": "2019-05-31",
+            "amount": 205.8746,
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "3",
+            "number": "1"
+          }
+        ]
+      },
+      {
         "year": 2020,
         "dps_total": 54.999996,
         "dps_ordinary": 54.999996,
@@ -5635,8 +5655,10 @@
           {
             "date": "2020-05-06",
             "amount": 54.999996,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -5649,14 +5671,18 @@
           {
             "date": "2021-04-29",
             "amount": 12.3,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2021-10-18",
             "amount": 60.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -5669,34 +5695,57 @@
           {
             "date": "2022-04-28",
             "amount": 60.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2022-11-03",
             "amount": 60.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2022-11-08",
+            "cmf_type": "1",
+            "number": "6"
           }
         ]
       },
       {
         "year": 2023,
         "dps_total": 95.0,
-        "dps_ordinary": 95.0,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 70.0,
+        "dps_eventual": 25.0,
         "payments": [
           {
             "date": "2023-05-04",
             "amount": 25.0,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2023-05-09",
+            "cmf_type": "3",
+            "number": "6"
           },
           {
             "date": "2023-11-13",
             "amount": 70.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2023-11-16",
+            "cmf_type": "1",
+            "number": "7"
           }
         ]
       },
@@ -5709,61 +5758,156 @@
           {
             "date": "2024-05-02",
             "amount": 34.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2024-11-15",
             "amount": 85.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
       {
         "year": 2025,
         "dps_total": 91.0,
-        "dps_ordinary": 91.0,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 60.0,
+        "dps_eventual": 31.0,
         "payments": [
           {
             "date": "2025-04-30",
             "amount": 31.0,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2025-05-06",
+            "cmf_type": "3",
+            "number": "10"
           },
           {
             "date": "2025-11-21",
             "amount": 60.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2025-11-27",
+            "cmf_type": "1",
+            "number": "11"
           }
         ]
       },
       {
         "year": 2026,
         "dps_total": 55.0,
-        "dps_ordinary": 55.0,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 40.0,
+        "dps_eventual": 15.0,
         "payments": [
           {
             "date": "2026-05-07",
             "amount": 15.0,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2026-05-12",
+            "cmf_type": "3",
+            "number": "12"
           },
           {
             "date": "2026-11-13",
             "amount": 40.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2026-11-18",
+            "cmf_type": "1",
+            "number": "13"
           }
         ]
       }
     ],
-    "flagged": [],
-    "n_payments": 13,
+    "flagged": [
+      {
+        "date": "2019-05-31",
+        "amount": 205.8746,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "pago registrado por la CMF y ausente en Yahoo"
+        ],
+        "source": "cmf",
+        "cmf_type": "3",
+        "number": "1"
+      },
+      {
+        "date": "2023-05-04",
+        "amount": 25.0,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2023-05-09",
+        "cmf_type": "3",
+        "number": "6"
+      },
+      {
+        "date": "2025-04-30",
+        "amount": 31.0,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2025-05-06",
+        "cmf_type": "3",
+        "number": "10"
+      },
+      {
+        "date": "2026-05-07",
+        "amount": 15.0,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2026-05-12",
+        "cmf_type": "3",
+        "number": "12"
+      }
+    ],
+    "n_payments": 14,
     "normalized": {
+      "dps": 40.0,
+      "last_year": 2026,
+      "last_ordinary": 40.0,
+      "median_3y": 60.0,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 55.0,
       "last_year": 2026,
       "last_ordinary": 55.0,
@@ -6326,7 +6470,7 @@
       "net_debt": 601210544000.0,
       "equity": 2532126888000.0,
       "price": 1656.2,
-      "dps": null,
+      "dps": 0.0,
       "pe": 7.0139,
       "yield": null,
       "source": "cmf_xbrl",
@@ -6386,9 +6530,9 @@
       "net_debt": 714111736000.0,
       "equity": 2744754862000.0,
       "price": 1410.0,
-      "dps": 95.0,
+      "dps": 70.0,
       "pe": 12.8395,
-      "yield": 0.067376,
+      "yield": 0.049645,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     },
@@ -6416,9 +6560,9 @@
       "net_debt": 769423412000.0,
       "equity": 2989170608000.0,
       "price": 2330.0,
-      "dps": 91.0,
+      "dps": 60.0,
       "pe": 13.0758,
-      "yield": 0.039056,
+      "yield": 0.025751,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     }
@@ -6446,9 +6590,9 @@
     "market_cap": 3633420196140.0,
     "roe": 0.101689,
     "last_eeff_date": "2026-09-30",
-    "dps_norm": 55.0,
-    "yield_norm": 0.025822,
-    "payout": 0.510684,
+    "dps_norm": 40.0,
+    "yield_norm": 0.018779,
+    "payout": 0.336715,
     "fcf_cover": null,
     "fcf_positive_years": 0,
     "fcf_observed_years": 0,
@@ -6520,8 +6664,8 @@
       }
     ],
     "dividend_cagr": {
-      "nominal": 0.0,
-      "real": -0.058277,
+      "nominal": -0.051692,
+      "real": -0.106957,
       "from": 2020,
       "to": 2026,
       "n": 7,
@@ -6576,20 +6720,20 @@
       {
         "name": "Payout",
         "group": "quality",
-        "status": "pass",
-        "detail": "Payout de 51%, dentro de 40–80%."
+        "status": "fail",
+        "detail": "Payout de 34%: se busca un rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
         "group": "quality",
         "status": "fail",
-        "detail": "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2020 y 2026."
+        "detail": "El dividendo real (ajustado por UF) cayó -10.7% anual entre 2020 y 2026."
       },
       {
         "name": "Rentabilidad",
         "group": "price",
         "status": "fail",
-        "detail": "Rentabilidad normalizada de 2.6%: el mínimo de precio es 6%."
+        "detail": "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%."
       },
       {
         "name": "P/U",
@@ -6608,13 +6752,13 @@
       "Falta flujo libre de 5 años; no se imputa un valor.",
       "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 10.2%: el mínimo es 15%.",
-      "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2020 y 2026.",
-      "Rentabilidad normalizada de 2.6%: el mínimo de precio es 6%.",
+      "Payout de 34%: se busca un rango 40–80%.",
+      "El dividendo real (ajustado por UF) cayó -10.7% anual entre 2020 y 2026.",
+      "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.76x, dentro del máximo de 2.0x.",
-      "Payout de 51%, dentro de 40–80%.",
       "P/U de 12.0x."
     ],
     "reasons_casi": [],
@@ -6639,5 +6783,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-13",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

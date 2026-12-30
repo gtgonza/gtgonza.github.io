@@ -12010,26 +12010,34 @@
           {
             "date": "2010-04-22",
             "amount": 5.877819,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2010-06-23",
             "amount": 2.227501,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2010-09-27",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2010-12-22",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12042,26 +12050,34 @@
           {
             "date": "2011-04-28",
             "amount": 6.960941,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2011-06-24",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2011-09-26",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2011-12-22",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12074,26 +12090,34 @@
           {
             "date": "2012-05-02",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2012-06-25",
             "amount": 2.784376,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2012-09-24",
             "amount": 1.392188,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2012-12-21",
             "amount": 1.392188,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12106,8 +12130,10 @@
           {
             "date": "2014-05-05",
             "amount": 0.167063,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12120,8 +12146,10 @@
           {
             "date": "2015-05-04",
             "amount": 0.278438,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12134,8 +12162,10 @@
           {
             "date": "2016-05-04",
             "amount": 0.278438,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12148,8 +12178,10 @@
           {
             "date": "2018-05-10",
             "amount": 2.227501,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12162,14 +12194,49 @@
           {
             "date": "2019-05-10",
             "amount": 1.392188,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "dps_total": 0.2171,
+        "dps_ordinary": 0.0,
+        "dps_eventual": 0.2171,
+        "payments": [
+          {
+            "date": "2024-05-24",
+            "amount": 0.2171,
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "3",
+            "number": "101"
           }
         ]
       }
     ],
-    "flagged": [],
-    "n_payments": 17,
+    "flagged": [
+      {
+        "date": "2024-05-24",
+        "amount": 0.2171,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "pago registrado por la CMF y ausente en Yahoo"
+        ],
+        "source": "cmf",
+        "cmf_type": "3",
+        "number": "101"
+      }
+    ],
+    "n_payments": 18,
     "normalized": {
       "dps": 1.392188,
       "last_year": 2019,
@@ -12178,6 +12245,15 @@
       "years_used": [
         2018,
         2019
+      ]
+    },
+    "normalized_total": {
+      "dps": 0.2171,
+      "last_year": 2024,
+      "last_ordinary": 0.2171,
+      "median_3y": 0.2171,
+      "years_used": [
+        2024
       ]
     }
   },
@@ -13199,7 +13275,7 @@
       "net_debt": 3840053000.0,
       "equity": 30372634000.0,
       "price": 30.0,
-      "dps": null,
+      "dps": 0.0,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -13433,5 +13509,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2019-05-10",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

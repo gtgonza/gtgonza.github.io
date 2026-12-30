@@ -18,14 +18,209 @@
     "volume": []
   },
   "dividends": {
-    "annual": [],
+    "annual": [
+      {
+        "year": 2010,
+        "dps_total": 445.64124,
+        "dps_ordinary": 445.64124,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2010-04-09",
+            "amount": 445.64124,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "29"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "dps_total": 655.24008,
+        "dps_ordinary": 655.24008,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2014-04-24",
+            "amount": 655.24008,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "37"
+          }
+        ]
+      },
+      {
+        "year": 2015,
+        "dps_total": 530.29824,
+        "dps_ordinary": 530.29824,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2015-04-10",
+            "amount": 530.29824,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "39"
+          }
+        ]
+      },
+      {
+        "year": 2016,
+        "dps_total": 323.48621,
+        "dps_ordinary": 323.48621,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2016-05-09",
+            "amount": 323.48621,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "41"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "dps_total": 53.0,
+        "dps_ordinary": 53.0,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2017-05-25",
+            "amount": 53.0,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "43"
+          }
+        ]
+      },
+      {
+        "year": 2019,
+        "dps_total": 161.3459,
+        "dps_ordinary": 161.3459,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2019-05-30",
+            "amount": 161.3459,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "44"
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "dps_total": 186.9468,
+        "dps_ordinary": 186.9468,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2020-05-28",
+            "amount": 186.9468,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "45"
+          }
+        ]
+      },
+      {
+        "year": 2022,
+        "dps_total": 659.6366,
+        "dps_ordinary": 659.6366,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2022-05-20",
+            "amount": 659.6366,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "46"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "dps_total": 144.9515,
+        "dps_ordinary": 144.9515,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2023-05-25",
+            "amount": 144.9515,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "47"
+          }
+        ]
+      }
+    ],
     "flagged": [],
-    "n_payments": 0,
+    "n_payments": 9,
     "normalized": {
-      "dps": null,
-      "last_year": null,
-      "median_3y": null,
-      "years_used": []
+      "dps": 144.9515,
+      "last_year": 2023,
+      "last_ordinary": 144.9515,
+      "median_3y": 402.29405,
+      "years_used": [
+        2022,
+        2023
+      ]
+    },
+    "normalized_total": {
+      "dps": 144.9515,
+      "last_year": 2023,
+      "last_ordinary": 144.9515,
+      "median_3y": 402.29405,
+      "years_used": [
+        2022,
+        2023
+      ]
     }
   },
   "financials": {
@@ -896,7 +1091,7 @@
       "net_debt": -9911011000.0,
       "equity": 166591653000.0,
       "price": null,
-      "dps": null,
+      "dps": 655.24008,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -911,7 +1106,7 @@
       "net_debt": 125951514000.0,
       "equity": 168410112000.0,
       "price": null,
-      "dps": null,
+      "dps": 530.29824,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -926,7 +1121,7 @@
       "net_debt": 165936631000.0,
       "equity": 160168728000.0,
       "price": null,
-      "dps": null,
+      "dps": 323.48621,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -941,7 +1136,7 @@
       "net_debt": 177854784000.0,
       "equity": 150484634000.0,
       "price": null,
-      "dps": null,
+      "dps": 53.0,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -971,7 +1166,7 @@
       "net_debt": 191401763000.0,
       "equity": 145699940000.0,
       "price": null,
-      "dps": null,
+      "dps": 161.3459,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -986,7 +1181,7 @@
       "net_debt": 175546370000.0,
       "equity": 256517930000.0,
       "price": null,
-      "dps": null,
+      "dps": 186.9468,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -1016,7 +1211,7 @@
       "net_debt": 137298308000.0,
       "equity": 270774622000.0,
       "price": null,
-      "dps": null,
+      "dps": 659.6366,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -1031,7 +1226,7 @@
       "net_debt": 151015933000.0,
       "equity": 267074170000.0,
       "price": null,
-      "dps": null,
+      "dps": 144.9515,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -1091,10 +1286,10 @@
     "market_cap": null,
     "roe": -0.335409,
     "last_eeff_date": "2026-09-30",
-    "dps_norm": null,
+    "dps_norm": 144.9515,
     "yield_norm": null,
     "payout": null,
-    "fcf_cover": null,
+    "fcf_cover": -67.5925,
     "fcf_positive_years": 3,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -1165,11 +1360,12 @@
       }
     ],
     "dividend_cagr": {
-      "nominal": null,
-      "real": null,
-      "from": null,
-      "to": null,
-      "n": 0
+      "nominal": -0.082767,
+      "real": -0.120034,
+      "from": 2010,
+      "to": 2023,
+      "n": 9,
+      "span": 13
     },
     "liquidity": {
       "median_volume_20d": null,
@@ -1207,9 +1403,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "fail",
-        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "detail": "El flujo libre cubre -67.59 veces el dividendo; se pide al menos 1.2x."
       },
       {
         "name": "ROE",
@@ -1229,7 +1423,7 @@
         "name": "Crecimiento del dividendo",
         "group": "quality",
         "status": "fail",
-        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+        "detail": "El dividendo real (ajustado por UF) cayó -12.0% anual entre 2010 y 2023."
       },
       {
         "name": "Rentabilidad",
@@ -1253,10 +1447,10 @@
     "reasons_fail": [
       "Falta deuda neta / EBITDA; no se imputa un valor.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
-      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+      "El flujo libre cubre -67.59 veces el dividendo; se pide al menos 1.2x.",
       "ROE de -33.5%: el mínimo es 15%.",
       "Falta payout; no se imputa un valor.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "El dividendo real (ajustado por UF) cayó -12.0% anual entre 2010 y 2023.",
       "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
@@ -1265,9 +1459,7 @@
     "reasons_casi": [],
     "missing": [
       "deuda neta / EBITDA",
-      "cobertura del dividendo con flujo libre",
-      "payout",
-      "historia de dividendos"
+      "payout"
     ],
     "sentence": "Clínica Las Condes no calza hoy: Falta deuda neta / EBITDA; no se imputa un valor."
   },
@@ -1281,5 +1473,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

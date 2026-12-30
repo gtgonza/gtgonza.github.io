@@ -18,14 +18,57 @@
     "volume": []
   },
   "dividends": {
-    "annual": [],
-    "flagged": [],
-    "n_payments": 0,
+    "annual": [
+      {
+        "year": 2026,
+        "dps_total": 2.97,
+        "dps_ordinary": 0.0,
+        "dps_eventual": 2.97,
+        "payments": [
+          {
+            "date": "2026-05-12",
+            "amount": 2.97,
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "3",
+            "number": "14"
+          }
+        ]
+      }
+    ],
+    "flagged": [
+      {
+        "date": "2026-05-12",
+        "amount": 2.97,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "pago registrado por la CMF y ausente en Yahoo"
+        ],
+        "source": "cmf",
+        "cmf_type": "3",
+        "number": "14"
+      }
+    ],
+    "n_payments": 1,
     "normalized": {
       "dps": null,
       "last_year": null,
       "median_3y": null,
       "years_used": []
+    },
+    "normalized_total": {
+      "dps": 2.97,
+      "last_year": 2026,
+      "last_ordinary": 2.97,
+      "median_3y": 2.97,
+      "years_used": [
+        2026
+      ]
     }
   },
   "financials": {
@@ -1278,5 +1321,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

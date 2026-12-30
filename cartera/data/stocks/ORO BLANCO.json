@@ -26,6 +26,12 @@
       "last_year": null,
       "median_3y": null,
       "years_used": []
+    },
+    "normalized_total": {
+      "dps": null,
+      "last_year": null,
+      "median_3y": null,
+      "years_used": []
     }
   },
   "financials": {
@@ -1290,5 +1296,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

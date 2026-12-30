@@ -18,14 +18,71 @@
     "volume": []
   },
   "dividends": {
-    "annual": [],
+    "annual": [
+      {
+        "year": 2013,
+        "dps_total": 27.33038,
+        "dps_ordinary": 27.33038,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2013-05-15",
+            "amount": 27.33038,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_type": "2",
+            "number": "1",
+            "cmf_date": "2013-05-15"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "dps_total": 1.02,
+        "dps_ordinary": 1.02,
+        "dps_eventual": 0.0,
+        "payments": [
+          {
+            "date": "2014-05-06",
+            "amount": 1.02,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_type": "2",
+            "number": "2",
+            "cmf_date": "2014-05-06"
+          }
+        ]
+      }
+    ],
     "flagged": [],
-    "n_payments": 0,
+    "n_payments": 2,
     "normalized": {
-      "dps": null,
-      "last_year": null,
-      "median_3y": null,
-      "years_used": []
+      "dps": 1.02,
+      "last_year": 2014,
+      "last_ordinary": 1.02,
+      "median_3y": 14.17519,
+      "years_used": [
+        2013,
+        2014
+      ]
+    },
+    "normalized_total": {
+      "dps": 1.02,
+      "last_year": 2014,
+      "last_ordinary": 1.02,
+      "median_3y": 14.17519,
+      "years_used": [
+        2013,
+        2014
+      ]
     }
   },
   "financials": {
@@ -881,7 +938,7 @@
       "net_debt": null,
       "equity": 17736360000.0,
       "price": null,
-      "dps": null,
+      "dps": 27.33038,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -896,7 +953,7 @@
       "net_debt": null,
       "equity": 17350556000.0,
       "price": null,
-      "dps": null,
+      "dps": 1.02,
       "pe": null,
       "yield": null,
       "source": "cmf_xbrl",
@@ -1091,9 +1148,9 @@
     "market_cap": null,
     "roe": 0.05997,
     "last_eeff_date": "2026-09-30",
-    "dps_norm": null,
+    "dps_norm": 1.02,
     "yield_norm": null,
-    "payout": null,
+    "payout": 0.07716,
     "fcf_cover": null,
     "fcf_positive_years": 0,
     "fcf_observed_years": 0,
@@ -1165,11 +1222,12 @@
       }
     ],
     "dividend_cagr": {
-      "nominal": null,
-      "real": null,
-      "from": null,
-      "to": null,
-      "n": 0
+      "nominal": -0.962679,
+      "real": -0.964676,
+      "from": 2013,
+      "to": 2014,
+      "n": 2,
+      "span": 1
     },
     "liquidity": {
       "median_volume_20d": null,
@@ -1205,9 +1263,7 @@
         "name": "Payout",
         "group": "quality",
         "status": "fail",
-        "detail": "Falta payout; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "detail": "Payout de 8%: se busca un rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -1237,7 +1293,7 @@
     "reasons_fail": [
       "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años.",
       "ROE de 6.0%: el mínimo es 15%.",
-      "Falta payout; no se imputa un valor.",
+      "Payout de 8%: se busca un rango 40–80%.",
       "Historia de dividendos demasiado corta para un horizonte de 30 años.",
       "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
@@ -1246,7 +1302,6 @@
     "reasons_pass": [],
     "reasons_casi": [],
     "missing": [
-      "payout",
       "historia de dividendos"
     ],
     "sentence": "Azul Azul no calza hoy: Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años."
@@ -1261,5 +1316,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

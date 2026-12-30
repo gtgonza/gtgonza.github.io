@@ -12013,14 +12013,18 @@
           {
             "date": "2006-01-02",
             "amount": 25.86334,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2006-04-24",
             "amount": 58.08358,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12033,14 +12037,18 @@
           {
             "date": "2007-01-02",
             "amount": 52.280422,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2007-04-23",
             "amount": 14.6379,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12053,14 +12061,18 @@
           {
             "date": "2008-01-08",
             "amount": 40.519234,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2008-04-23",
             "amount": 88.1048,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12073,14 +12085,18 @@
           {
             "date": "2009-01-05",
             "amount": 40.519234,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2009-04-23",
             "amount": 93.677704,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12093,14 +12109,18 @@
           {
             "date": "2010-01-04",
             "amount": 51.72668,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2010-04-23",
             "amount": 69.31341,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12113,14 +12133,18 @@
           {
             "date": "2011-01-03",
             "amount": 50.002457,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2011-04-20",
             "amount": 99.81611,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12133,14 +12157,18 @@
           {
             "date": "2012-01-02",
             "amount": 52.58879,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2012-04-16",
             "amount": 113.54084,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12153,14 +12181,18 @@
           {
             "date": "2013-01-14",
             "amount": 54.313015,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2013-04-15",
             "amount": 100.558044,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12173,14 +12205,23 @@
           {
             "date": "2014-01-06",
             "amount": 63.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2014-01-10",
+            "cmf_type": "1",
+            "number": "246"
           },
           {
             "date": "2014-04-14",
             "amount": 103.48857,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12193,14 +12234,18 @@
           {
             "date": "2015-01-05",
             "amount": 63.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2015-04-20",
             "amount": 98.78138,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12213,14 +12258,23 @@
           {
             "date": "2016-01-04",
             "amount": 66.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2016-01-08",
+            "cmf_type": "1",
+            "number": "250"
           },
           {
             "date": "2016-04-18",
             "amount": 97.473885,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12233,14 +12287,23 @@
           {
             "date": "2017-01-03",
             "amount": 66.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2017-01-06",
+            "cmf_type": "1",
+            "number": "252"
           },
           {
             "date": "2017-04-21",
             "amount": 110.3224,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12253,14 +12316,23 @@
           {
             "date": "2018-01-02",
             "amount": 70.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2018-01-05",
+            "cmf_type": "1",
+            "number": "254"
           },
           {
             "date": "2018-04-24",
             "amount": 108.88833,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12273,20 +12345,36 @@
           {
             "date": "2019-01-02",
             "amount": 140.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2019-01-04",
+            "cmf_type": "1",
+            "number": "256"
           },
           {
             "date": "2019-04-24",
             "amount": 358.33035,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2019-12-20",
             "amount": 75.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2019-12-26",
+            "cmf_type": "1",
+            "number": "258"
           }
         ]
       },
@@ -12299,14 +12387,23 @@
           {
             "date": "2020-04-20",
             "amount": 179.95079,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2020-12-24",
             "amount": 56.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2020-12-30",
+            "cmf_type": "1",
+            "number": "260"
           }
         ]
       },
@@ -12319,82 +12416,138 @@
           {
             "date": "2021-04-19",
             "amount": 139.1655,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2021-10-25",
             "amount": 200.0,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2021-10-29",
+            "cmf_type": "1",
+            "number": "262"
           },
           {
             "date": "2021-11-29",
             "amount": 447.0,
+            "kind": "adicional_o_eventual",
             "eventual": true,
             "reasons": [
-              "pago muy superior a la mediana histórica; posible eventual o extraordinario"
-            ]
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2021-12-03",
+            "cmf_type": "3",
+            "number": "263"
           }
         ]
       },
       {
         "year": 2022,
         "dps_total": 335.1,
-        "dps_ordinary": 335.1,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 135.1,
+        "dps_eventual": 200.0,
         "payments": [
           {
             "date": "2022-04-25",
             "amount": 200.0,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2022-04-28",
+            "cmf_type": "3",
+            "number": "264"
           },
           {
             "date": "2022-12-26",
             "amount": 135.1,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2022-12-29",
+            "cmf_type": "1",
+            "number": "265"
           }
         ]
       },
       {
         "year": 2023,
         "dps_total": 111.30088,
-        "dps_ordinary": 111.30088,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 86.49907,
+        "dps_eventual": 24.80181,
         "payments": [
           {
             "date": "2023-04-24",
             "amount": 24.80181,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2023-04-27",
+            "cmf_type": "3",
+            "number": "266"
           },
           {
             "date": "2023-11-24",
             "amount": 86.49907,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2023-11-29",
+            "cmf_type": "1",
+            "number": "267"
           }
         ]
       },
       {
         "year": 2024,
         "dps_total": 202.56042,
-        "dps_ordinary": 202.56042,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 117.5,
+        "dps_eventual": 85.06042,
         "payments": [
           {
             "date": "2024-04-25",
             "amount": 85.06042,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2024-04-30",
+            "cmf_type": "3",
+            "number": "268"
           },
           {
             "date": "2024-11-25",
             "amount": 117.5,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2024-11-28",
+            "cmf_type": "1",
+            "number": "269"
           }
         ]
       },
@@ -12407,14 +12560,18 @@
           {
             "date": "2025-04-25",
             "amount": 100.2847,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2025-11-24",
             "amount": 84.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12427,14 +12584,23 @@
           {
             "date": "2026-04-20",
             "amount": 74.52679,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2026-11-20",
             "amount": 66.87,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2026-11-26",
+            "cmf_type": "1",
+            "number": "273"
           }
         ]
       }
@@ -12443,14 +12609,69 @@
       {
         "date": "2021-11-29",
         "amount": 447.0,
+        "kind": "adicional_o_eventual",
         "eventual": true,
         "reasons": [
-          "pago muy superior a la mediana histórica; posible eventual o extraordinario"
-        ]
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2021-12-03",
+        "cmf_type": "3",
+        "number": "263"
+      },
+      {
+        "date": "2022-04-25",
+        "amount": 200.0,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2022-04-28",
+        "cmf_type": "3",
+        "number": "264"
+      },
+      {
+        "date": "2023-04-24",
+        "amount": 24.80181,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2023-04-27",
+        "cmf_type": "3",
+        "number": "266"
+      },
+      {
+        "date": "2024-04-25",
+        "amount": 85.06042,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2024-04-30",
+        "cmf_type": "3",
+        "number": "268"
       }
     ],
     "n_payments": 44,
     "normalized": {
+      "dps": 141.39679,
+      "last_year": 2026,
+      "last_ordinary": 141.39679,
+      "median_3y": 141.39679,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 141.39679,
       "last_year": 2026,
       "last_ordinary": 141.39679,
@@ -13450,9 +13671,9 @@
       "net_debt": 764504275000.0,
       "equity": 1315026066000.0,
       "price": 5665.0,
-      "dps": 335.1,
+      "dps": 135.1,
       "pe": 17.714,
-      "yield": 0.059153,
+      "yield": 0.023848,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     },
@@ -13465,9 +13686,9 @@
       "net_debt": 1957489798000.0,
       "equity": 1218364782000.0,
       "price": 5610.0,
-      "dps": 111.30088,
+      "dps": 86.49907,
       "pe": 19.62,
-      "yield": 0.01984,
+      "yield": 0.015419,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     },
@@ -13480,9 +13701,9 @@
       "net_debt": 1917542631000.0,
       "equity": 1525183185000.0,
       "price": 5739.8999,
-      "dps": 202.56042,
+      "dps": 117.5,
       "pe": 13.1779,
-      "yield": 0.03529,
+      "yield": 0.020471,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     },
@@ -13711,5 +13932,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-20",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

@@ -12002,48 +12002,110 @@
   "dividends": {
     "annual": [
       {
-        "year": 2011,
-        "dps_total": 17.0,
-        "dps_ordinary": 17.0,
+        "year": 2010,
+        "dps_total": 3.15213,
+        "dps_ordinary": 3.15213,
         "dps_eventual": 0.0,
         "payments": [
           {
+            "date": "2010-05-14",
+            "amount": 3.15213,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "2",
+            "number": "48"
+          }
+        ]
+      },
+      {
+        "year": 2011,
+        "dps_total": 21.8,
+        "dps_ordinary": 4.8,
+        "dps_eventual": 17.0,
+        "payments": [
+          {
+            "date": "2011-01-13",
+            "amount": 4.8,
+            "kind": "provisorio",
+            "eventual": false,
+            "reasons": [
+              "pago registrado por la CMF y ausente en Yahoo"
+            ],
+            "source": "cmf",
+            "cmf_type": "1",
+            "number": "49"
+          },
+          {
             "date": "2011-05-06",
             "amount": 4.4,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2011-05-11",
+            "cmf_type": "3",
+            "number": "50"
           },
           {
             "date": "2011-08-22",
             "amount": 6.1,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2011-08-25",
+            "cmf_type": "3",
+            "number": "51"
           },
           {
             "date": "2011-11-24",
             "amount": 6.5,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2011-11-29",
+            "cmf_type": "3",
+            "number": "52"
           }
         ]
       },
       {
         "year": 2012,
         "dps_total": 10.8,
-        "dps_ordinary": 10.8,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 5.0,
+        "dps_eventual": 5.8,
         "payments": [
           {
             "date": "2012-05-09",
             "amount": 5.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2012-11-29",
             "amount": 5.8,
-            "eventual": false,
-            "reasons": []
+            "kind": "adicional_o_eventual",
+            "eventual": true,
+            "reasons": [
+              "CMF tipo 3: adicional_o_eventual"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2012-12-04",
+            "cmf_type": "3",
+            "number": "54"
           }
         ]
       },
@@ -12056,14 +12118,23 @@
           {
             "date": "2013-05-27",
             "amount": 10.72,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2013-09-26",
             "amount": 3.21,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2013-09-30",
+            "cmf_type": "1",
+            "number": "56"
           }
         ]
       },
@@ -12076,14 +12147,23 @@
           {
             "date": "2014-05-16",
             "amount": 10.73,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2014-10-10",
             "amount": 6.09,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2014-10-15",
+            "cmf_type": "1",
+            "number": "58"
           }
         ]
       },
@@ -12096,14 +12176,23 @@
           {
             "date": "2015-05-25",
             "amount": 8.05,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2015-09-16",
             "amount": 6.41,
+            "kind": "provisorio",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "CMF tipo 1: provisorio"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2015-09-23",
+            "cmf_type": "1",
+            "number": "54"
           }
         ]
       },
@@ -12116,8 +12205,10 @@
           {
             "date": "2016-05-25",
             "amount": 10.91,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12130,8 +12221,10 @@
           {
             "date": "2017-05-25",
             "amount": 7.14,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12144,8 +12237,10 @@
           {
             "date": "2018-05-23",
             "amount": 28.59,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12158,155 +12253,424 @@
           {
             "date": "2019-05-27",
             "amount": 15.1,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
       {
         "year": 2020,
         "dps_total": 35.58,
-        "dps_ordinary": 35.58,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 8.36,
+        "dps_eventual": 27.22,
         "payments": [
           {
             "date": "2020-05-25",
             "amount": 8.36,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo 2020"
+            ],
+            "source": "override"
           },
           {
             "date": "2020-12-14",
             "amount": 27.22,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°66"
+            ],
+            "source": "override",
+            "number": "66"
           }
         ]
       },
       {
         "year": 2021,
         "dps_total": 22.7206,
-        "dps_ordinary": 22.7206,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 5.7539,
+        "dps_eventual": 16.9667,
         "payments": [
           {
             "date": "2021-05-24",
             "amount": 5.7539,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo 2021"
+            ],
+            "source": "override",
+            "cmf_date": "2021-05-28",
+            "cmf_type": "2",
+            "number": "67"
           },
           {
             "date": "2021-12-16",
             "amount": 16.9667,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°68"
+            ],
+            "source": "override",
+            "cmf_date": "2021-12-21",
+            "cmf_type": "3",
+            "number": "68"
           }
         ]
       },
       {
         "year": 2022,
         "dps_total": 23.033,
-        "dps_ordinary": 23.033,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 7.0266,
+        "dps_eventual": 16.0064,
         "payments": [
           {
             "date": "2022-05-20",
             "amount": 7.0266,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo 2022"
+            ],
+            "source": "override",
+            "cmf_date": "2022-05-26",
+            "cmf_type": "2",
+            "number": "69"
           },
           {
             "date": "2022-12-23",
             "amount": 16.0064,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°70"
+            ],
+            "source": "override",
+            "cmf_date": "2022-12-28",
+            "cmf_type": "3",
+            "number": "70"
           }
         ]
       },
       {
         "year": 2023,
-        "dps_total": 15.6862,
-        "dps_ordinary": 15.6862,
-        "dps_eventual": 0.0,
+        "dps_total": 24.1659,
+        "dps_ordinary": 8.4797,
+        "dps_eventual": 15.6862,
         "payments": [
+          {
+            "date": "2023-05-05",
+            "amount": 8.4797,
+            "kind": "definitivo",
+            "eventual": false,
+            "reasons": [
+              "Dividendo N°71 de mayo 2023, ausente en Yahoo"
+            ],
+            "source": "override",
+            "cmf_type": "2",
+            "number": "71"
+          },
           {
             "date": "2023-11-13",
             "amount": 15.6862,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°72"
+            ],
+            "source": "override",
+            "cmf_date": "2023-11-17",
+            "cmf_type": "3",
+            "number": "72"
           }
         ]
       },
       {
         "year": 2024,
         "dps_total": 26.0888,
-        "dps_ordinary": 26.0888,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 15.046,
+        "dps_eventual": 11.0428,
         "payments": [
           {
             "date": "2024-02-22",
             "amount": 6.6269,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°73"
+            ],
+            "source": "override",
+            "cmf_date": "2024-02-27",
+            "cmf_type": "3",
+            "number": "73"
           },
           {
             "date": "2024-04-24",
             "amount": 15.046,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo N°74"
+            ],
+            "source": "override",
+            "cmf_date": "2024-04-29",
+            "cmf_type": "2",
+            "number": "74"
           },
           {
             "date": "2024-06-26",
             "amount": 4.4159,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°75"
+            ],
+            "source": "override",
+            "cmf_date": "2024-07-02",
+            "cmf_type": "3",
+            "number": "75"
           }
         ]
       },
       {
         "year": 2025,
         "dps_total": 29.4526,
-        "dps_ordinary": 29.4526,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 10.245,
+        "dps_eventual": 19.2076,
         "payments": [
           {
             "date": "2025-04-25",
             "amount": 10.245,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo N°76"
+            ],
+            "source": "override",
+            "cmf_date": "2025-04-30",
+            "cmf_type": "2",
+            "number": "76"
           },
           {
             "date": "2025-09-22",
             "amount": 19.2076,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°77"
+            ],
+            "source": "override",
+            "number": "77"
           }
         ]
       },
       {
         "year": 2026,
         "dps_total": 27.2109,
-        "dps_ordinary": 27.2109,
-        "dps_eventual": 0.0,
+        "dps_ordinary": 12.485,
+        "dps_eventual": 14.7259,
         "payments": [
           {
             "date": "2026-04-24",
             "amount": 12.485,
+            "kind": "definitivo",
             "eventual": false,
-            "reasons": []
+            "reasons": [
+              "Dividendo definitivo N°78, junta ordinaria abril 2026"
+            ],
+            "source": "override",
+            "cmf_date": "2026-04-29",
+            "cmf_type": "2",
+            "number": "78"
           },
           {
             "date": "2026-09-02",
             "amount": 14.7259,
-            "eventual": false,
-            "reasons": []
+            "kind": "extraordinario",
+            "eventual": true,
+            "reasons": [
+              "Dividendo extraordinario N°79, junta extraordinaria 7-sep-2026, con cargo a utilidades retenidas"
+            ],
+            "source": "override",
+            "cmf_date": "2026-09-07",
+            "cmf_type": "3",
+            "number": "79"
           }
         ]
       }
     ],
-    "flagged": [],
-    "n_payments": 29,
+    "flagged": [
+      {
+        "date": "2011-05-06",
+        "amount": 4.4,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2011-05-11",
+        "cmf_type": "3",
+        "number": "50"
+      },
+      {
+        "date": "2011-08-22",
+        "amount": 6.1,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2011-08-25",
+        "cmf_type": "3",
+        "number": "51"
+      },
+      {
+        "date": "2011-11-24",
+        "amount": 6.5,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2011-11-29",
+        "cmf_type": "3",
+        "number": "52"
+      },
+      {
+        "date": "2012-11-29",
+        "amount": 5.8,
+        "kind": "adicional_o_eventual",
+        "eventual": true,
+        "reasons": [
+          "CMF tipo 3: adicional_o_eventual"
+        ],
+        "source": "yahoo+cmf",
+        "cmf_date": "2012-12-04",
+        "cmf_type": "3",
+        "number": "54"
+      },
+      {
+        "date": "2020-12-14",
+        "amount": 27.22,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°66"
+        ],
+        "source": "override",
+        "number": "66"
+      },
+      {
+        "date": "2021-12-16",
+        "amount": 16.9667,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°68"
+        ],
+        "source": "override",
+        "cmf_date": "2021-12-21",
+        "cmf_type": "3",
+        "number": "68"
+      },
+      {
+        "date": "2022-12-23",
+        "amount": 16.0064,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°70"
+        ],
+        "source": "override",
+        "cmf_date": "2022-12-28",
+        "cmf_type": "3",
+        "number": "70"
+      },
+      {
+        "date": "2023-11-13",
+        "amount": 15.6862,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°72"
+        ],
+        "source": "override",
+        "cmf_date": "2023-11-17",
+        "cmf_type": "3",
+        "number": "72"
+      },
+      {
+        "date": "2024-02-22",
+        "amount": 6.6269,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°73"
+        ],
+        "source": "override",
+        "cmf_date": "2024-02-27",
+        "cmf_type": "3",
+        "number": "73"
+      },
+      {
+        "date": "2024-06-26",
+        "amount": 4.4159,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°75"
+        ],
+        "source": "override",
+        "cmf_date": "2024-07-02",
+        "cmf_type": "3",
+        "number": "75"
+      },
+      {
+        "date": "2025-09-22",
+        "amount": 19.2076,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°77"
+        ],
+        "source": "override",
+        "number": "77"
+      },
+      {
+        "date": "2026-09-02",
+        "amount": 14.7259,
+        "kind": "extraordinario",
+        "eventual": true,
+        "reasons": [
+          "Dividendo extraordinario N°79, junta extraordinaria 7-sep-2026, con cargo a utilidades retenidas"
+        ],
+        "source": "override",
+        "cmf_date": "2026-09-07",
+        "cmf_type": "3",
+        "number": "79"
+      }
+    ],
+    "n_payments": 32,
     "normalized": {
+      "dps": 12.485,
+      "last_year": 2026,
+      "last_ordinary": 12.485,
+      "median_3y": 12.485,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 27.2109,
       "last_year": 2026,
       "last_ordinary": 27.2109,
@@ -12347,7 +12711,9 @@
         "cfo": null,
         "capex": null,
         "fcf": null,
-        "dividends_paid": null
+        "dividends_paid": null,
+        "earnings_ex_encaje": 59003000000,
+        "commission_earnings": 59003000000
       },
       {
         "period_end": "2022-12-31",
@@ -12374,7 +12740,9 @@
         "cfo": null,
         "capex": 1921725000.0,
         "fcf": 68391131000.0,
-        "dividends_paid": -71949737000.0
+        "dividends_paid": -71949737000.0,
+        "earnings_ex_encaje": 73375000000,
+        "commission_earnings": 73375000000
       },
       {
         "period_end": "2023-12-31",
@@ -12401,7 +12769,9 @@
         "cfo": null,
         "capex": 2169487000.0,
         "fcf": 90202808000.0,
-        "dividends_paid": -75488653000.0
+        "dividends_paid": -75488653000.0,
+        "earnings_ex_encaje": 82453000000,
+        "commission_earnings": 82453000000
       },
       {
         "period_end": "2024-12-31",
@@ -12428,7 +12798,9 @@
         "cfo": null,
         "capex": 1574356000.0,
         "fcf": 83687787000.0,
-        "dividends_paid": -81495346000.0
+        "dividends_paid": -81495346000.0,
+        "earnings_ex_encaje": 79314000000,
+        "commission_earnings": 79314000000
       },
       {
         "period_end": "2025-12-31",
@@ -12455,7 +12827,9 @@
         "cfo": null,
         "capex": 3281093000.0,
         "fcf": 74798203000.0,
-        "dividends_paid": -92003075000.0
+        "dividends_paid": -92003075000.0,
+        "earnings_ex_encaje": 81823000000,
+        "commission_earnings": 81823000000
       }
     ],
     "quarterly": [
@@ -12648,7 +13022,15 @@
         "fcf": 24074801000.0,
         "dividends_paid": -46000288000.0
       }
-    ]
+    ],
+    "afp_ltm": {
+      "asof": "2026-09-30",
+      "earnings_ex_encaje": 79123000000,
+      "commission_earnings": 79123000000,
+      "net_income": 98567000000,
+      "equity": 528817000000,
+      "note": "Utilidad sin encaje LTM = 81.823 - 62.893 + 60.194 millones. Utilidad neta LTM = 126.981 - 101.704 + 73.290 millones."
+    }
   },
   "history": [
     {
@@ -12660,9 +13042,9 @@
       "net_debt": null,
       "equity": null,
       "price": 250.0,
-      "dps": 22.7206,
+      "dps": 5.7539,
       "pe": null,
-      "yield": 0.090882,
+      "yield": 0.023016,
       "source": "yahoo",
       "currency_original": "CLP"
     },
@@ -12675,9 +13057,9 @@
       "net_debt": -30117278000.0,
       "equity": 426733714000.0,
       "price": 250.0,
-      "dps": 23.033,
+      "dps": 7.0266,
       "pe": 8.8447,
-      "yield": 0.092132,
+      "yield": 0.028106,
       "source": "yahoo",
       "currency_original": "CLP"
     },
@@ -12690,9 +13072,9 @@
       "net_debt": -49099034000.0,
       "equity": 452366991000.0,
       "price": 250.0,
-      "dps": 15.6862,
+      "dps": 8.4797,
       "pe": 7.3237,
-      "yield": 0.062745,
+      "yield": 0.033919,
       "source": "yahoo",
       "currency_original": "CLP"
     },
@@ -12705,9 +13087,9 @@
       "net_debt": -48663950000.0,
       "equity": 474753097000.0,
       "price": 250.0,
-      "dps": 26.0888,
+      "dps": 15.046,
       "pe": 7.6031,
-      "yield": 0.104355,
+      "yield": 0.060184,
       "source": "yahoo",
       "currency_original": "CLP"
     },
@@ -12720,9 +13102,9 @@
       "net_debt": -37943100000.0,
       "equity": 502438517000.0,
       "price": 247.5,
-      "dps": 29.4526,
+      "dps": 10.245,
       "pe": 6.0886,
-      "yield": 0.119,
+      "yield": 0.041394,
       "source": "yahoo",
       "currency_original": "CLP"
     }
@@ -12735,25 +13117,25 @@
     "fx_used": null,
     "revenue": 215168560000.0,
     "ebitda": 177110220000.0,
-    "net_income": 126980727000.0,
-    "equity": 502438517000.0,
+    "net_income": 98567000000.0,
+    "equity": 528817000000.0,
     "fcf": 74798203000.0,
     "debt": 6449792000.0,
     "cash": 44392892000.0,
     "net_debt": -37943100000.0,
     "net_debt_ebitda": -0.2142,
-    "eps": 40.649864920708815,
-    "bvps": 160.84376211683886,
-    "pe": 6.8906,
-    "pb": 1.7414,
+    "eps": 31.553884831983247,
+    "bvps": 169.28820716055966,
+    "pe": 8.8769,
+    "pb": 1.6546,
     "ev_ebitda": 4.726,
     "market_cap": 874967277310.2001,
-    "roe": 0.252729,
+    "roe": 0.186392,
     "last_eeff_date": "2026-09-30",
-    "dps_norm": 27.2109,
-    "yield_norm": 0.097147,
-    "payout": 0.724544,
-    "fcf_cover": 0.88,
+    "dps_norm": 12.485,
+    "yield_norm": 0.044573,
+    "payout": 0.25203,
+    "fcf_cover": 1.9179,
     "fcf_positive_years": 4,
     "fcf_observed_years": 4,
     "fcf_years": [
@@ -12785,15 +13167,15 @@
     ],
     "assets": 749256842000.0,
     "operating_income": 166615111000.0,
-    "earnings_ex_encaje": null,
-    "commission_earnings": null,
+    "earnings_ex_encaje": 79123000000.0,
+    "commission_earnings": 79123000000.0,
     "dividends_paid": 92003075000.0,
-    "earnings_cover": 1.3802,
-    "commission_cover": null,
-    "debt_equity": 0.0128,
-    "equity_assets": 0.6706,
-    "net_debt_equity": -0.0755,
-    "roe_ex_encaje": null,
+    "earnings_cover": 1.0713,
+    "commission_cover": 0.86,
+    "debt_equity": 0.0122,
+    "equity_assets": 0.7058,
+    "net_debt_equity": -0.0718,
+    "roe_ex_encaje": 0.149623,
     "income_positive_years": 4,
     "income_observed_years": 4,
     "income_years": [
@@ -12824,11 +13206,11 @@
       }
     ],
     "dividend_cagr": {
-      "nominal": 0.0957,
-      "real": 0.046587,
+      "nominal": 0.013576,
+      "real": -0.031856,
       "from": 2016,
       "to": 2026,
-      "n": 16,
+      "n": 17,
       "span": 10
     },
     "liquidity": {
@@ -12853,23 +13235,23 @@
         "name": "Deuda / patrimonio",
         "group": "quality",
         "status": "pass",
-        "detail": "Deuda / patrimonio de 1.3%, dentro del máximo de 10%.",
+        "detail": "Deuda / patrimonio de 1.2%, dentro del máximo de 10%.",
         "exempted": "Deuda neta / EBITDA",
         "substitute": "Deuda financiera / patrimonio. Una AFP debe operar casi sin apalancamiento."
       },
       {
         "name": "Utilidad sin encaje",
         "group": "quality",
-        "status": "fail",
-        "detail": "Falta utilidad sin resultado del encaje; no se imputa un valor.",
+        "status": "casi",
+        "detail": "Casi: ROE sin encaje de 15.0%, apenas bajo 15%.",
         "exempted": "ROE contable, flujo libre y cobertura con flujo libre",
         "substitute": "Utilidad sin resultado del encaje, y dividendo cubierto por la utilidad de comisiones. El EEFF disponible no separa el encaje; hay que cargarlo en cartera/afp_ajustes.json."
       },
       {
         "name": "Cobertura con comisiones",
         "group": "quality",
-        "status": "fail",
-        "detail": "Falta dividendo cubierto por utilidad de comisiones; no se imputa un valor.",
+        "status": "pass",
+        "detail": "La utilidad de comisiones cubre 2.03 veces el dividendo.",
         "exempted": "ROE contable, flujo libre y cobertura con flujo libre",
         "substitute": "Utilidad sin resultado del encaje, y dividendo cubierto por la utilidad de comisiones. El EEFF disponible no separa el encaje; hay que cargarlo en cartera/afp_ajustes.json."
       },
@@ -12877,25 +13259,25 @@
         "name": "Payout",
         "group": "quality",
         "status": "pass",
-        "detail": "Payout de 72%, dentro de 40–80%."
+        "detail": "Payout de 49%, dentro de 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
         "group": "quality",
-        "status": "pass",
-        "detail": "Dividendo real 4.7% anual y nominal 9.6% entre 2016 y 2026."
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -3.2% anual entre 2016 y 2026."
       },
       {
         "name": "Rentabilidad",
         "group": "price",
-        "status": "pass",
-        "detail": "Rentabilidad normalizada de 9.7%."
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 4.5%: el mínimo de precio es 6%."
       },
       {
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 6.9x."
+        "detail": "P/U de 8.9x."
       },
       {
         "name": "Precio máximo",
@@ -12905,23 +13287,21 @@
       }
     ],
     "reasons_fail": [
-      "Falta utilidad sin resultado del encaje; no se imputa un valor.",
-      "Falta dividendo cubierto por utilidad de comisiones; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -3.2% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 4.5%: el mínimo de precio es 6%.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Deuda / patrimonio de 1.3%, dentro del máximo de 10%.",
-      "Payout de 72%, dentro de 40–80%.",
-      "Dividendo real 4.7% anual y nominal 9.6% entre 2016 y 2026.",
-      "Rentabilidad normalizada de 9.7%.",
-      "P/U de 6.9x."
+      "Deuda / patrimonio de 1.2%, dentro del máximo de 10%.",
+      "La utilidad de comisiones cubre 2.03 veces el dividendo.",
+      "Payout de 49%, dentro de 40–80%.",
+      "P/U de 8.9x."
     ],
-    "reasons_casi": [],
-    "missing": [
-      "utilidad sin resultado del encaje",
-      "dividendo cubierto por utilidad de comisiones"
+    "reasons_casi": [
+      "Casi: ROE sin encaje de 15.0%, apenas bajo 15%."
     ],
-    "sentence": "AFP Capital no calza hoy: Falta utilidad sin resultado del encaje; no se imputa un valor."
+    "missing": [],
+    "sentence": "AFP Capital no calza hoy: El dividendo real (ajustado por UF) cayó -3.2% anual entre 2016 y 2026."
   },
   "note": {
     "titulo": "AFP",
@@ -12938,5 +13318,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-09-02",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Esperar resolución de riesgo material",
+  "calidad": "Sin puntaje",
+  "valorizacion": "Sobrevalorada",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": "ESPERAR RESOLUCIÓN DE RIESGO MATERIAL",
+  "research_status": "completed",
+  "decision_reasons": [
+    "Hay un riesgo alto abierto."
+  ]
 }

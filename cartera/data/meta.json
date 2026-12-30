@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T17:39:37+00:00",
-  "updated_at_santiago": "2026-12-30 14:39",
+  "updated_at": "2026-12-30T17:41:56+00:00",
+  "updated_at_santiago": "2026-12-30 14:41",
   "mode": "incremental",
   "n_stocks": 97,
   "n_comprar": 0,
@@ -32,7 +32,9 @@
     "bank_min_equity_assets": 0.07,
     "afp_max_debt_equity": 0.1,
     "holding_max_net_debt_equity": 0.5,
-    "min_earnings_dividend_cover": 1.2
+    "min_earnings_dividend_cover": 1.2,
+    "min_business_quality_score": 70,
+    "research_max_age_days": 365
   },
   "portfolio_limits": {
     "max_weight_company": 0.1,
@@ -1122,5 +1124,6 @@
       "verdict": "No calza"
     }
   ],
-  "disclaimer": "Herramienta de análisis, no es consejo de inversión."
+  "disclaimer": "Herramienta de análisis, no es consejo de inversión.",
+  "n_comprar_provisional": 0
 }

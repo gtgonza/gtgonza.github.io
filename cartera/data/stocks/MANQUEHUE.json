@@ -5956,8 +5956,10 @@
           {
             "date": "2019-05-06",
             "amount": 2.795924,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -5970,8 +5972,10 @@
           {
             "date": "2020-05-25",
             "amount": 1.502289,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -5984,8 +5988,10 @@
           {
             "date": "2021-09-24",
             "amount": 1.490141,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -5998,8 +6004,10 @@
           {
             "date": "2022-04-25",
             "amount": 5.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6012,8 +6020,10 @@
           {
             "date": "2023-05-02",
             "amount": 4.5,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6026,8 +6036,10 @@
           {
             "date": "2024-04-25",
             "amount": 2.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -6040,8 +6052,10 @@
           {
             "date": "2025-04-29",
             "amount": 2.0,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
@@ -6049,6 +6063,17 @@
     "flagged": [],
     "n_payments": 7,
     "normalized": {
+      "dps": 2.0,
+      "last_year": 2025,
+      "last_ordinary": 2.0,
+      "median_3y": 2.0,
+      "years_used": [
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "normalized_total": {
       "dps": 2.0,
       "last_year": 2025,
       "last_ordinary": 2.0,
@@ -6602,5 +6627,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2025-04-29",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

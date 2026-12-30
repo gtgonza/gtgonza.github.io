@@ -12010,10 +12010,12 @@
           {
             "date": "2012-05-18",
             "amount": 0.101823,
+            "kind": "extraordinario",
             "eventual": true,
             "reasons": [
               "el pago supera el precio de la acción; dato probablemente erróneo"
-            ]
+            ],
+            "source": "yahoo"
           }
         ]
       },
@@ -12026,10 +12028,12 @@
           {
             "date": "2013-05-24",
             "amount": 0.258231,
+            "kind": "extraordinario",
             "eventual": true,
             "reasons": [
               "el pago supera el precio de la acción; dato probablemente erróneo"
-            ]
+            ],
+            "source": "yahoo"
           }
         ]
       },
@@ -12042,26 +12046,33 @@
           {
             "date": "2014-05-23",
             "amount": 1.17168,
+            "kind": "extraordinario",
             "eventual": true,
             "reasons": [
               "el pago supera el precio de la acción; dato probablemente erróneo"
-            ]
+            ],
+            "source": "yahoo"
           }
         ]
       },
       {
         "year": 2015,
         "dps_total": 0.443393,
-        "dps_ordinary": 0.0,
-        "dps_eventual": 0.443393,
+        "dps_ordinary": 0.443393,
+        "dps_eventual": 0.0,
         "payments": [
           {
             "date": "2015-05-25",
             "amount": 0.443393,
-            "eventual": true,
+            "kind": "definitivo",
+            "eventual": false,
             "reasons": [
-              "el pago supera el precio de la acción; dato probablemente erróneo"
-            ]
+              "CMF tipo 2: definitivo"
+            ],
+            "source": "yahoo+cmf",
+            "cmf_date": "2015-05-29",
+            "cmf_type": "2",
+            "number": "2"
           }
         ]
       },
@@ -12074,10 +12085,12 @@
           {
             "date": "2016-05-23",
             "amount": 0.797937,
+            "kind": "extraordinario",
             "eventual": true,
             "reasons": [
               "el pago supera el precio de la acción; dato probablemente erróneo"
-            ]
+            ],
+            "source": "yahoo"
           }
         ]
       }
@@ -12086,50 +12099,64 @@
       {
         "date": "2012-05-18",
         "amount": 0.101823,
+        "kind": "extraordinario",
         "eventual": true,
         "reasons": [
           "el pago supera el precio de la acción; dato probablemente erróneo"
-        ]
+        ],
+        "source": "yahoo"
       },
       {
         "date": "2013-05-24",
         "amount": 0.258231,
+        "kind": "extraordinario",
         "eventual": true,
         "reasons": [
           "el pago supera el precio de la acción; dato probablemente erróneo"
-        ]
+        ],
+        "source": "yahoo"
       },
       {
         "date": "2014-05-23",
         "amount": 1.17168,
+        "kind": "extraordinario",
         "eventual": true,
         "reasons": [
           "el pago supera el precio de la acción; dato probablemente erróneo"
-        ]
-      },
-      {
-        "date": "2015-05-25",
-        "amount": 0.443393,
-        "eventual": true,
-        "reasons": [
-          "el pago supera el precio de la acción; dato probablemente erróneo"
-        ]
+        ],
+        "source": "yahoo"
       },
       {
         "date": "2016-05-23",
         "amount": 0.797937,
+        "kind": "extraordinario",
         "eventual": true,
         "reasons": [
           "el pago supera el precio de la acción; dato probablemente erróneo"
-        ]
+        ],
+        "source": "yahoo"
       }
     ],
     "n_payments": 5,
     "normalized": {
-      "dps": null,
-      "last_year": null,
-      "median_3y": null,
-      "years_used": []
+      "dps": 0.443393,
+      "last_year": 2015,
+      "last_ordinary": 0.443393,
+      "median_3y": 0.443393,
+      "years_used": [
+        2015
+      ]
+    },
+    "normalized_total": {
+      "dps": 0.797937,
+      "last_year": 2016,
+      "last_ordinary": 0.797937,
+      "median_3y": 0.797937,
+      "years_used": [
+        2014,
+        2015,
+        2016
+      ]
     }
   },
   "financials": {
@@ -13015,9 +13042,9 @@
       "net_debt": 148738951000.0,
       "equity": 125153513000.0,
       "price": 22.581,
-      "dps": 0.0,
+      "dps": 0.443393,
       "pe": 8.8729,
-      "yield": null,
+      "yield": 0.019636,
       "source": "cmf_xbrl",
       "currency_original": "CLP"
     },
@@ -13175,7 +13202,7 @@
   "metrics": {
     "price": 0.06,
     "price_date": "2026-12-29",
-    "shares": 52338864527.0,
+    "shares": null,
     "currency_eeff": "CLP",
     "fx_used": null,
     "revenue": 49051897000.0,
@@ -13187,16 +13214,16 @@
     "cash": 3024003000.0,
     "net_debt": 368265874000.0,
     "net_debt_ebitda": 6.4483,
-    "eps": 0.5678012939059724,
-    "bvps": -2.3832225847324793,
-    "pe": 0.1057,
+    "eps": null,
+    "bvps": null,
+    "pe": null,
     "pb": null,
-    "ev_ebitda": 6.5032,
-    "market_cap": 3140331871.62,
+    "ev_ebitda": null,
+    "market_cap": null,
     "roe": -0.238249,
     "last_eeff_date": "2026-09-30",
-    "dps_norm": null,
-    "yield_norm": null,
+    "dps_norm": 0.443393,
+    "yield_norm": 7.389883,
     "payout": null,
     "fcf_cover": null,
     "fcf_positive_years": 2,
@@ -13273,7 +13300,7 @@
       "real": null,
       "from": null,
       "to": null,
-      "n": 0
+      "n": 1
     },
     "liquidity": {
       "median_volume_20d": 18948795.0,
@@ -13322,14 +13349,14 @@
       {
         "name": "Rentabilidad",
         "group": "price",
-        "status": "fail",
-        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+        "status": "pass",
+        "detail": "Rentabilidad normalizada de 739.0%."
       },
       {
         "name": "P/U",
         "group": "price",
-        "status": "pass",
-        "detail": "P/U de 0.1x."
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
       },
       {
         "name": "Precio máximo",
@@ -13343,11 +13370,11 @@
       "ROE de -23.8%: el mínimo es 15%.",
       "Falta payout; no se imputa un valor.",
       "Historia de dividendos demasiado corta para un horizonte de 30 años.",
-      "No hay dividendo normalizado para medir la renta de hoy.",
+      "Falta P/U o la utilidad no es positiva.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "P/U de 0.1x."
+      "Rentabilidad normalizada de 739.0%."
     ],
     "reasons_casi": [],
     "missing": [
@@ -13366,5 +13393,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2016-05-23",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }

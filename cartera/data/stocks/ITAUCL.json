@@ -12013,8 +12013,10 @@
           {
             "date": "2011-02-21",
             "amount": 2313.952,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12027,8 +12029,10 @@
           {
             "date": "2012-02-23",
             "amount": 2173.992,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12041,8 +12045,10 @@
           {
             "date": "2013-03-04",
             "amount": 793.8091,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12055,8 +12061,10 @@
           {
             "date": "2014-03-10",
             "amount": 1168.8121,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12069,16 +12077,20 @@
           {
             "date": "2015-03-09",
             "amount": 1495.7327,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           },
           {
             "date": "2015-06-25",
             "amount": 6342.5527,
+            "kind": "extraordinario",
             "eventual": true,
             "reasons": [
               "pago muy superior a la mediana histórica; posible eventual o extraordinario"
-            ]
+            ],
+            "source": "yahoo"
           }
         ]
       },
@@ -12091,8 +12103,10 @@
           {
             "date": "2016-03-07",
             "amount": 1376.1091,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12105,8 +12119,10 @@
           {
             "date": "2017-03-22",
             "amount": 5.427001,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12119,8 +12135,10 @@
           {
             "date": "2018-03-20",
             "amount": 201.79802,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12133,8 +12151,10 @@
           {
             "date": "2019-03-14",
             "amount": 450.00003,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12147,8 +12167,10 @@
           {
             "date": "2020-03-16",
             "amount": 1115.8966,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12161,8 +12183,10 @@
           {
             "date": "2022-03-21",
             "amount": 385.23605,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12175,8 +12199,10 @@
           {
             "date": "2023-04-20",
             "amount": 601.48315,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12189,8 +12215,10 @@
           {
             "date": "2024-04-25",
             "amount": 492.12204,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12203,8 +12231,10 @@
           {
             "date": "2025-05-02",
             "amount": 522.26904,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       },
@@ -12217,8 +12247,10 @@
           {
             "date": "2026-04-15",
             "amount": 1187.2706,
+            "kind": "ordinario",
             "eventual": false,
-            "reasons": []
+            "reasons": [],
+            "source": "yahoo"
           }
         ]
       }
@@ -12227,14 +12259,27 @@
       {
         "date": "2015-06-25",
         "amount": 6342.5527,
+        "kind": "extraordinario",
         "eventual": true,
         "reasons": [
           "pago muy superior a la mediana histórica; posible eventual o extraordinario"
-        ]
+        ],
+        "source": "yahoo"
       }
     ],
     "n_payments": 16,
     "normalized": {
+      "dps": 522.26904,
+      "last_year": 2026,
+      "last_ordinary": 1187.2706,
+      "median_3y": 522.26904,
+      "years_used": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    "normalized_total": {
       "dps": 522.26904,
       "last_year": 2026,
       "last_ordinary": 1187.2706,
@@ -12872,5 +12917,15 @@
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-04-15",
     "fundamentals_refreshed": false
-  }
+  },
+  "decision": "Investigar",
+  "calidad": "Sin analizar",
+  "valorizacion": "No valorizable",
+  "valorizacion_fuente": "provisional",
+  "research_disagrees": false,
+  "research_action": null,
+  "research_status": null,
+  "decision_reasons": [
+    "No hay investigación fundamental completa."
+  ]
 }
