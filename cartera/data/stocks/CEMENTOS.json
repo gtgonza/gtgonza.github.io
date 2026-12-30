@@ -1,0 +1,190 @@
+{
+  "ticker": "CEMENTOS",
+  "name": "Cementos Bío Bío",
+  "sector": "Materiales",
+  "kind": "special",
+  "eligible": false,
+  "duplicate_group": null,
+  "last_price_date": null,
+  "last_eeff_date": null,
+  "prices": {
+    "last_close": null,
+    "last_date": null,
+    "first_date": null,
+    "n": null,
+    "change_1d": null,
+    "dates": [],
+    "close": [],
+    "volume": []
+  },
+  "dividends": {
+    "annual": [],
+    "flagged": [],
+    "n_payments": 0,
+    "normalized": {
+      "dps": null,
+      "last_year": null,
+      "median_3y": null,
+      "years_used": []
+    }
+  },
+  "financials": {
+    "source": null,
+    "currency": "CLP",
+    "annual": [],
+    "quarterly": []
+  },
+  "history": [],
+  "metrics": {
+    "price": null,
+    "price_date": null,
+    "shares": null,
+    "currency_eeff": "CLP",
+    "fx_used": null,
+    "revenue": null,
+    "ebitda": null,
+    "net_income": null,
+    "equity": null,
+    "fcf": null,
+    "debt": null,
+    "cash": null,
+    "net_debt": null,
+    "net_debt_ebitda": null,
+    "eps": null,
+    "bvps": null,
+    "pe": null,
+    "pb": null,
+    "ev_ebitda": null,
+    "market_cap": null,
+    "roe": null,
+    "last_eeff_date": null,
+    "dps_norm": null,
+    "yield_norm": null,
+    "payout": null,
+    "fcf_cover": null,
+    "fcf_positive_years": 0,
+    "fcf_observed_years": 0,
+    "fcf_years": [],
+    "assets": null,
+    "operating_income": null,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": null,
+    "equity_assets": null,
+    "net_debt_equity": null,
+    "roe_ex_encaje": null,
+    "income_positive_years": 0,
+    "income_observed_years": 0,
+    "income_years": [],
+    "dividend_cagr": {
+      "nominal": null,
+      "real": null,
+      "from": null,
+      "to": null,
+      "n": 0
+    },
+    "liquidity": {
+      "median_volume_20d": null,
+      "sessions_with_volume_20d": 0,
+      "note": "La liquidez se muestra solo como información; no entra al filtro."
+    },
+    "last_eeff_year": null,
+    "eeff_source": null
+  },
+  "screen": {
+    "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
+    "verdict": "No calza",
+    "max_entry_price": null,
+    "yield_price": null,
+    "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Cotización",
+        "group": "quality",
+        "status": "fail",
+        "detail": "La acción ya no cotiza; se conserva solo como antecedente."
+      },
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta ROE; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
+    "reasons_fail": [
+      "La acción ya no cotiza; se conserva solo como antecedente.",
+      "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada.",
+      "Falta ROE; no se imputa un valor.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
+      "Falta P/U o la utilidad no es positiva.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+    ],
+    "reasons_pass": [],
+    "reasons_casi": [],
+    "missing": [
+      "ROE",
+      "payout",
+      "historia de dividendos"
+    ],
+    "sentence": "Cementos Bío Bío no calza hoy: La acción ya no cotiza; se conserva solo como antecedente."
+  },
+  "note": {
+    "titulo": "Retirada de bolsa",
+    "nota": "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada."
+  },
+  "yield_on_cost": null,
+  "updated_at": "2026-12-30T15:41:22+00:00",
+  "cache": {
+    "last_eeff_date": null,
+    "last_dividend_date": null,
+    "fundamentals_refreshed": true
+  }
+}

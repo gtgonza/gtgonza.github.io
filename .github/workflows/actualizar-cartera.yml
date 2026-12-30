@@ -1,0 +1,55 @@
+name: Actualizar cartera de dividendos
+
+on:
+  schedule:
+    # 21:30 UTC, después del cierre de la Bolsa de Santiago.
+    - cron: "30 21 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "cartera/config.json"
+      - "scripts/cartera/**"
+      - ".github/workflows/actualizar-cartera.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-cartera
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r scripts/cartera/requirements.txt
+
+      - name: Descargar precios, dividendos y estados financieros
+        run: |
+          if [ ! -f cartera/data/snapshot.json ]; then
+            python scripts/cartera/fetch.py --mode full
+          else
+            python scripts/cartera/fetch.py --mode incremental
+          fi
+
+      - name: Commit solo si cambió algo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cartera/data
+          if git diff --cached --quiet; then
+            echo "Nada nuevo: no se hace commit."
+          else
+            git commit -m "Actualiza datos de cartera de dividendos"
+            git push
+          fi

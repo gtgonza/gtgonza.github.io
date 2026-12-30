@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi portafolio — Cartera</title>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a href="../index.html" class="mark">GGM</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../cv.html">Resume</a>
+      <a href="../research.html">Research</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="./" aria-current="page">Cartera</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+  <div class="rule"></div>
+  <main>
+    <nav class="tabs" aria-label="Cartera">
+      <a href="./">Filtro</a>
+      <a href="portafolio.html" aria-current="page">Mi portafolio</a>
+    </nav>
+    <div id="gate"></div>
+    <div id="privado" hidden>
+      <p class="label">Privado</p>
+      <h1>Lo que ya <em>compré</em>.</h1>
+      <p class="lead">Aquí se registran compras, ventas raras y dividendos cobrados. El costo promedio y la renta sobre costo se calculan con esas operaciones.</p>
+      <p class="meta"><button class="btn ghost" id="salir" type="button">Salir</button></p>
+      <div id="content"></div>
+    </div>
+  </main>
+  <footer class="colophon">
+    <div class="who">
+      <img src="../foto_gg.png" alt="Gonzalo González Melo">
+      <div>
+        <div class="nm">Gonzalo González Melo</div>
+        <div class="sub">Applied economist · Santiago</div>
+      </div>
+    </div>
+    <div class="clock"><span class="pulse"></span><span id="clock">Santiago · --:--:--</span></div>
+  </footer>
+</div>
+<script src="firebase-config.js"></script>
+<script src="auth.js"></script>
+<script>
+  carteraBootAuth();
+  carteraAuthReady.then(() => {
+    const s = document.createElement("script");
+    s.src = "portafolio.js";
+    document.body.appendChild(s);
+  });
+</script>
+</body>
+</html>
