@@ -13951,6 +13951,46 @@
         "positive": true
       }
     ],
+    "assets": 6283441356208.384,
+    "operating_income": 44991326471.004,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 936934048.992,
+    "earnings_cover": -92.8289,
+    "commission_cover": null,
+    "debt_equity": 1.3602,
+    "equity_assets": 0.2835,
+    "net_debt_equity": 1.1806,
+    "roe_ex_encaje": null,
+    "income_positive_years": 2,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 761649303993.08,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 232149039456.986,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -7178024342.442,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -438551912026.046,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": -86974601521.56,
+        "positive": false
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.056496,
       "real": -0.098585,
@@ -13969,24 +14009,86 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 4.46x: sobre 4x se descarta."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 1.45 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -4.9%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -9.9% anual entre 2013 y 2023."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "pass",
+        "detail": "Rentabilidad normalizada de 9.2%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 4.46x: sobre 4x se descarta.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
       "ROE de -4.9%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -9.9% anual entre 2013 y 2023.",
       "Falta P/U o la utilidad no es positiva.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -9.9% anual entre 2013 y 2023."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "El flujo libre cubre 1.45 veces el dividendo.",
-      "Rentabilidad normalizada de 9.2% sobre el dividendo prudente."
+      "Rentabilidad normalizada de 9.2%."
     ],
+    "reasons_casi": [],
     "missing": [
-      "P/U",
       "payout"
     ],
     "sentence": "CAP no calza hoy: Deuda neta / EBITDA de 4.46x: sobre 4x se descarta."

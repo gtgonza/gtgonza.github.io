@@ -9088,6 +9088,46 @@
         "positive": true
       }
     ],
+    "assets": 13256444598335.594,
+    "operating_income": 1084663481422.868,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 361059658390.666,
+    "earnings_cover": 1.5297,
+    "commission_cover": null,
+    "debt_equity": 0.547,
+    "equity_assets": 0.4011,
+    "net_debt_equity": 0.4577,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 85153969000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 1252082258000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 633455775000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 145112153000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 552327758580.614,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.055556,
       "real": 0.008242,
@@ -9106,22 +9146,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 1.64x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 3.54 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 10.4%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 53%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 0.8% anual y nominal 5.6% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 4.3%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 10.6x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
       "ROE de 10.4%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 4.3%: el mínimo es 6%."
+      "Rentabilidad normalizada de 4.3%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.64x, dentro del máximo de 2.0x.",
       "El flujo libre cubre 3.54 veces el dividendo.",
-      "P/U de 10.6x.",
       "Payout de 53%, dentro de 40–80%.",
-      "Dividendo real 0.8% anual y nominal 5.6% entre 2016 y 2026."
+      "Dividendo real 0.8% anual y nominal 5.6% entre 2016 y 2026.",
+      "P/U de 10.6x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Enel Chile no calza hoy: Flujo libre positivo en 3 de 5 años; se piden al menos 4."
   },

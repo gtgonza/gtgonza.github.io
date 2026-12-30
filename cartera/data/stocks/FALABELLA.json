@@ -13408,6 +13408,46 @@
         "positive": true
       }
     ],
+    "assets": 26812998391000.0,
+    "operating_income": 2451227096000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 343895128000.0,
+    "earnings_cover": 3.9183,
+    "commission_cover": null,
+    "debt_equity": 0.6215,
+    "equity_assets": 0.2973,
+    "net_debt_equity": 0.4227,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 652030703000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 90188723000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 60640788000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 480943269000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 1347476767000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.049749,
       "real": 0.002695,
@@ -13426,14 +13466,74 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 1.17x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 4 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 3.54 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 16.9%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 21%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 0.3% anual y nominal 5.0% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 12.0x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
+      "Payout de 21%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%.",
       "P/U de 12.0x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.9%: el mínimo es 6%.",
-      "Payout de 21%: se busca un rango 40–80%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.17x, dentro del máximo de 2.0x.",
@@ -13442,8 +13542,9 @@
       "ROE de 16.9%.",
       "Dividendo real 0.3% anual y nominal 5.0% entre 2016 y 2026."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "Falabella no calza hoy: P/U de 12.0x: el máximo de referencia es 12x."
+    "sentence": "Falabella no calza hoy: Payout de 21%: se busca un rango 40–80%."
   },
   "note": {
     "titulo": "Retail",

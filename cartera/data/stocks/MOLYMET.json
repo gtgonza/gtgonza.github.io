@@ -13360,6 +13360,46 @@
         "positive": false
       }
     ],
+    "assets": 1873065745470.554,
+    "operating_income": 166287301576.692,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 35281936452.338,
+    "earnings_cover": 3.0437,
+    "commission_cover": null,
+    "debt_equity": 0.5298,
+    "equity_assets": 0.5172,
+    "net_debt_equity": 0.4518,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 99851280655.404,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 92231500127.582,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 24386996112.908,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 66790453209.558,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 107387846645.98,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.135574,
       "real": 0.084673,
@@ -13378,24 +13418,85 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.24x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -1.45 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 11.1%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 32%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 8.5% anual y nominal 13.6% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.0%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 15.5x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.24x: el máximo del filtro es 2.0x.",
+      "Deuda neta / EBITDA de 2.24x: el máximo es 2.0x.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
       "El flujo libre cubre -1.45 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 11.1%: el mínimo es 15%.",
+      "Payout de 32%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 2.0%: el mínimo de precio es 6%.",
       "P/U de 15.5x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 2.0%: el mínimo es 6%.",
-      "Payout de 32%: se busca un rango 40–80%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Dividendo real 8.5% anual y nominal 13.6% entre 2016 y 2026."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "Molymet no calza hoy: Deuda neta / EBITDA de 2.24x: el máximo del filtro es 2.0x."
+    "sentence": "Molymet no calza hoy: Deuda neta / EBITDA de 2.24x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Minería",

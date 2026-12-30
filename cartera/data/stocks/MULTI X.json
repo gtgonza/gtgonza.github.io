@@ -1124,6 +1124,46 @@
         "positive": true
       }
     ],
+    "assets": 976155834213.948,
+    "operating_income": 41494261226.74,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 0.8717,
+    "equity_assets": 0.2476,
+    "net_debt_equity": 0.8368,
+    "roe_ex_encaje": null,
+    "income_positive_years": 3,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 51865258183.51,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 44547515605.692,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -2521092276.564,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -1282120277.568,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": 8756018530.218,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": null,
       "real": null,
@@ -1141,25 +1181,88 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 4.86x: sobre 4x se descarta."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 2 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 3.6%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 4.86x: sobre 4x se descarta.",
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
-      "No se puede medir si el flujo libre cubre el dividendo.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 3.6%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
-      "No hay dividendo normalizado suficiente.",
-      "Falta payout.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
       "cobertura del dividendo con flujo libre",
-      "P/U",
-      "dividendo normalizado",
       "payout",
       "historia de dividendos"
     ],

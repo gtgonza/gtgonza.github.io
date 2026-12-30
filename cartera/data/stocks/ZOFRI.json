@@ -12837,6 +12837,46 @@
         "positive": true
       }
     ],
+    "assets": 134620318000.0,
+    "operating_income": 16813898000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 14804284000.0,
+    "earnings_cover": 1.348,
+    "commission_cover": null,
+    "debt_equity": null,
+    "equity_assets": 0.4385,
+    "net_debt_equity": null,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": null,
+        "positive": null
+      },
+      {
+        "year": 2022,
+        "net_income": 16572997000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 17734528000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 18505355000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 19956447000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.073732,
       "real": 0.025603,
@@ -12855,21 +12895,69 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "La concesión vence el 29 de septiembre de 2030. A diciembre de 2026 la renovación hasta 2050 no está formalizada. Sin contrato firmado, canon, inversiones y reversión de bienes, no hay valor terminal defendible a 30 años."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 33.8%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 74%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 2.6% anual y nominal 7.4% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "pass",
+        "detail": "Rentabilidad normalizada de 7.5%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 10.7x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "La concesión vence el 29 de septiembre de 2030. A diciembre de 2026 la renovación hasta 2050 no está formalizada. Sin contrato firmado, canon, inversiones y reversión de bienes, no hay valor terminal defendible a 30 años."
+      "La concesión vence el 29 de septiembre de 2030. A diciembre de 2026 la renovación hasta 2050 no está formalizada. Sin contrato firmado, canon, inversiones y reversión de bienes, no hay valor terminal defendible a 30 años.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
       "ROE de 33.8%.",
-      "P/U de 10.7x.",
-      "Rentabilidad normalizada de 7.5% sobre el dividendo prudente.",
       "Payout de 74%, dentro de 40–80%.",
-      "Dividendo real 2.6% anual y nominal 7.4% entre 2016 y 2026."
+      "Dividendo real 2.6% anual y nominal 7.4% entre 2016 y 2026.",
+      "Rentabilidad normalizada de 7.5%.",
+      "P/U de 10.7x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Zofri no calza hoy: La concesión vence el 29 de septiembre de 2030. A diciembre de 2026 la renovación hasta 2050 no está formalizada. Sin contrato firmado, canon, inversiones y reversión de bienes, no hay valor terminal defendible a 30 años."
   },

@@ -13351,6 +13351,46 @@
         "positive": true
       }
     ],
+    "assets": 4284682595000.0,
+    "operating_income": 328348131000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 81908050000.0,
+    "earnings_cover": 1.831,
+    "commission_cover": null,
+    "debt_equity": 1.119,
+    "equity_assets": 0.3721,
+    "net_debt_equity": 1.023,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 23438353000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 101031635000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 112345334000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 120571308000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 149972703000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.04138,
       "real": -0.005299,
@@ -13369,21 +13409,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 4.90x: sobre 4x se descarta."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 6.84 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 9.4%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 30%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "casi",
+        "detail": "Casi: el dividendo real cayó -0.5% anual entre 2016 y 2026. El mínimo es no perder poder de compra."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.3%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 21.1x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 4.90x: sobre 4x se descarta.",
       "ROE de 9.4%: el mínimo es 15%.",
-      "P/U de 21.1x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.3%: el mínimo es 6%.",
       "Payout de 30%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -0.5% anual entre 2016 y 2026."
+      "Rentabilidad normalizada de 1.3%: el mínimo de precio es 6%.",
+      "P/U de 21.1x: el máximo de referencia es 12x.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Flujo libre positivo en 5 de los últimos 5 años.",
       "El flujo libre cubre 6.84 veces el dividendo."
+    ],
+    "reasons_casi": [
+      "Casi: el dividendo real cayó -0.5% anual entre 2016 y 2026. El mínimo es no perder poder de compra."
     ],
     "missing": [],
     "sentence": "Parque Arauco no calza hoy: Deuda neta / EBITDA de 4.90x: sobre 4x se descarta."

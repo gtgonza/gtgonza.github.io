@@ -13726,6 +13726,46 @@
         "positive": false
       }
     ],
+    "assets": 2903070427000.0,
+    "operating_income": 112490261000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 3.0443,
+    "equity_assets": 0.2401,
+    "net_debt_equity": 3.0407,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 16666847000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 22126727000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 14002807000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": -25485664000.0,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": 38275365000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.147415,
       "real": -0.184283,
@@ -13744,21 +13784,82 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 11.83x: sobre 4x se descarta."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 1 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -1.77 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 5.5%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 20%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -18.4% anual entre 2015 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.4%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 15.0x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 11.83x: sobre 4x se descarta.",
       "Flujo libre positivo en 1 de 5 años; se piden al menos 4.",
       "El flujo libre cubre -1.77 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 5.5%: el mínimo es 15%.",
-      "P/U de 15.0x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.4%: el mínimo es 6%.",
       "Payout de 20%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -18.4% anual entre 2015 y 2026."
+      "El dividendo real (ajustado por UF) cayó -18.4% anual entre 2015 y 2026.",
+      "Rentabilidad normalizada de 1.4%: el mínimo de precio es 6%.",
+      "P/U de 15.0x: el máximo de referencia es 12x.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Enel Distribución Chile no calza hoy: Deuda neta / EBITDA de 11.83x: sobre 4x se descarta."
   },

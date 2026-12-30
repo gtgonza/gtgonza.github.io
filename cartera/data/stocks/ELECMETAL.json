@@ -13620,6 +13620,46 @@
         "positive": true
       }
     ],
+    "assets": 1610164834000.0,
+    "operating_income": 107134263000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 27415472000.0,
+    "earnings_cover": 2.1746,
+    "commission_cover": null,
+    "debt_equity": 0.8507,
+    "equity_assets": 0.3806,
+    "net_debt_equity": 0.758,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 34352695000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 41255028000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 47332861000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 66429816000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 59618036000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.054196,
       "real": 0.006943,
@@ -13638,24 +13678,85 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.88x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 2.27 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 9.7%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 45%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 0.7% anual y nominal 5.4% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.1%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 12.9x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.88x: el máximo del filtro es 2.0x.",
+      "Deuda neta / EBITDA de 2.88x: el máximo es 2.0x.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
       "ROE de 9.7%: el mínimo es 15%.",
+      "Rentabilidad normalizada de 3.1%: el mínimo de precio es 6%.",
       "P/U de 12.9x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 3.1%: el mínimo es 6%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "El flujo libre cubre 2.27 veces el dividendo.",
       "Payout de 45%, dentro de 40–80%.",
       "Dividendo real 0.7% anual y nominal 5.4% entre 2016 y 2026."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "Elecmetal no calza hoy: Deuda neta / EBITDA de 2.88x: el máximo del filtro es 2.0x."
+    "sentence": "Elecmetal no calza hoy: Deuda neta / EBITDA de 2.88x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Repuestos de molienda",

@@ -13252,6 +13252,46 @@
         "positive": false
       }
     ],
+    "assets": 697342958821.31,
+    "operating_income": -18336991053.134,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 691399797.118,
+    "earnings_cover": -66.6404,
+    "commission_cover": null,
+    "debt_equity": 0.905,
+    "equity_assets": 0.4141,
+    "net_debt_equity": 0.8557,
+    "roe_ex_encaje": null,
+    "income_positive_years": 3,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": -14679660774.174007,
+        "positive": false
+      },
+      {
+        "year": 2022,
+        "net_income": 516752002.898,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 11644898514.61,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 2281722064.486,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": -46075170135.134,
+        "positive": false
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.145632,
       "real": -0.182272,
@@ -13270,24 +13310,88 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta deuda neta / EBITDA; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 2 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -14.51 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -16.0%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -18.2% anual entre 2015 y 2025."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 0.7%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Falta deuda neta / EBITDA; no se imputa un valor.",
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
       "El flujo libre cubre -14.51 veces el dividendo; se pide al menos 1.2x.",
       "ROE de -16.0%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -18.2% anual entre 2015 y 2025.",
+      "Rentabilidad normalizada de 0.7%: el mínimo de precio es 6%.",
       "Falta P/U o la utilidad no es positiva.",
-      "Rentabilidad normalizada de 0.7%: el mínimo es 6%.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -18.2% anual entre 2015 y 2025."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
       "deuda neta / EBITDA",
-      "P/U",
       "payout"
     ],
     "sentence": "Iansa no calza hoy: Falta deuda neta / EBITDA; no se imputa un valor."

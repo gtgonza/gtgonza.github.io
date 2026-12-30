@@ -18,7 +18,13 @@
     "min_dividend_years": 5,
     "require_non_negative_real_cagr": true,
     "required_yield": 0.07,
-    "extra_margin": 0.15
+    "extra_margin": 0.15,
+    "near_miss_pct": 0.10,
+    "near_miss_real_cagr_floor": -0.01,
+    "bank_min_equity_assets": 0.07,
+    "afp_max_debt_equity": 0.10,
+    "holding_max_net_debt_equity": 0.50,
+    "min_earnings_dividend_cover": 1.2
   },
   "portfolio_limits": {
     "max_weight_company": 0.1,

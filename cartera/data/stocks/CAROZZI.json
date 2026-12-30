@@ -12656,6 +12656,46 @@
         "positive": true
       }
     ],
+    "assets": 1639334054000.0,
+    "operating_income": 173450853000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 222136897000.0,
+    "earnings_cover": 0.4549,
+    "commission_cover": null,
+    "debt_equity": 0.947,
+    "equity_assets": 0.4062,
+    "net_debt_equity": 0.9036,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 63309556000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 88411931000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 110414663000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 135571715000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 101049298000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.083219,
       "real": 0.034665,
@@ -12674,24 +12714,85 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.74x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 530.83 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 15.2%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 0%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 3.5% anual y nominal 8.3% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 4.0%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 0.0x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.74x: el máximo del filtro es 2.0x.",
-      "Rentabilidad normalizada de 4.0%: el mínimo es 6%.",
-      "Payout de 0%: se busca un rango 40–80%."
+      "Deuda neta / EBITDA de 2.74x: el máximo es 2.0x.",
+      "Payout de 0%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 4.0%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Flujo libre positivo en 5 de los últimos 5 años.",
       "El flujo libre cubre 530.83 veces el dividendo.",
       "ROE de 15.2%.",
-      "P/U de 0.0x.",
-      "Dividendo real 3.5% anual y nominal 8.3% entre 2016 y 2026."
+      "Dividendo real 3.5% anual y nominal 8.3% entre 2016 y 2026.",
+      "P/U de 0.0x."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "Carozzi no calza hoy: Deuda neta / EBITDA de 2.74x: el máximo del filtro es 2.0x."
+    "sentence": "Carozzi no calza hoy: Deuda neta / EBITDA de 2.74x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Alimentos",

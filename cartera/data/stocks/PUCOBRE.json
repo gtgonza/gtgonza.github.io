@@ -12797,6 +12797,41 @@
         "positive": true
       }
     ],
+    "assets": 1247870817781.492,
+    "operating_income": 194603873059.55,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 0.4088,
+    "equity_assets": 0.4491,
+    "net_debt_equity": 0.2397,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2012,
+        "net_income": 51263236963.434,
+        "positive": true
+      },
+      {
+        "year": 2013,
+        "net_income": 55718810395.976,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 66194596029.278,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 132833002923.868,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.395707,
       "real": 0.333147,
@@ -12815,15 +12850,77 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 0.54x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta flujo libre de 5 años; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 2.34 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 23.7%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 24%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 33.3% anual y nominal 39.6% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.4%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 16.9x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "No hay cinco años de flujo libre observados.",
+      "Falta flujo libre de 5 años; no se imputa un valor.",
+      "Payout de 24%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 1.4%: el mínimo de precio es 6%.",
       "P/U de 16.9x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.4%: el mínimo es 6%.",
-      "Payout de 24%: se busca un rango 40–80%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 0.54x, dentro del máximo de 2.0x.",
@@ -12831,10 +12928,11 @@
       "ROE de 23.7%.",
       "Dividendo real 33.3% anual y nominal 39.6% entre 2016 y 2026."
     ],
+    "reasons_casi": [],
     "missing": [
       "flujo libre de 5 años"
     ],
-    "sentence": "Pucobre no calza hoy: No hay cinco años de flujo libre observados."
+    "sentence": "Pucobre no calza hoy: Falta flujo libre de 5 años; no se imputa un valor."
   },
   "note": {
     "titulo": "Mina con vida finita",

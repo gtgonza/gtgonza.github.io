@@ -13358,6 +13358,46 @@
         "positive": false
       }
     ],
+    "assets": 5360420572375.922,
+    "operating_income": 468849194963.352,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 55138363315.186,
+    "earnings_cover": 4.1519,
+    "commission_cover": null,
+    "debt_equity": 0.7692,
+    "equity_assets": 0.3321,
+    "net_debt_equity": 0.7189,
+    "roe_ex_encaje": null,
+    "income_positive_years": 3,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 48669203549.284,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": -399397931241.854,
+        "positive": false
+      },
+      {
+        "year": 2023,
+        "net_income": -422292202384.164,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": 234532468178.106,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 228931410683.474,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.022714,
       "real": -0.023128,
@@ -13376,24 +13416,86 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "casi",
+        "detail": "Casi: deuda neta / EBITDA de 2.02x, apenas sobre el máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 0 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -5.99 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 12.9%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 24%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -2.3% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 9.0x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.02x: el máximo del filtro es 2.0x.",
       "Flujo libre positivo en 0 de 5 años; se piden al menos 4.",
       "El flujo libre cubre -5.99 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 12.9%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 3.0%: el mínimo es 6%.",
       "Payout de 24%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -2.3% anual entre 2016 y 2026."
+      "El dividendo real (ajustado por UF) cayó -2.3% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "P/U de 9.0x."
     ],
+    "reasons_casi": [
+      "Casi: deuda neta / EBITDA de 2.02x, apenas sobre el máximo de 2.0x."
+    ],
     "missing": [],
-    "sentence": "Engie Energía Chile no calza hoy: Deuda neta / EBITDA de 2.02x: el máximo del filtro es 2.0x."
+    "sentence": "Engie Energía Chile no calza hoy: Flujo libre positivo en 0 de 5 años; se piden al menos 4."
   },
   "note": {
     "titulo": "Transición fuera del carbón",

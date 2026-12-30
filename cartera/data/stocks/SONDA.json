@@ -13431,6 +13431,46 @@
         "positive": true
       }
     ],
+    "assets": 1468863816000.0,
+    "operating_income": 58645135000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 15622235000.0,
+    "earnings_cover": 1.0862,
+    "commission_cover": null,
+    "debt_equity": 0.1418,
+    "equity_assets": 0.3937,
+    "net_debt_equity": -0.0331,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 34864310000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 35501640000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 38150872000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 31900746000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 16969016000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.156685,
       "real": -0.194486,
@@ -13449,21 +13489,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Caja neta: la empresa tiene más caja que deuda."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 18.20 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 2.9%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "casi",
+        "detail": "Casi: payout de 85%, apenas fuera del rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -19.4% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 12.6x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "ROE de 2.9%: el mínimo es 15%.",
+      "El dividendo real (ajustado por UF) cayó -19.4% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 1.9%: el mínimo de precio es 6%.",
       "P/U de 12.6x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.9%: el mínimo es 6%.",
-      "Payout de 85%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -19.4% anual entre 2016 y 2026."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Caja neta: la empresa tiene más caja que deuda.",
       "Flujo libre positivo en 5 de los últimos 5 años.",
       "El flujo libre cubre 18.20 veces el dividendo."
+    ],
+    "reasons_casi": [
+      "Casi: payout de 85%, apenas fuera del rango 40–80%."
     ],
     "missing": [],
     "sentence": "Sonda no calza hoy: ROE de 2.9%: el mínimo es 15%."

@@ -4625,6 +4625,46 @@
         "positive": false
       }
     ],
+    "assets": 103408188000.0,
+    "operating_income": 23322000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 169680000.0,
+    "earnings_cover": 96.4217,
+    "commission_cover": null,
+    "debt_equity": 0.0002,
+    "equity_assets": 0.7563,
+    "net_debt_equity": -0.0041,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": null,
+        "positive": null
+      },
+      {
+        "year": 2022,
+        "net_income": 3937281000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 3280639000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 5319720000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 16360834000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.42486,
       "real": 0.342886,
@@ -4643,21 +4683,69 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Buena parte del resultado proviene de revalorización de propiedades, no de caja distribuible. Las tasaciones no financian dividendos. Queda fuera del filtro por defecto."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 20.9%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 1%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 34.3% anual y nominal 42.5% entre 2021 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 0.3%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 1.4x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Buena parte del resultado proviene de revalorización de propiedades, no de caja distribuible. Las tasaciones no financian dividendos. Queda fuera del filtro por defecto.",
-      "Rentabilidad normalizada de 0.3%: el mínimo es 6%.",
-      "Payout de 1%: se busca un rango 40–80%."
+      "Payout de 1%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 0.3%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
       "ROE de 20.9%.",
-      "P/U de 1.4x.",
-      "Dividendo real 34.3% anual y nominal 42.5% entre 2021 y 2026."
+      "Dividendo real 34.3% anual y nominal 42.5% entre 2021 y 2026.",
+      "P/U de 1.4x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Gasco Inversiones no calza hoy: Buena parte del resultado proviene de revalorización de propiedades, no de caja distribuible. Las tasaciones no financian dividendos. Queda fuera del filtro por defecto."
   },

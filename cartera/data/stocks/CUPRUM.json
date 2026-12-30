@@ -9692,6 +9692,46 @@
         "positive": true
       }
     ],
+    "assets": 932924414000.0,
+    "operating_income": 132514101000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 78372874000.0,
+    "earnings_cover": 1.3361,
+    "commission_cover": null,
+    "debt_equity": 0.0053,
+    "equity_assets": 0.6991,
+    "net_debt_equity": -0.138,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": null,
+        "positive": null
+      },
+      {
+        "year": 2022,
+        "net_income": 67172216000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 73863258000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 79040616000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 104713769000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.003274,
       "real": -0.047951,
@@ -9710,22 +9750,87 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda / patrimonio",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda / patrimonio de 0.5%, dentro del máximo de 10%.",
+        "exempted": "Deuda neta / EBITDA",
+        "substitute": "Deuda financiera / patrimonio. Una AFP debe operar casi sin apalancamiento."
+      },
+      {
+        "name": "Utilidad sin encaje",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta utilidad sin resultado del encaje; no se imputa un valor.",
+        "exempted": "ROE contable, flujo libre y cobertura con flujo libre",
+        "substitute": "Utilidad sin resultado del encaje, y dividendo cubierto por la utilidad de comisiones. El EEFF disponible no separa el encaje; hay que cargarlo en cartera/afp_ajustes.json."
+      },
+      {
+        "name": "Cobertura con comisiones",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta dividendo cubierto por utilidad de comisiones; no se imputa un valor.",
+        "exempted": "ROE contable, flujo libre y cobertura con flujo libre",
+        "substitute": "Utilidad sin resultado del encaje, y dividendo cubierto por la utilidad de comisiones. El EEFF disponible no separa el encaje; hay que cargarlo en cartera/afp_ajustes.json."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 76%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -4.8% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 5.6%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 10.2x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Rentabilidad normalizada de 5.6%: el mínimo es 6%.",
-      "El dividendo real (ajustado por UF) cayó -4.8% anual entre 2016 y 2026."
+      "Falta utilidad sin resultado del encaje; no se imputa un valor.",
+      "Falta dividendo cubierto por utilidad de comisiones; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -4.8% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 5.6%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
-      "ROE de 16.1%.",
-      "P/U de 10.2x.",
-      "Payout de 76%, dentro de 40–80%."
+      "Deuda / patrimonio de 0.5%, dentro del máximo de 10%.",
+      "Payout de 76%, dentro de 40–80%.",
+      "P/U de 10.2x."
     ],
-    "missing": [],
-    "sentence": "AFP Cuprum no calza hoy: Rentabilidad normalizada de 5.6%: el mínimo es 6%."
+    "reasons_casi": [],
+    "missing": [
+      "utilidad sin resultado del encaje",
+      "dividendo cubierto por utilidad de comisiones"
+    ],
+    "sentence": "AFP Cuprum no calza hoy: Falta utilidad sin resultado del encaje; no se imputa un valor."
   },
   "note": {
     "titulo": "AFP",

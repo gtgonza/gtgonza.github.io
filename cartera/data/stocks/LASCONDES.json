@@ -1124,6 +1124,46 @@
         "positive": false
       }
     ],
+    "assets": 650295006000.0,
+    "operating_income": -68948671000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 1.228,
+    "equity_assets": 0.3002,
+    "net_debt_equity": 1.1855,
+    "roe_ex_encaje": null,
+    "income_positive_years": 2,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 18416735000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 4046699000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -3401027000.0,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -78463379000.0,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": -65468017000.0,
+        "positive": false
+      }
+    ],
     "dividend_cagr": {
       "nominal": null,
       "real": null,
@@ -1141,26 +1181,91 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta deuda neta / EBITDA; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -33.5%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Falta deuda neta / EBITDA; no se imputa un valor.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
-      "No se puede medir si el flujo libre cubre el dividendo.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de -33.5%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
-      "No hay dividendo normalizado suficiente.",
-      "Falta payout.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
       "deuda neta / EBITDA",
       "cobertura del dividendo con flujo libre",
-      "P/U",
-      "dividendo normalizado",
       "payout",
       "historia de dividendos"
     ],

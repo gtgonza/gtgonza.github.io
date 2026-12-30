@@ -10055,6 +10055,46 @@
         "positive": true
       }
     ],
+    "assets": 225468495000.0,
+    "operating_income": 30309531000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 20197145000.0,
+    "earnings_cover": 1.2917,
+    "commission_cover": null,
+    "debt_equity": 0.4863,
+    "equity_assets": 0.5424,
+    "net_debt_equity": 0.3848,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 20701520000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 29060301000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 23896013000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 26317615000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 26088023000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.129212,
       "real": 0.078596,
@@ -10073,22 +10113,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 1.18x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre 0.97 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 21.3%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 77%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 7.9% anual y nominal 12.9% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "pass",
+        "detail": "Rentabilidad normalizada de 6.1%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 15.4x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "El flujo libre cubre 0.97 veces el dividendo; se pide al menos 1.2x.",
-      "P/U de 15.4x: el máximo de referencia es 12x."
+      "P/U de 15.4x: el máximo de referencia es 12x.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.18x, dentro del máximo de 2.0x.",
       "Flujo libre positivo en 5 de los últimos 5 años.",
       "ROE de 21.3%.",
-      "Rentabilidad normalizada de 6.1% sobre el dividendo prudente.",
       "Payout de 77%, dentro de 40–80%.",
-      "Dividendo real 7.9% anual y nominal 12.9% entre 2016 y 2026."
+      "Dividendo real 7.9% anual y nominal 12.9% entre 2016 y 2026.",
+      "Rentabilidad normalizada de 6.1%."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Oxiquim no calza hoy: El flujo libre cubre 0.97 veces el dividendo; se pide al menos 1.2x."
   },

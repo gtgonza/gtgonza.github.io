@@ -65,6 +65,20 @@
     "fcf_positive_years": 0,
     "fcf_observed_years": 0,
     "fcf_years": [],
+    "assets": null,
+    "operating_income": null,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": null,
+    "equity_assets": null,
+    "net_debt_equity": null,
+    "roe_ex_encaje": null,
+    "income_positive_years": 0,
+    "income_observed_years": 0,
+    "income_years": [],
     "dividend_cagr": {
       "nominal": null,
       "real": null,
@@ -82,26 +96,81 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Cotización",
+        "group": "quality",
+        "status": "fail",
+        "detail": "La acción ya no cotiza; se conserva solo como antecedente."
+      },
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta ROE; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "La acción ya no cotiza; se conserva solo como antecedente.",
       "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada.",
-      "Falta ROE.",
+      "Falta ROE; no se imputa un valor.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
-      "No hay dividendo normalizado suficiente.",
-      "Falta payout.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
-    "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo."
-    ],
+    "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
       "ROE",
-      "P/U",
-      "dividendo normalizado",
       "payout",
       "historia de dividendos"
     ],

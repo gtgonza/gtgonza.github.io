@@ -13626,6 +13626,46 @@
         "positive": true
       }
     ],
+    "assets": 1737156504000.0,
+    "operating_income": 103521870000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 32556227000.0,
+    "earnings_cover": 2.0647,
+    "commission_cover": null,
+    "debt_equity": 0.2272,
+    "equity_assets": 0.4941,
+    "net_debt_equity": 0.1604,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 98809935000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 87212576000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 43126287000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 77420064000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 67220320000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.035764,
       "real": -0.010662,
@@ -13644,22 +13684,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 0.99x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 2 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre 0.97 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 7.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 47%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -1.1% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 4.8%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 9.3x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
       "El flujo libre cubre 0.97 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 7.8%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 4.8%: el mínimo es 6%.",
-      "El dividendo real (ajustado por UF) cayó -1.1% anual entre 2016 y 2026."
+      "El dividendo real (ajustado por UF) cayó -1.1% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 4.8%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 0.99x, dentro del máximo de 2.0x.",
-      "P/U de 9.3x.",
-      "Payout de 47%, dentro de 40–80%."
+      "Payout de 47%, dentro de 40–80%.",
+      "P/U de 9.3x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Viña Concha y Toro no calza hoy: Flujo libre positivo en 2 de 5 años; se piden al menos 4."
   },

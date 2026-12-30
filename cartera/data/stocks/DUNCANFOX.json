@@ -13374,6 +13374,46 @@
         "positive": true
       }
     ],
+    "assets": 386484903000.0,
+    "operating_income": 35623195000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 11728658000.0,
+    "earnings_cover": 1.6587,
+    "commission_cover": null,
+    "debt_equity": 0.3141,
+    "equity_assets": 0.5698,
+    "net_debt_equity": 0.0816,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 21759663000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 18908724000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 15972471000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 20920014000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 19454262000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.007793,
       "real": -0.03738,
@@ -13392,20 +13432,85 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / patrimonio de 0.08x, dentro del máximo de 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 4.41 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 8.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 32%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -3.7% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 4.0%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 7.6x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "ROE de 8.8%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 4.0%: el mínimo es 6%.",
       "Payout de 32%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -3.7% anual entre 2016 y 2026."
+      "El dividendo real (ajustado por UF) cayó -3.7% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 4.0%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
+      "Deuda neta / patrimonio de 0.08x, dentro del máximo de 0.50x.",
+      "Flujo libre positivo en 5 de los últimos 5 años.",
+      "El flujo libre cubre 4.41 veces el dividendo.",
       "P/U de 7.6x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Duncan Fox no calza hoy: ROE de 8.8%: el mínimo es 15%."
   },

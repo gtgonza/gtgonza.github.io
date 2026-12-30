@@ -13385,6 +13385,46 @@
         "positive": false
       }
     ],
+    "assets": 34450919099160.668,
+    "operating_income": 1485424692799.604,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 1.4242,
+    "equity_assets": 0.2663,
+    "net_debt_equity": 1.1467,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 1224836828403.806,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 949989485279.928,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 240821843449.958,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 675563351542.11,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 534595870767.454,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.924804,
       "real": 0.838528,
@@ -13403,22 +13443,87 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / patrimonio de 1.15x: el máximo del holding es 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -1.88 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 5.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 36%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 83.9% anual y nominal 92.5% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.5%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 6.4x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
+      "Deuda neta / patrimonio de 1.15x: el máximo del holding es 0.50x.",
+      "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
+      "El flujo libre cubre -1.88 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 5.8%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 2.5%: el mínimo es 6%.",
-      "Payout de 36%: se busca un rango 40–80%."
+      "Payout de 36%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 2.5%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
-      "P/U de 6.4x.",
-      "Dividendo real 83.9% anual y nominal 92.5% entre 2016 y 2026."
+      "Dividendo real 83.9% anual y nominal 92.5% entre 2016 y 2026.",
+      "P/U de 6.4x."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "AntarChile no calza hoy: ROE de 5.8%: el mínimo es 15%."
+    "sentence": "AntarChile no calza hoy: Deuda neta / patrimonio de 1.15x: el máximo del holding es 0.50x."
   },
   "note": {
     "titulo": "Energía",

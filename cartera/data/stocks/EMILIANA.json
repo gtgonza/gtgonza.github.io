@@ -13332,6 +13332,46 @@
         "positive": true
       }
     ],
+    "assets": 68852533000.0,
+    "operating_income": 990208000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 0.8855,
+    "equity_assets": 0.4805,
+    "net_debt_equity": 0.878,
+    "roe_ex_encaje": null,
+    "income_positive_years": 2,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 2711732000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 1075903000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -548797000.0,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -179016000.0,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": -195679000.0,
+        "positive": false
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.129449,
       "real": -0.168284,
@@ -13350,24 +13390,86 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 9.42x: sobre 4x se descarta."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 2 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 6.84 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -0.6%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -16.8% anual entre 2013 y 2023."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.9%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 9.42x: sobre 4x se descarta.",
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
       "ROE de -0.6%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -16.8% anual entre 2013 y 2023.",
+      "Rentabilidad normalizada de 2.9%: el mínimo de precio es 6%.",
       "Falta P/U o la utilidad no es positiva.",
-      "Rentabilidad normalizada de 2.9%: el mínimo es 6%.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -16.8% anual entre 2013 y 2023."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "El flujo libre cubre 6.84 veces el dividendo."
     ],
+    "reasons_casi": [],
     "missing": [
-      "P/U",
       "payout"
     ],
     "sentence": "Viñedos Emiliana no calza hoy: Deuda neta / EBITDA de 9.42x: sobre 4x se descarta."

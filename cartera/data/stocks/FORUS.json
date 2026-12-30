@@ -13485,6 +13485,46 @@
         "positive": true
       }
     ],
+    "assets": 386918404000.0,
+    "operating_income": 38706126000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 12107533000.0,
+    "earnings_cover": 2.2674,
+    "commission_cover": null,
+    "debt_equity": 0.0023,
+    "equity_assets": 0.6599,
+    "net_debt_equity": -0.1077,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 39349616000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 31542741000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 28860103000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 30093199000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 27452465000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.013631,
       "real": -0.057843,
@@ -13503,28 +13543,92 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Caja neta: la empresa tiene más caja que deuda."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 4 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 10.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "No se puede medir si el flujo libre cubre el dividendo.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 10.8%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%.",
       "Falta P/U o la utilidad no es positiva.",
-      "Rentabilidad normalizada de 3.0%: el mínimo es 6%.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2016 y 2026."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Caja neta: la empresa tiene más caja que deuda.",
       "Flujo libre positivo en 4 de los últimos 5 años."
     ],
+    "reasons_casi": [],
     "missing": [
       "cobertura del dividendo con flujo libre",
-      "P/U",
       "payout"
     ],
-    "sentence": "Forus no calza hoy: No se puede medir si el flujo libre cubre el dividendo."
+    "sentence": "Forus no calza hoy: Falta cobertura del dividendo con flujo libre; no se imputa un valor."
   },
   "note": {
     "titulo": "Retail",

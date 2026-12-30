@@ -79,6 +79,27 @@ def yahoo_to_rows(payload: dict) -> list[dict]:
     return rows
 
 
+def apply_afp_adjustments(ticker: str, financials: dict, adjustments: dict) -> dict:
+    """Copia utilidad sin encaje y utilidad de comisiones si el dueño las cargó a mano."""
+    block = (adjustments or {}).get(ticker) or {}
+    years = block.get("years") or {}
+    if not years:
+        return financials
+    financials = dict(financials)
+    annual = []
+    for row in financials.get("annual") or []:
+        item = dict(row)
+        year = str(item.get("period_end") or "")[:4]
+        extra = years.get(year) or {}
+        if extra.get("earnings_ex_encaje") is not None:
+            item["earnings_ex_encaje"] = extra["earnings_ex_encaje"]
+        if extra.get("commission_earnings") is not None:
+            item["commission_earnings"] = extra["commission_earnings"]
+        annual.append(item)
+    financials["annual"] = annual
+    return financials
+
+
 def apply_eventual_flags(divs: dict, notes: dict) -> dict:
     for flag in notes.get("eventuales") or []:
         for row in divs.get("annual") or []:
@@ -232,6 +253,7 @@ def main() -> None:
 
     config = load_config()
     notes = load_json(ROOT / "cartera" / "notas.json", {})
+    afp_adjustments = load_json(ROOT / "cartera" / "afp_ajustes.json", {})
     stocks = list(config["stocks"])
     if args.limit:
         stocks = stocks[: args.limit]
@@ -331,14 +353,14 @@ def main() -> None:
         # (3) fundamentos solo si cambió EEFF o dividendo; si no, cache
         if fundamentals_changed:
             divs = fresh_divs
-            metrics = latest_metrics(stock, prices, financials, divs, uf, fx_last)
             log(f"  fundamentos actualizados eeff={bool(new_rows)} div={new_div}")
         else:
             stats["cached"] += 1
             divs = cached_div or fresh_divs
-            metrics = dict(existing.get("metrics") or {})
-            metrics = refresh_price_bits(metrics, prices, config["filters"])
-            log("  sin EEFF ni dividendo nuevo: se reusa caché y se actualiza precio")
+            log("  sin EEFF ni dividendo nuevo: se reusan estados cacheados")
+        # Los ratios se recalculan desde los estados ya guardados. No se vuelve a bajar el XBRL.
+        financials = apply_afp_adjustments(ticker, financials, afp_adjustments)
+        metrics = latest_metrics(stock, prices, financials, divs, uf, fx_last)
 
         # (4) veredicto con precio de hoy, para todas
         verdict = evaluate(stock, metrics, config["filters"], notes)
@@ -408,6 +430,9 @@ def main() -> None:
                 "last_eeff_date": eeff_date,
                 "verdict": verdict["verdict"],
                 "passes_filters": verdict["passes_filters"],
+                "passes_quality": verdict.get("passes_quality"),
+                "passes_price": verdict.get("passes_price"),
+                "casi": verdict.get("casi"),
                 "max_entry_price": verdict["max_entry_price"],
                 "price_vs_max": verdict["price_vs_max"],
                 "yield_norm": metrics.get("yield_norm"),

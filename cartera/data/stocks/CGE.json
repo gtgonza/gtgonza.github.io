@@ -13168,6 +13168,46 @@
         "positive": false
       }
     ],
+    "assets": 4117314052000.0,
+    "operating_income": 130270136000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 29009458000.0,
+    "earnings_cover": 0.4137,
+    "commission_cover": null,
+    "debt_equity": 0.3644,
+    "equity_assets": 0.3562,
+    "net_debt_equity": 0.3451,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 5325189000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 38433181000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 12089319000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 87697692000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 11999920000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.275908,
       "real": -0.308364,
@@ -13186,23 +13226,84 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.28x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 2 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -54.03 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 0.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 221%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -30.8% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 0.8%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 37.9x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.28x: el máximo del filtro es 2.0x.",
+      "Deuda neta / EBITDA de 2.28x: el máximo es 2.0x.",
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
       "El flujo libre cubre -54.03 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 0.8%: el mínimo es 15%.",
-      "P/U de 37.9x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 0.8%: el mínimo es 6%.",
       "Payout de 221%: se busca un rango 40–80%.",
-      "El dividendo real (ajustado por UF) cayó -30.8% anual entre 2016 y 2026."
+      "El dividendo real (ajustado por UF) cayó -30.8% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 0.8%: el mínimo de precio es 6%.",
+      "P/U de 37.9x: el máximo de referencia es 12x.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "CGE no calza hoy: Deuda neta / EBITDA de 2.28x: el máximo del filtro es 2.0x."
+    "sentence": "CGE no calza hoy: Deuda neta / EBITDA de 2.28x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Utilities",

@@ -13228,6 +13228,46 @@
         "positive": false
       }
     ],
+    "assets": 320227176000.0,
+    "operating_income": 51337829000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": -2.9766,
+    "equity_assets": -0.3895,
+    "net_debt_equity": -2.9524,
+    "roe_ex_encaje": null,
+    "income_positive_years": 1,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": -76345205000.0,
+        "positive": false
+      },
+      {
+        "year": 2022,
+        "net_income": -57444274000.0,
+        "positive": false
+      },
+      {
+        "year": 2023,
+        "net_income": -89789250000.0,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -172994387000.0,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": 29718075000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": null,
       "real": null,
@@ -13245,24 +13285,71 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -23.8%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años.",
       "ROE de -23.8%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
-      "No hay dividendo normalizado suficiente.",
-      "Falta payout.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
-    "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo."
-    ],
+    "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
-      "P/U",
-      "dividendo normalizado",
       "payout",
       "historia de dividendos"
     ],

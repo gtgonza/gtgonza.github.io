@@ -12709,6 +12709,46 @@
         "positive": false
       }
     ],
+    "assets": 81565560000000.0,
+    "operating_income": null,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 242651000000.0,
+    "earnings_cover": 4.1047,
+    "commission_cover": null,
+    "debt_equity": 1.7812,
+    "equity_assets": 0.0913,
+    "net_debt_equity": 1.0767,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": null,
+        "positive": null
+      },
+      {
+        "year": 2022,
+        "net_income": 820822000000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 682468000000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 801642000000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 996006000000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.09248,
       "real": 0.043511,
@@ -12727,22 +12767,93 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Patrimonio / activos",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Patrimonio / activos de 9.1%, sobre el mínimo de 7%.",
+        "exempted": "Deuda neta / EBITDA",
+        "substitute": "Patrimonio / activos, porque en un banco los depósitos son financiamiento del negocio y el EBITDA no se lee igual."
+      },
+      {
+        "name": "Utilidad positiva",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta utilidad de 5 años; no se imputa un valor.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "Cobertura con utilidad",
+        "group": "quality",
+        "status": "pass",
+        "detail": "La utilidad cubre 4.10 veces el dividendo.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 13.4%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 24%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 4.4% anual y nominal 9.2% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 1.8%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 13.7x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
+      "Falta utilidad de 5 años; no se imputa un valor.",
       "ROE de 13.4%: el mínimo es 15%.",
+      "Payout de 24%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 1.8%: el mínimo de precio es 6%.",
       "P/U de 13.7x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 1.8%: el mínimo es 6%.",
-      "Payout de 24%: se busca un rango 40–80%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
+      "Patrimonio / activos de 9.1%, sobre el mínimo de 7%.",
+      "La utilidad cubre 4.10 veces el dividendo.",
       "Dividendo real 4.4% anual y nominal 9.2% entre 2016 y 2026."
     ],
-    "missing": [],
-    "sentence": "Bci no calza hoy: ROE de 13.4%: el mínimo es 15%."
+    "reasons_casi": [],
+    "missing": [
+      "utilidad de 5 años"
+    ],
+    "sentence": "Bci no calza hoy: Falta utilidad de 5 años; no se imputa un valor."
   },
   "note": {
     "titulo": "Bancos",

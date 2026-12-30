@@ -13345,6 +13345,46 @@
         "positive": true
       }
     ],
+    "assets": 18123192360149.707,
+    "operating_income": 2399391529511.708,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 621726627963.846,
+    "earnings_cover": 2.4125,
+    "commission_cover": null,
+    "debt_equity": 3.1924,
+    "equity_assets": 0.0763,
+    "net_debt_equity": 1.5945,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": -4774553245925.306,
+        "positive": false
+      },
+      {
+        "year": 2022,
+        "net_income": 1339210000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 581831000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 1003682381262.952,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 1499899912920.544,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.082341,
       "real": -0.122458,
@@ -13363,21 +13403,69 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 108.5%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 46%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -12.2% anual entre 2013 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 0.2%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 10.0x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años.",
-      "Rentabilidad normalizada de 0.2%: el mínimo es 6%.",
-      "El dividendo real (ajustado por UF) cayó -12.2% anual entre 2013 y 2026."
+      "El dividendo real (ajustado por UF) cayó -12.2% anual entre 2013 y 2026.",
+      "Rentabilidad normalizada de 0.2%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
       "ROE de 108.5%.",
-      "P/U de 10.0x.",
-      "Payout de 46%, dentro de 40–80%."
+      "Payout de 46%, dentro de 40–80%.",
+      "P/U de 10.0x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "LATAM Airlines no calza hoy: Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años."
   },

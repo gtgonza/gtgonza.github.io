@@ -12748,6 +12748,46 @@
         "positive": true
       }
     ],
+    "assets": 853721033000.0,
+    "operating_income": -1363782000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 0.1049,
+    "equity_assets": 0.8848,
+    "net_debt_equity": 0.1,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 4,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": null,
+        "positive": null
+      },
+      {
+        "year": 2022,
+        "net_income": 110107272000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 109163047000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 101176441000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 139337831000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.106637,
       "real": 0.057034,
@@ -12766,22 +12806,93 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / patrimonio de 0.10x, dentro del máximo de 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Utilidad positiva",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta utilidad de 5 años; no se imputa un valor.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "Cobertura con utilidad",
+        "group": "quality",
+        "status": "pass",
+        "detail": "La utilidad cubre 3.01 veces el dividendo.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 18.4%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 24%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 5.7% anual y nominal 10.7% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.7%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 9.1x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Rentabilidad normalizada de 3.7%: el mínimo es 6%.",
-      "Payout de 24%: se busca un rango 40–80%."
+      "Falta utilidad de 5 años; no se imputa un valor.",
+      "Payout de 24%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 3.7%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
+      "Deuda neta / patrimonio de 0.10x, dentro del máximo de 0.50x.",
+      "La utilidad cubre 3.01 veces el dividendo.",
       "ROE de 18.4%.",
-      "P/U de 9.1x.",
-      "Dividendo real 5.7% anual y nominal 10.7% entre 2016 y 2026."
+      "Dividendo real 5.7% anual y nominal 10.7% entre 2016 y 2026.",
+      "P/U de 9.1x."
     ],
-    "missing": [],
-    "sentence": "Banvida no calza hoy: Rentabilidad normalizada de 3.7%: el mínimo es 6%."
+    "reasons_casi": [],
+    "missing": [
+      "utilidad de 5 años"
+    ],
+    "sentence": "Banvida no calza hoy: Falta utilidad de 5 años; no se imputa un valor."
   },
   "note": {
     "titulo": "Financiero",

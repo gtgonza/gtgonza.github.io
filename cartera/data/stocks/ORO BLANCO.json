@@ -1124,6 +1124,46 @@
         "positive": null
       }
     ],
+    "assets": 2637674815905.68,
+    "operating_income": -4412425153.97,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": null,
+    "earnings_cover": null,
+    "commission_cover": null,
+    "debt_equity": 0.1846,
+    "equity_assets": 0.7522,
+    "net_debt_equity": 0.1457,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 222044123551.41,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 658860858374.882,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 357432120970.72003,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": -84747328475.272,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": 93500264985.592,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": null,
       "real": null,
@@ -1141,24 +1181,100 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Tesis a 30 años",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años."
+      },
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / patrimonio de 0.15x, dentro del máximo de 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Utilidad positiva",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Utilidad positiva en 4 de los últimos 5 años.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "Cobertura con utilidad",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con utilidad; no se imputa un valor.",
+        "exempted": "Flujo libre positivo y cobertura con flujo libre",
+        "substitute": "Utilidad positiva en 4 de 5 años y dividendo cubierto al menos 1,2 veces por la utilidad. El flujo libre bancario o de holding no se lee como el de una empresa industrial."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 4.7%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay dividendo normalizado para medir la renta de hoy."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "Queda fuera del filtro por defecto: situación especial, concesión o tesis que no calza con comprar y mantener 30 años.",
+      "Falta cobertura del dividendo con utilidad; no se imputa un valor.",
       "ROE de 4.7%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "Historia de dividendos demasiado corta para un horizonte de 30 años.",
+      "No hay dividendo normalizado para medir la renta de hoy.",
       "Falta P/U o la utilidad no es positiva.",
-      "No hay dividendo normalizado suficiente.",
-      "Falta payout.",
-      "Historia de dividendos demasiado corta para un horizonte de 30 años."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo."
+      "Deuda neta / patrimonio de 0.15x, dentro del máximo de 0.50x.",
+      "Utilidad positiva en 4 de los últimos 5 años."
     ],
+    "reasons_casi": [],
     "missing": [
-      "P/U",
-      "dividendo normalizado",
+      "cobertura del dividendo con utilidad",
       "payout",
       "historia de dividendos"
     ],

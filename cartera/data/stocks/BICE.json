@@ -13345,6 +13345,46 @@
         "positive": true
       }
     ],
+    "assets": 35313716687000.0,
+    "operating_income": 309476998000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 204120621000.0,
+    "earnings_cover": 1.0036,
+    "commission_cover": null,
+    "debt_equity": 3.7397,
+    "equity_assets": 0.0699,
+    "net_debt_equity": 3.0818,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 197661084000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 221664891000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 223818726000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 198970532000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 204865052000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.138016,
       "real": 0.087006,
@@ -13363,22 +13403,87 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / patrimonio de 3.08x: el máximo del holding es 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 2.88 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 8.3%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Payout de 112%: se busca un rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 8.7% anual y nominal 13.8% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.5%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 20.6x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
+      "Deuda neta / patrimonio de 3.08x: el máximo del holding es 0.50x.",
+      "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
       "ROE de 8.3%: el mínimo es 15%.",
+      "Payout de 112%: se busca un rango 40–80%.",
+      "Rentabilidad normalizada de 2.5%: el mínimo de precio es 6%.",
       "P/U de 20.6x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 2.5%: el mínimo es 6%.",
-      "Payout de 112%: se busca un rango 40–80%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo.",
+      "El flujo libre cubre 2.88 veces el dividendo.",
       "Dividendo real 8.7% anual y nominal 13.8% entre 2016 y 2026."
     ],
+    "reasons_casi": [],
     "missing": [],
-    "sentence": "Bicecorp no calza hoy: ROE de 8.3%: el mínimo es 15%."
+    "sentence": "Bicecorp no calza hoy: Deuda neta / patrimonio de 3.08x: el máximo del holding es 0.50x."
   },
   "note": {
     "titulo": "Bancos",

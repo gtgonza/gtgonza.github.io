@@ -13664,6 +13664,46 @@
         "positive": true
       }
     ],
+    "assets": 14901525113231.36,
+    "operating_income": 1091121340449.144,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 4389823674.718,
+    "earnings_cover": 137.6405,
+    "commission_cover": null,
+    "debt_equity": 0.9046,
+    "equity_assets": 0.3924,
+    "net_debt_equity": 0.5971,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 601460292454.564,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 4013109409925.426,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 2067693247349.322,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": -415414161311.794,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": 604217672923.308,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.09927,
       "real": 0.049997,
@@ -13682,24 +13722,86 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.29x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 4 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "casi",
+        "detail": "Casi: el flujo libre cubre 1.15 veces el dividendo, apenas bajo 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 10.3%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 65%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 5.0% anual y nominal 9.9% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.8%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "P/U de 23.0x: el máximo de referencia es 12x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.29x: el máximo del filtro es 2.0x.",
-      "El flujo libre cubre 1.15 veces el dividendo; se pide al menos 1.2x.",
+      "Deuda neta / EBITDA de 2.29x: el máximo es 2.0x.",
       "ROE de 10.3%: el mínimo es 15%.",
+      "Rentabilidad normalizada de 2.8%: el mínimo de precio es 6%.",
       "P/U de 23.0x: el máximo de referencia es 12x.",
-      "Rentabilidad normalizada de 2.8%: el mínimo es 6%."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Flujo libre positivo en 4 de los últimos 5 años.",
       "Payout de 65%, dentro de 40–80%.",
       "Dividendo real 5.0% anual y nominal 9.9% entre 2016 y 2026."
     ],
+    "reasons_casi": [
+      "Casi: el flujo libre cubre 1.15 veces el dividendo, apenas bajo 1.2x."
+    ],
     "missing": [],
-    "sentence": "SQM no calza hoy: Deuda neta / EBITDA de 2.29x: el máximo del filtro es 2.0x."
+    "sentence": "SQM no calza hoy: Deuda neta / EBITDA de 2.29x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Minería",

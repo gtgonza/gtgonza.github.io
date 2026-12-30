@@ -13503,6 +13503,46 @@
         "positive": true
       }
     ],
+    "assets": 4693429345510.116,
+    "operating_income": 829663319102.144,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 508819911020.514,
+    "earnings_cover": 1.0944,
+    "commission_cover": null,
+    "debt_equity": 0.1844,
+    "equity_assets": 0.6071,
+    "net_debt_equity": 0.0871,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 115941250000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 597565024000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 505750461000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 490981975000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 556830589651.592,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.109285,
       "real": 0.059563,
@@ -13520,25 +13560,87 @@
     "eeff_source": "cmf_xbrl"
   },
   "screen": {
-    "passes_filters": false,
-    "verdict": "No calza",
-    "max_entry_price": null,
-    "yield_price": null,
-    "price_vs_max": null,
+    "passes_filters": true,
+    "passes_quality": true,
+    "passes_price": false,
+    "casi": true,
+    "verdict": "En seguimiento",
+    "max_entry_price": 499.4296,
+    "yield_price": 587.5643,
+    "price_vs_max": 0.281462,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 0.27x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 5 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 1.94 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "pass",
+        "detail": "ROE de 19.5%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "casi",
+        "detail": "Casi: payout de 82%, apenas fuera del rango 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Dividendo real 6.0% anual y nominal 10.9% entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "pass",
+        "detail": "Rentabilidad normalizada de 6.4%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 9.4x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "El precio actual está 28.1% sobre el máximo de compra."
+      }
+    ],
     "reasons_fail": [
-      "Payout de 82%: se busca un rango 40–80%."
+      "El precio actual está 28.1% sobre el máximo de compra."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 0.27x, dentro del máximo de 2.0x.",
       "Flujo libre positivo en 5 de los últimos 5 años.",
       "El flujo libre cubre 1.94 veces el dividendo.",
       "ROE de 19.5%.",
-      "P/U de 9.4x.",
-      "Rentabilidad normalizada de 6.4% sobre el dividendo prudente.",
-      "Dividendo real 6.0% anual y nominal 10.9% entre 2016 y 2026."
+      "Dividendo real 6.0% anual y nominal 10.9% entre 2016 y 2026.",
+      "Rentabilidad normalizada de 6.4%.",
+      "P/U de 9.4x."
+    ],
+    "reasons_casi": [
+      "Casi: payout de 82%, apenas fuera del rango 40–80%."
     ],
     "missing": [],
-    "sentence": "Enel Generación Chile no calza hoy: Payout de 82%: se busca un rango 40–80%."
+    "sentence": "Enel Generación Chile pasa los filtros de calidad, pero el precio de hoy no alcanza la entrada. Precio máximo de compra: $499.43. Precio actual: $640.00. Está 28.1% sobre ese máximo. Se espera; no hay señal de venta. Pasa calidad con un casi: Casi: payout de 82%, apenas fuera del rango 40–80%."
   },
   "note": {
     "titulo": "Utilities",

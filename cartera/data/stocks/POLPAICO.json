@@ -13291,6 +13291,46 @@
         "positive": true
       }
     ],
+    "assets": 405409737000.0,
+    "operating_income": 15253572000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 77709000.0,
+    "earnings_cover": 72.648,
+    "commission_cover": null,
+    "debt_equity": 0.4553,
+    "equity_assets": 0.5159,
+    "net_debt_equity": 0.4392,
+    "roe_ex_encaje": null,
+    "income_positive_years": 4,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 12901286000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 3921153000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -4722866000.0,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": 259031000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 5645407000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.029891,
       "real": -0.073375,
@@ -13309,28 +13349,92 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / EBITDA de 2.47x: el máximo es 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 4 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 2.7%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -7.3% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 0.3%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "Deuda neta / EBITDA de 2.47x: el máximo del filtro es 2.0x.",
-      "No se puede medir si el flujo libre cubre el dividendo.",
+      "Deuda neta / EBITDA de 2.47x: el máximo es 2.0x.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 2.7%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -7.3% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 0.3%: el mínimo de precio es 6%.",
       "Falta P/U o la utilidad no es positiva.",
-      "Rentabilidad normalizada de 0.3%: el mínimo es 6%.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -7.3% anual entre 2016 y 2026."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Flujo libre positivo en 4 de los últimos 5 años."
     ],
+    "reasons_casi": [],
     "missing": [
       "cobertura del dividendo con flujo libre",
-      "P/U",
       "payout"
     ],
-    "sentence": "Polpaico no calza hoy: Deuda neta / EBITDA de 2.47x: el máximo del filtro es 2.0x."
+    "sentence": "Polpaico no calza hoy: Deuda neta / EBITDA de 2.47x: el máximo es 2.0x."
   },
   "note": {
     "titulo": "Materiales",

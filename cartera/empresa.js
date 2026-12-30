@@ -50,27 +50,37 @@ async function main(){
   const m = s.metrics || {};
   const v = s.screen || {};
   const buy = v.verdict === "COMPRAR";
+  const quality = v.passes_quality ?? v.passes_filters;
   let html = `<p class="label">${s.ticker} · ${s.sector || ""}</p>`;
   html += `<div class="badge ${buy?"buy":""}">${v.verdict || "Sin veredicto"}</div>`;
+  if(v.casi) html += `<span class="badge mini">Casi</span>`;
   html += `<h1>${s.name}</h1>`;
   html += `<div class="prices">
     <div><span>Precio actual</span><strong>${money(m.price)}</strong></div>
-    ${v.passes_filters ? `<div><span>Precio máximo de compra</span><strong>${money(v.max_entry_price)}</strong></div>
+    ${quality ? `<div><span>Precio máximo de compra</span><strong>${money(v.max_entry_price)}</strong></div>
     <div><span>Actual vs máximo</span><strong>${v.price_vs_max==null?"—":pct(v.price_vs_max)}</strong></div>` : ""}
   </div>`;
   html += `<p class="lead">${v.sentence || ""}</p>`;
-  if(v.passes_filters){
+  if(quality){
     html += `<p class="help">El precio máximo sale de exigir 7% de renta sobre el dividendo normalizado (${money(m.dps_norm)}) y restar 15% de margen. Si el precio actual supera ese máximo, se espera.</p>`;
+  }
+  if(v.casi){
+    html += `<p class="help"><b>Casi.</b> ${(v.reasons_casi||[])[0] || "Un filtro de calidad quedó a menos de 10% del umbral."} Se muestra aparte para no confundirlo con un pase limpio.</p>`;
   }
   html += `<p class="meta">Último precio: ${s.last_price_date || (s.prices||{}).last_date || "sin fecha"} · Último EEFF usado: ${s.last_eeff_date || (s.metrics||{}).last_eeff_date || "sin dato"}</p>`;
   html += `<p class="disclaimer">Herramienta de análisis, no es consejo de inversión. Última actualización de esta ficha: ${s.updated_at || "sin fecha"}.</p>`;
 
-  html += `<section class="section"><h2>Por qué</h2>`;
-  (v.reasons_pass||[]).forEach(x => html += `<p class="help">${x}</p>`);
-  (v.reasons_fail||[]).forEach(x => html += `<p class="help">${x}</p>`);
+  html += `<section class="section"><h2>Calidad y precio</h2>`;
+  html += `<p class="help">Calidad decide si la empresa puede quedarse 30 años. Precio decide si hoy es entrada. Un filtro eximido no se salta: se reemplaza por un sustituto del sector.</p>`;
+  (v.checks||[]).forEach(c => {
+    const label = c.status === "casi" ? "Casi" : c.status === "pass" ? "Pasa" : "No pasa";
+    html += `<div class="check"><b>${c.group === "price" ? "Precio" : "Calidad"} · ${c.name}: ${label}</b><p>${c.detail}</p>`;
+    if(c.exempted) html += `<p class="muted">Eximido: ${c.exempted}. Sustituto: ${c.substitute || ""}</p>`;
+    html += `</div>`;
+  });
   html += `</section>`;
 
-  html += `<section class="section"><h2>Particularidades y riesgos a 20–30 años</h2><p class="help"><b>${(s.note||{}).titulo || ""}</b> ${(s.note||{}).nota || ""}</p></section>`;
+  html += `<section class="section analysis"><h2>Análisis del negocio</h2><div id="analisis"><p class="muted">Cargando análisis…</p></div></section>`;
 
   html += `<section class="section"><h2>Precio</h2><p class="help">El gráfico muestra el precio de cierre. Sirve para ver ciclos, no para anticipar el próximo movimiento.</p><canvas class="chart" id="chart"></canvas></section>`;
 
@@ -108,6 +118,34 @@ async function main(){
 
   document.getElementById("content").innerHTML = html;
   drawChart(document.getElementById("chart"), (s.prices||{}).dates, (s.prices||{}).close);
+  renderAnalisis(ticker);
+}
+
+function escapeHtml(text){
+  return String(text).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch]));
+}
+
+function renderMarkdown(md){
+  const body = md.replace(/^---[\s\S]*?---\s*/, "");
+  return body.split(/\n/).map(line => {
+    if(line.startsWith("## ")) return `<h3>${escapeHtml(line.slice(3))}</h3>`;
+    if(line.startsWith("# ")) return "";
+    if(!line.trim()) return "";
+    return `<p>${escapeHtml(line)}</p>`;
+  }).join("");
+}
+
+async function renderAnalisis(ticker){
+  const box = document.getElementById("analisis");
+  if(!box) return;
+  const res = await fetch("analisis/" + encodeURIComponent(ticker) + ".md", {cache:"no-store"});
+  if(!res.ok){
+    box.innerHTML = `<p class="help"><b>Análisis pendiente.</b> Todavía no hay un archivo en cartera/analisis/${escapeHtml(ticker)}.md. Cuando exista, aquí aparecerán el modelo de negocio, el foso, la regulación, el controlador, los dividendos, los riesgos a 30 años y qué monitorear.</p>`;
+    return;
+  }
+  const md = await res.text();
+  const seed = /estado:\s*semilla/.test(md);
+  box.innerHTML = (seed ? `<p class="help"><b>Análisis parcial.</b> Hay una nota inicial. El análisis completo, con las nueve secciones, todavía no está cerrado.</p>` : "") + renderMarkdown(md);
 }
 main().catch(err => {
   document.getElementById("content").innerHTML = "<p>No se pudo cargar la ficha.</p>";

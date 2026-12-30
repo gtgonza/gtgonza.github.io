@@ -13342,6 +13342,46 @@
         "positive": true
       }
     ],
+    "assets": 452659415000.0,
+    "operating_income": 22651649000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 9588722000.0,
+    "earnings_cover": 1.7941,
+    "commission_cover": null,
+    "debt_equity": 0.2174,
+    "equity_assets": 0.6491,
+    "net_debt_equity": 0.148,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 22407528000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 29949719000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 14259053000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 19201312000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 17203318000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.118491,
       "real": -0.158003,
@@ -13360,22 +13400,83 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 1.24x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Flujo libre positivo en 4 de los últimos 5 años."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "pass",
+        "detail": "El flujo libre cubre 2.60 veces el dividendo."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 5.9%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 56%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -15.8% anual entre 2016 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.4%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 8.8x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
       "ROE de 5.9%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 3.4%: el mínimo es 6%.",
-      "El dividendo real (ajustado por UF) cayó -15.8% anual entre 2016 y 2026."
+      "El dividendo real (ajustado por UF) cayó -15.8% anual entre 2016 y 2026.",
+      "Rentabilidad normalizada de 3.4%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.24x, dentro del máximo de 2.0x.",
       "Flujo libre positivo en 4 de los últimos 5 años.",
       "El flujo libre cubre 2.60 veces el dividendo.",
-      "P/U de 8.8x.",
-      "Payout de 56%, dentro de 40–80%."
+      "Payout de 56%, dentro de 40–80%.",
+      "P/U de 8.8x."
     ],
+    "reasons_casi": [],
     "missing": [],
     "sentence": "Viña San Pedro Tarapacá no calza hoy: ROE de 5.9%: el mínimo es 15%."
   },

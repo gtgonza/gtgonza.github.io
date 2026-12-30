@@ -13246,6 +13246,46 @@
         "positive": false
       }
     ],
+    "assets": 700491755817.1,
+    "operating_income": 27088900223.488,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 4905548337.65,
+    "earnings_cover": -1.8044,
+    "commission_cover": null,
+    "debt_equity": 1.2662,
+    "equity_assets": 0.2883,
+    "net_debt_equity": 0.9105,
+    "roe_ex_encaje": null,
+    "income_positive_years": 2,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 3185781234.566,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 41037094941.87,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": -16081979827.764,
+        "positive": false
+      },
+      {
+        "year": 2024,
+        "net_income": -25281809223.294,
+        "positive": false
+      },
+      {
+        "year": 2025,
+        "net_income": -8851561147.056,
+        "positive": false
+      }
+    ],
     "dividend_cagr": {
       "nominal": -0.017173,
       "real": -0.058536,
@@ -13264,25 +13304,90 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / patrimonio",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Deuda neta / patrimonio de 0.91x: el máximo del holding es 0.50x.",
+        "exempted": "Deuda neta / EBITDA consolidada",
+        "substitute": "Deuda neta / patrimonio. El EBITDA consolidado mezcla filiales y no mide la holgura de la matriz."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Flujo libre positivo en 3 de 5 años; se piden al menos 4."
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El flujo libre cubre -35.38 veces el dividendo; se pide al menos 1.2x."
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de -4.4%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta payout; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -5.9% anual entre 2012 y 2022."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 3.3%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "fail",
+        "detail": "Falta P/U o la utilidad no es positiva."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
+      "Deuda neta / patrimonio de 0.91x: el máximo del holding es 0.50x.",
+      "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
+      "El flujo libre cubre -35.38 veces el dividendo; se pide al menos 1.2x.",
       "ROE de -4.4%: el mínimo es 15%.",
+      "Falta payout; no se imputa un valor.",
+      "El dividendo real (ajustado por UF) cayó -5.9% anual entre 2012 y 2022.",
+      "Rentabilidad normalizada de 3.3%: el mínimo de precio es 6%.",
       "Falta P/U o la utilidad no es positiva.",
-      "Rentabilidad normalizada de 3.3%: el mínimo es 6%.",
-      "Falta payout.",
-      "El dividendo real (ajustado por UF) cayó -5.9% anual entre 2012 y 2022."
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
-    "reasons_pass": [
-      "Banco, AFP o holding: no se usa deuda neta / EBITDA; se miran rentabilidad, payout y dividendo."
-    ],
+    "reasons_pass": [],
+    "reasons_casi": [],
     "missing": [
-      "P/U",
       "payout"
     ],
-    "sentence": "Nutravalor no calza hoy: ROE de -4.4%: el mínimo es 15%."
+    "sentence": "Nutravalor no calza hoy: Deuda neta / patrimonio de 0.91x: el máximo del holding es 0.50x."
   },
   "note": {
     "titulo": "Holding",

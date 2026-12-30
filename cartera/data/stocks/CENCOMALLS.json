@@ -6479,6 +6479,46 @@
         "positive": null
       }
     ],
+    "assets": 4501457077000.0,
+    "operating_income": 436664675000.0,
+    "earnings_ex_encaje": null,
+    "commission_earnings": null,
+    "dividends_paid": 155230628000.0,
+    "earnings_cover": 1.9582,
+    "commission_cover": null,
+    "debt_equity": 0.2722,
+    "equity_assets": 0.664,
+    "net_debt_equity": 0.2574,
+    "roe_ex_encaje": null,
+    "income_positive_years": 5,
+    "income_observed_years": 5,
+    "income_years": [
+      {
+        "year": 2021,
+        "net_income": 81055676000.0,
+        "positive": true
+      },
+      {
+        "year": 2022,
+        "net_income": 181875546000.0,
+        "positive": true
+      },
+      {
+        "year": 2023,
+        "net_income": 187329711000.0,
+        "positive": true
+      },
+      {
+        "year": 2024,
+        "net_income": 266953083000.0,
+        "positive": true
+      },
+      {
+        "year": 2025,
+        "net_income": 303966192000.0,
+        "positive": true
+      }
+    ],
     "dividend_cagr": {
       "nominal": 0.0,
       "real": -0.058277,
@@ -6497,27 +6537,92 @@
   },
   "screen": {
     "passes_filters": false,
+    "passes_quality": false,
+    "passes_price": false,
+    "casi": false,
     "verdict": "No calza",
     "max_entry_price": null,
     "yield_price": null,
     "price_vs_max": null,
+    "checks": [
+      {
+        "name": "Deuda neta / EBITDA",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Deuda neta / EBITDA de 1.76x, dentro del máximo de 2.0x."
+      },
+      {
+        "name": "Flujo libre positivo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta flujo libre de 5 años; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "Cobertura con flujo libre",
+        "group": "quality",
+        "status": "fail",
+        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
+        "exempted": null,
+        "substitute": null
+      },
+      {
+        "name": "ROE",
+        "group": "quality",
+        "status": "fail",
+        "detail": "ROE de 10.2%: el mínimo es 15%."
+      },
+      {
+        "name": "Payout",
+        "group": "quality",
+        "status": "pass",
+        "detail": "Payout de 51%, dentro de 40–80%."
+      },
+      {
+        "name": "Crecimiento del dividendo",
+        "group": "quality",
+        "status": "fail",
+        "detail": "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2020 y 2026."
+      },
+      {
+        "name": "Rentabilidad",
+        "group": "price",
+        "status": "fail",
+        "detail": "Rentabilidad normalizada de 2.6%: el mínimo de precio es 6%."
+      },
+      {
+        "name": "P/U",
+        "group": "price",
+        "status": "pass",
+        "detail": "P/U de 12.0x."
+      },
+      {
+        "name": "Precio máximo",
+        "group": "price",
+        "status": "fail",
+        "detail": "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
+      }
+    ],
     "reasons_fail": [
-      "No hay cinco años de flujo libre observados.",
-      "No se puede medir si el flujo libre cubre el dividendo.",
+      "Falta flujo libre de 5 años; no se imputa un valor.",
+      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 10.2%: el mínimo es 15%.",
-      "Rentabilidad normalizada de 2.6%: el mínimo es 6%.",
-      "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2020 y 2026."
+      "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2020 y 2026.",
+      "Rentabilidad normalizada de 2.6%: el mínimo de precio es 6%.",
+      "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.76x, dentro del máximo de 2.0x.",
-      "P/U de 12.0x.",
-      "Payout de 51%, dentro de 40–80%."
+      "Payout de 51%, dentro de 40–80%.",
+      "P/U de 12.0x."
     ],
+    "reasons_casi": [],
     "missing": [
       "flujo libre de 5 años",
       "cobertura del dividendo con flujo libre"
     ],
-    "sentence": "Cencosud Shopping no calza hoy: No hay cinco años de flujo libre observados."
+    "sentence": "Cencosud Shopping no calza hoy: Falta flujo libre de 5 años; no se imputa un valor."
   },
   "note": {
     "titulo": "Centros comerciales",
