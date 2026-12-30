@@ -1,0 +1,56 @@
+{
+  "ticker": "AFPCAPITAL",
+  "analysis_status": "completed",
+  "analysis_date": "2026-12-30",
+  "methodology_version": "previa",
+  "repo_commit": null,
+  "price_at_analysis": 280.10,
+  "price_date": "2026-11-26",
+  "latest_financials_period": "2026-09-30",
+  "business_quality_score": null,
+  "competitive_advantage_score": null,
+  "financial_resilience_score": null,
+  "dividend_safety_score": null,
+  "capital_allocation_score": null,
+  "governance_score": null,
+  "regulatory_resilience_score": null,
+  "earnings_quality_score": null,
+  "normalized_eps": null,
+  "normalized_fcf_per_share": null,
+  "sustainable_dividend": 12.485,
+  "sustainable_dividend_bear": null,
+  "sustainable_dividend_base": null,
+  "sustainable_dividend_bull": null,
+  "intrinsic_value_bear": null,
+  "intrinsic_value_base": null,
+  "intrinsic_value_bull": null,
+  "maximum_entry_price": 152,
+  "attractive_entry_price": null,
+  "exceptional_entry_price": null,
+  "valuation_class": null,
+  "investment_veto": false,
+  "veto_reasons": [],
+  "material_risks": [
+    {"title": "Licitación de stock y guerra de comisiones desde 2028", "severity": "alta", "horizon": "2028-2030", "indicator": "cotizantes y comisión"},
+    {"title": "Caída y envejecimiento de la base de cotizantes", "severity": "alta", "horizon": "10-20 años", "indicator": "cotizantes"},
+    {"title": "Dividendo dependiente de extraordinarios", "severity": "alta", "horizon": "anual", "indicator": "dividendo definitivo versus extraordinario"},
+    {"title": "Liquidez casi nula y controlador con 99,71%", "severity": "media", "horizon": "permanente", "indicator": "acciones transadas"}
+  ],
+  "monitoring_triggers": [
+    {"indicator": "Cotizantes AFP Capital", "latest": 731081, "warning": "caída mayor a 3-4% anual", "critical": null, "source": "Superintendencia de Pensiones, octubre 2026"},
+    {"indicator": "Afiliados hasta 35 años", "latest": "12,3%", "warning": null, "critical": null, "source": "Superintendencia de Pensiones, septiembre 2026"},
+    {"indicator": "Utilidad sin encaje 2025", "latest": 81823000000, "warning": "caída de la utilidad sin encaje", "critical": null, "source": "EEFF AFP Capital"},
+    {"indicator": "Dividendo definitivo 2026", "latest": 12.485, "warning": null, "critical": null, "source": "CMF, dividendo N°78"}
+  ],
+  "risk_events": [
+    {"date": "2028-06-01", "title": "Primera licitación de stock", "source_url": "https://previsionsocial.gob.cl/wp-content/uploads/2025/08/Nota-Tecnica-Reforma-de-Pensiones-Ley-N%C2%B021.735.pdf", "severity": "alta", "thesis_impact": "Puede quitar afiliados o forzar una baja de comisión", "resolved": false}
+  ],
+  "next_review_date": "2028-06-30",
+  "confidence": null,
+  "long_term_verdict": "Vaca lechera rentable, con fecha de revisión. No tratarla como compra para olvidar por 30 años.",
+  "investment_action": "ESPERAR RESOLUCIÓN DE RIESGO MATERIAL",
+  "quantitative_verdict_assessment": "La señal COMPRAR estaba inflada: el dividendo normalizado incluía el extraordinario de 2026 y faltaba el dividendo de mayo 2023.",
+  "revision_history": [
+    {"date": "2026-12-30", "summary": "Informe v1, metodología previa. Sin puntajes porque el informe no los calculó."}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "nota": "Clasificación curada. definitivo y provisorio cuentan como ordinarios. extraordinario, adicional y eventual se muestran aparte y no entran al dividendo normalizado por defecto. Un pago con add true se agrega si la fuente de precios no lo trae.",
+  "AFPCAPITAL": {
+    "fuente": "Informe AFP Capital al 30-12-2026, contrastado con la consulta de dividendos de la CMF.",
+    "payments": [
+      {"year": 2020, "date": "2020-05-25", "amount": 8.36, "kind": "definitivo", "note": "Dividendo definitivo 2020"},
+      {"year": 2020, "date": "2020-12-14", "amount": 27.22, "kind": "extraordinario", "number": "66", "note": "Dividendo extraordinario N°66"},
+      {"year": 2021, "date": "2021-05-24", "amount": 5.7539, "kind": "definitivo", "note": "Dividendo definitivo 2021"},
+      {"year": 2021, "date": "2021-12-16", "amount": 16.9667, "kind": "extraordinario", "number": "68", "note": "Dividendo extraordinario N°68"},
+      {"year": 2022, "date": "2022-05-20", "amount": 7.0266, "kind": "definitivo", "note": "Dividendo definitivo 2022"},
+      {"year": 2022, "date": "2022-12-23", "amount": 16.0064, "kind": "extraordinario", "number": "70", "note": "Dividendo extraordinario N°70"},
+      {"year": 2023, "date": "2023-05-05", "amount": 8.4797, "kind": "definitivo", "number": "71", "note": "Dividendo N°71 de mayo 2023, ausente en Yahoo"},
+      {"year": 2023, "date": "2023-11-13", "amount": 15.6862, "kind": "extraordinario", "number": "72", "note": "Dividendo extraordinario N°72"},
+      {"year": 2024, "date": "2024-02-22", "amount": 6.6269, "kind": "extraordinario", "number": "73", "note": "Dividendo extraordinario N°73"},
+      {"year": 2024, "date": "2024-04-24", "amount": 15.046, "kind": "definitivo", "number": "74", "note": "Dividendo definitivo N°74"},
+      {"year": 2024, "date": "2024-06-26", "amount": 4.4159, "kind": "extraordinario", "number": "75", "note": "Dividendo extraordinario N°75"},
+      {"year": 2025, "date": "2025-04-25", "amount": 10.245, "kind": "definitivo", "number": "76", "note": "Dividendo definitivo N°76"},
+      {"year": 2025, "date": "2025-09-22", "amount": 19.2076, "kind": "extraordinario", "number": "77", "note": "Dividendo extraordinario N°77"},
+      {"year": 2026, "date": "2026-04-24", "amount": 12.485, "kind": "definitivo", "number": "78", "note": "Dividendo definitivo N°78, junta ordinaria abril 2026"},
+      {"year": 2026, "date": "2026-09-02", "amount": 14.7259, "kind": "extraordinario", "number": "79", "note": "Dividendo extraordinario N°79, junta extraordinaria 7-sep-2026, con cargo a utilidades retenidas"}
+    ]
+  }
+}

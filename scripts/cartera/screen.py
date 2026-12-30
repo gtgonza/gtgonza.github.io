@@ -78,6 +78,16 @@ def latest_metrics(stock: dict[str, Any], prices: dict[str, Any], financials: di
     operating_income = _to_clp(to_float((last_fin or {}).get("operating_income")), currency, fx)
     earnings_ex_encaje = _to_clp(to_float((last_fin or {}).get("earnings_ex_encaje")), currency, fx)
     commission_earnings = _to_clp(to_float((last_fin or {}).get("commission_earnings")), currency, fx)
+    ltm = financials.get("afp_ltm") or {}
+    if ltm.get("earnings_ex_encaje") is not None:
+        earnings_ex_encaje = to_float(ltm.get("earnings_ex_encaje"))
+        commission_earnings = to_float(ltm.get("commission_earnings") or ltm.get("earnings_ex_encaje"))
+        if ltm.get("equity"):
+            equity = to_float(ltm.get("equity"))
+        if ltm.get("net_income"):
+            ni = to_float(ltm.get("net_income"))
+            last_fin = dict(last_fin or {})
+            last_fin["eps_reported"] = None
 
     eps = safe_div(ni, shares)
     reported_eps = _to_clp(to_float((last_fin or {}).get("eps_reported")), currency, fx)
@@ -352,6 +362,9 @@ def evaluate(stock: dict[str, Any], metrics: dict[str, Any], filters: dict[str, 
         else:
             checks.append(_check("Utilidad sin encaje", "quality", "pass", f"ROE sin encaje de {roe_x*100:.1f}%.", exempted=exempted, substitute=substitute))
         cover = metrics.get("commission_cover")
+        if metrics.get("commission_earnings") and metrics.get("dps_norm") and metrics.get("shares"):
+            paid = metrics["dps_norm"] * metrics["shares"]
+            cover = metrics["commission_earnings"] / paid if paid else None
         floor = filters["min_earnings_dividend_cover"]
         if cover is None:
             missing_check("Cobertura con comisiones", "dividendo cubierto por utilidad de comisiones", exempted, substitute)

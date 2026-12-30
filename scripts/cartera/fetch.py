@@ -20,7 +20,9 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 from cmf import fetch_cmf_period, find_xbrl_url  # noqa: E402
-from dividends import annualize, fetch_dividends, normalized_dps  # noqa: E402
+from dividends import classify_dividends, fetch_dividends, normalized_dps, normalized_dps_total  # noqa: E402
+from cmf_dividendos import fetch_cmf_dividends  # noqa: E402
+from decision import build_queue, decide  # noqa: E402
 from screen import evaluate, latest_metrics  # noqa: E402
 from uf import fetch_uf_history  # noqa: E402
 from util import DATA_DIR, ROOT, dump_json, load_config, load_json, santiago_now_label, utc_now_iso  # noqa: E402
@@ -83,9 +85,11 @@ def apply_afp_adjustments(ticker: str, financials: dict, adjustments: dict) -> d
     """Copia utilidad sin encaje y utilidad de comisiones si el dueño las cargó a mano."""
     block = (adjustments or {}).get(ticker) or {}
     years = block.get("years") or {}
+    financials = dict(financials)
+    if block.get("ltm"):
+        financials["afp_ltm"] = block["ltm"]
     if not years:
         return financials
-    financials = dict(financials)
     annual = []
     for row in financials.get("annual") or []:
         item = dict(row)
@@ -254,6 +258,7 @@ def main() -> None:
     config = load_config()
     notes = load_json(ROOT / "cartera" / "notas.json", {})
     afp_adjustments = load_json(ROOT / "cartera" / "afp_ajustes.json", {})
+    div_overrides = load_json(ROOT / "cartera" / "dividendos_override.json", {})
     stocks = list(config["stocks"])
     if args.limit:
         stocks = stocks[: args.limit]
@@ -321,8 +326,11 @@ def main() -> None:
 
         # (2) ¿hay dividendos nuevos?
         raw_div = fetch_dividends(yahoo)
-        fresh_divs = apply_eventual_flags(annualize(raw_div, prices.get("last_close")), note)
+        cmf_divs = fetch_cmf_dividends(stock.get("rut"), max(2010, asof_year - 16), asof_year) if stock.get("rut") else []
+        fresh_divs = classify_dividends(raw_div, cmf_divs, (div_overrides.get(ticker) or {}), prices.get("last_close"), f"{asof_year}-12-31")
+        fresh_divs = apply_eventual_flags(fresh_divs, note)
         fresh_divs["normalized"] = normalized_dps(fresh_divs.get("annual") or [], asof_year)
+        fresh_divs["normalized_total"] = normalized_dps_total(fresh_divs.get("annual") or [], asof_year)
         new_div = last_dividend_date(fresh_divs) != last_dividend_date(cached_div) or (
             (fresh_divs.get("n_payments") or 0) != (cached_div.get("n_payments") or 0)
         )
@@ -356,8 +364,9 @@ def main() -> None:
             log(f"  fundamentos actualizados eeff={bool(new_rows)} div={new_div}")
         else:
             stats["cached"] += 1
-            divs = cached_div or fresh_divs
-            log("  sin EEFF ni dividendo nuevo: se reusan estados cacheados")
+            # La clasificación ordinario/extraordinario puede cambiar aunque no haya un pago nuevo.
+            divs = fresh_divs
+            log("  sin EEFF nuevo: se reusan estados y se reclasifican dividendos")
         # Los ratios se recalculan desde los estados ya guardados. No se vuelve a bajar el XBRL.
         financials = apply_afp_adjustments(ticker, financials, afp_adjustments)
         metrics = latest_metrics(stock, prices, financials, divs, uf, fx_last)
@@ -460,14 +469,32 @@ def main() -> None:
             }
         )
 
+    research_by_ticker = {}
+    analisis_dir = ROOT / "cartera" / "analisis"
+    for path in sorted(analisis_dir.glob("*.json")):
+        if path.name == "schema.json":
+            continue
+        research_by_ticker[path.stem] = load_json(path, {})
+    asof = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for row in snapshot_rows:
+        row.update(decide(row, research_by_ticker.get(row["ticker"]), config["filters"], asof))
+        stock_path = DATA_DIR / "stocks" / f"{row['ticker']}.json"
+        payload = load_json(stock_path, {}) or {}
+        for key in ("decision", "calidad", "valorizacion", "valorizacion_fuente", "research_disagrees", "research_action", "research_status", "decision_reasons"):
+            payload[key] = row.get(key)
+        dump_json(stock_path, payload)
+    dump_json(DATA_DIR / "analisis_index.json", research_by_ticker)
+    dump_json(DATA_DIR / "research_queue.json", {"asof": asof, "items": build_queue(snapshot_rows, research_by_ticker, asof)})
+
     order = {"COMPRAR": 0, "En seguimiento": 1, "No calza": 2}
-    snapshot_rows.sort(key=lambda r: (order.get(r["verdict"], 9), r["ticker"]))
+    snapshot_rows.sort(key=lambda r: (0 if str(r.get("decision","")).startswith("COMPRAR") else 1, order.get(r["verdict"], 9), r["ticker"]))
     meta_out = {
         "updated_at": utc_now_iso(),
         "updated_at_santiago": santiago_now_label(),
         "mode": args.mode,
         "n_stocks": len(snapshot_rows),
-        "n_comprar": sum(1 for r in snapshot_rows if r["verdict"] == "COMPRAR"),
+        "n_comprar": sum(1 for r in snapshot_rows if r.get("decision") == "COMPRAR"),
+        "n_comprar_provisional": sum(1 for r in snapshot_rows if str(r.get("decision","")).startswith("COMPRAR provisional")),
         "n_seguimiento": sum(1 for r in snapshot_rows if r["verdict"] == "En seguimiento"),
         "n_no_calza": sum(1 for r in snapshot_rows if r["verdict"] == "No calza"),
         "run_stats": stats,
@@ -482,7 +509,7 @@ def main() -> None:
         ],
         "sources": {
             "prices": "Yahoo Finance, tickers .SN",
-            "dividends": "Yahoo Finance; pagos atípicos se marcan como eventuales o sospechosos",
+            "dividends": "Yahoo Finance, contrastado con la CMF; el override curado manda. El dividendo normalizado usa solo ordinarios.",
             "eeff": "CMF XBRL cuando existe; Yahoo Finance como respaldo, sobre todo bancos",
             "uf": "mindicador.cl",
             "fx": "Yahoo Finance USDCLP=X",
