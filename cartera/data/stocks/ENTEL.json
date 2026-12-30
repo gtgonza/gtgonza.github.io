@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 5902.1001,
+    "last_close": 5980.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": 0.02556,
+    "change_1d": 0.039096,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       5755.0,
       5755.0,
       5755.0,
-      5902.1001
+      5980.0
     ],
     "volume": [
       0,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      64729
+      203385
     ]
   },
   "dividends": {
@@ -13341,7 +13341,7 @@
     }
   ],
   "metrics": {
-    "price": 5902.1001,
+    "price": 5980.0,
     "price_date": "2026-12-30",
     "shares": 302017113.0,
     "currency_eeff": "CLP",
@@ -13357,14 +13357,14 @@
     "net_debt_ebitda": 1.8108,
     "eps": 633.727231873778,
     "bvps": 6434.393275588989,
-    "pe": 9.3133,
-    "pb": 0.9173,
-    "ev_ebitda": 3.983,
-    "market_cap": 1782535232839.0112,
+    "pe": 9.4362,
+    "pb": 0.9294,
+    "ev_ebitda": 4.0116,
+    "market_cap": 1806062335740.0,
     "roe": 0.098491,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 255.0,
-    "yield_norm": 0.043205,
+    "yield_norm": 0.042642,
     "payout": 0.385024,
     "fcf_cover": 4.9502,
     "fcf_positive_years": 4,
@@ -13496,7 +13496,7 @@
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 9.3x."
+        "detail": "P/U de 9.4x."
       },
       {
         "name": "Precio máximo",
@@ -13513,7 +13513,7 @@
     ],
     "reasons_pass": [
       "Dividendo real 15.2% anual y nominal 20.4% entre 2015 y 2026.",
-      "P/U de 9.3x."
+      "P/U de 9.4x."
     ],
     "reasons_casi": [
       "Casi: payout de 39%, apenas fuera del rango 40–80%."
@@ -13528,13 +13528,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.203563,
     "dps_in_30y": 66161.4516,
-    "yield_on_cost_30y": 11.209815,
+    "yield_on_cost_30y": 11.063788,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:34:49+00:00",
+  "updated_at": "2026-12-30T17:33:00+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-27",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

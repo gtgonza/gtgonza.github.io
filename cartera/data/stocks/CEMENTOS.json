@@ -181,10 +181,10 @@
     "nota": "Cementos Bío Bío dejó de cotizar. Se conserva solo como antecedente histórico. No hay precio de entrada."
   },
   "yield_on_cost": null,
-  "updated_at": "2026-12-30T15:41:22+00:00",
+  "updated_at": "2026-12-30T17:33:42+00:00",
   "cache": {
     "last_eeff_date": null,
     "last_dividend_date": null,
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

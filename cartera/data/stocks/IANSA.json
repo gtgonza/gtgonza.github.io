@@ -13201,20 +13201,20 @@
     "price_date": "2026-12-29",
     "shares": 3983886864.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 533212043833.252,
-    "ebitda": -7545812050.27,
-    "net_income": -46075170135.134,
-    "equity": 288783209762.668,
-    "fcf": -9182364616.108,
-    "debt": 261356314690.366,
-    "cash": 14242013948.658,
-    "net_debt": 247114300741.708,
+    "fx_used": 1022.549988,
+    "revenue": 530725939871.73596,
+    "ebitda": -7510629661.86,
+    "net_income": -45860344411.812,
+    "equity": 287436756526.824,
+    "fcf": -9139551792.744,
+    "debt": 260137739497.188,
+    "cash": 14175610483.644,
+    "net_debt": 245962129013.54398,
     "net_debt_ebitda": null,
-    "eps": -11.565381173719496,
-    "bvps": 72.48780390131782,
+    "eps": -11.511457523110023,
+    "bvps": 72.14982913400925,
     "pe": null,
-    "pb": 0.3294,
+    "pb": 0.331,
     "ev_ebitda": null,
     "market_cap": 95135218312.31999,
     "roe": -0.159549,
@@ -13222,41 +13222,41 @@
     "dps_norm": 0.158885,
     "yield_norm": 0.006653,
     "payout": null,
-    "fcf_cover": -14.5066,
+    "fcf_cover": -14.4389,
     "fcf_positive_years": 2,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": -27819338939.314,
+        "fcf": -27689631125.052,
         "positive": false
       },
       {
         "year": 2022,
-        "fcf": -9333383591.11,
+        "fcf": -9289866640.98,
         "positive": false
       },
       {
         "year": 2023,
-        "fcf": 4543924669.618,
+        "fcf": 4522738596.924,
         "positive": true
       },
       {
         "year": 2024,
-        "fcf": 40090914833.184,
+        "fcf": 39903990731.712,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": -9182364616.108,
+        "fcf": -9139551792.744,
         "positive": false
       }
     ],
-    "assets": 697342958821.31,
-    "operating_income": -18336991053.134,
+    "assets": 694091593604.58,
+    "operating_income": -18251494735.812,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 691399797.118,
+    "dividends_paid": 688176141.924,
     "earnings_cover": -66.6404,
     "commission_cover": null,
     "debt_equity": 0.905,
@@ -13268,27 +13268,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": -14679660774.174007,
+        "net_income": -14611216778.532007,
         "positive": false
       },
       {
         "year": 2022,
-        "net_income": 516752002.898,
+        "net_income": 514342643.964,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 11644898514.61,
+        "net_income": 11590604113.98,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": 2281722064.486,
+        "net_income": 2271083523.348,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": -46075170135.134,
+        "net_income": -45860344411.812,
         "positive": false
       }
     ],
@@ -13336,7 +13336,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "fail",
-        "detail": "El flujo libre cubre -14.51 veces el dividendo; se pide al menos 1.2x."
+        "detail": "El flujo libre cubre -14.44 veces el dividendo; se pide al menos 1.2x."
       },
       {
         "name": "ROE",
@@ -13380,7 +13380,7 @@
     "reasons_fail": [
       "Falta deuda neta / EBITDA; no se imputa un valor.",
       "Flujo libre positivo en 2 de 5 años; se piden al menos 4.",
-      "El flujo libre cubre -14.51 veces el dividendo; se pide al menos 1.2x.",
+      "El flujo libre cubre -14.44 veces el dividendo; se pide al menos 1.2x.",
       "ROE de -16.0%: el mínimo es 15%.",
       "Falta payout; no se imputa un valor.",
       "El dividendo real (ajustado por UF) cayó -18.2% anual entre 2015 y 2025.",
@@ -13406,10 +13406,10 @@
     "yield_on_cost_30y": 5.9e-05,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:15:56+00:00",
+  "updated_at": "2026-12-30T17:36:18+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2025-05-12",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

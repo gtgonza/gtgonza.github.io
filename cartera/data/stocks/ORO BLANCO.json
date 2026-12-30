@@ -1073,18 +1073,18 @@
     "price_date": null,
     "shares": 230423448514.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
+    "fx_used": 1022.549988,
     "revenue": null,
     "ebitda": null,
-    "net_income": 93500264985.592,
-    "equity": 1984039008597.874,
+    "net_income": 93064319507.856,
+    "equity": 1974788416275.132,
     "fcf": null,
-    "debt": 366207658960.292,
-    "cash": 77063852869.558,
-    "net_debt": 289143806090.734,
+    "debt": 364500213822.456,
+    "cash": 76704542249.844,
+    "net_debt": 287795671572.612,
     "net_debt_ebitda": null,
-    "eps": 0.4057758252841665,
-    "bvps": 8.610404112050812,
+    "eps": 0.4038838933625352,
+    "bvps": 8.570258057548116,
     "pe": null,
     "pb": null,
     "ev_ebitda": null,
@@ -1124,8 +1124,8 @@
         "positive": null
       }
     ],
-    "assets": 2637674815905.68,
-    "operating_income": -4412425153.97,
+    "assets": 2625376643190.2397,
+    "operating_income": -4391852198.46,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
     "dividends_paid": null,
@@ -1140,27 +1140,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 222044123551.41,
+        "net_income": 221008841656.38,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 658860858374.882,
+        "net_income": 655788916154.076,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 357432120970.72003,
+        "net_income": 355765591824.96,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": -84747328475.272,
+        "net_income": -84352193610.096,
         "positive": false
       },
       {
         "year": 2025,
-        "net_income": 93500264985.592,
+        "net_income": 93064319507.856,
         "positive": true
       }
     ],
@@ -1285,10 +1285,10 @@
     "nota": "Sin nota particular cargada. Revise hechos esenciales, deuda y sostenibilidad del dividendo antes de comprar."
   },
   "yield_on_cost": null,
-  "updated_at": "2026-12-30T16:49:48+00:00",
+  "updated_at": "2026-12-30T17:39:37+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

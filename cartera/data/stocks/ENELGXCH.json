@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 640.0,
+    "last_close": 643.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": 0.032092,
+    "change_1d": 0.03693,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       620.1,
       620.1,
       620.1,
-      640.0
+      643.0
     ],
     "volume": [
       10230119,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      695374
+      818879
     ]
   },
   "dividends": {
@@ -13448,32 +13448,32 @@
     }
   ],
   "metrics": {
-    "price": 640.0,
+    "price": 643.0,
     "price_date": "2026-12-30",
     "shares": 8201754580.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 3157383503225.828,
-    "ebitda": 916457108789.688,
-    "net_income": 556830589651.592,
-    "equity": 2849615050891.48,
-    "fcf": 653147820823.956,
-    "debt": 525476173889.272,
-    "cash": 277309877022.38,
-    "net_debt": 248166296866.89197,
+    "fx_used": 1022.549988,
+    "revenue": 3142662186019.704,
+    "ebitda": 912184122695.184,
+    "net_income": 554234364095.856,
+    "equity": 2836328705714.64,
+    "fcf": 650102515670.808,
+    "debt": 523026138462.096,
+    "cash": 276016918260.83997,
+    "net_debt": 247009220201.25604,
     "net_debt_ebitda": 0.2708,
-    "eps": 67.89164247969879,
-    "bvps": 347.43968782488,
-    "pe": 9.4268,
-    "pb": 1.842,
-    "ev_ebitda": 5.9984,
-    "market_cap": 5249122931200.0,
+    "eps": 67.57509733921543,
+    "bvps": 345.8197484512686,
+    "pe": 9.5153,
+    "pb": 1.8594,
+    "ev_ebitda": 6.0522,
+    "market_cap": 5273728194940.0,
     "roe": 0.195406,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 41.129499,
-    "yield_norm": 0.064265,
-    "payout": 0.824439,
-    "fcf_cover": 1.9362,
+    "yield_norm": 0.063965,
+    "payout": 0.828301,
+    "fcf_cover": 1.9272,
     "fcf_positive_years": 5,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -13499,15 +13499,15 @@
       },
       {
         "year": 2025,
-        "fcf": 653147820823.956,
+        "fcf": 650102515670.808,
         "positive": true
       }
     ],
-    "assets": 4693429345510.116,
-    "operating_income": 829663319102.144,
+    "assets": 4671546206477.6875,
+    "operating_income": 825795009508.992,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 508819911020.514,
+    "dividends_paid": 506447535506.652,
     "earnings_cover": 1.0944,
     "commission_cover": null,
     "debt_equity": 0.1844,
@@ -13539,7 +13539,7 @@
       },
       {
         "year": 2025,
-        "net_income": 556830589651.592,
+        "net_income": 554234364095.856,
         "positive": true
       }
     ],
@@ -13552,7 +13552,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 695374.0,
+      "median_volume_20d": 704775.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -13567,7 +13567,7 @@
     "verdict": "En seguimiento",
     "max_entry_price": 499.4296,
     "yield_price": 587.5643,
-    "price_vs_max": 0.281462,
+    "price_vs_max": 0.287469,
     "checks": [
       {
         "name": "Deuda neta / EBITDA",
@@ -13585,7 +13585,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "pass",
-        "detail": "El flujo libre cubre 1.94 veces el dividendo."
+        "detail": "El flujo libre cubre 1.93 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -13597,7 +13597,7 @@
         "name": "Payout",
         "group": "quality",
         "status": "casi",
-        "detail": "Casi: payout de 82%, apenas fuera del rango 40–80%."
+        "detail": "Casi: payout de 83%, apenas fuera del rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13615,32 +13615,32 @@
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 9.4x."
+        "detail": "P/U de 9.5x."
       },
       {
         "name": "Precio máximo",
         "group": "price",
         "status": "fail",
-        "detail": "El precio actual está 28.1% sobre el máximo de compra."
+        "detail": "El precio actual está 28.7% sobre el máximo de compra."
       }
     ],
     "reasons_fail": [
-      "El precio actual está 28.1% sobre el máximo de compra."
+      "El precio actual está 28.7% sobre el máximo de compra."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 0.27x, dentro del máximo de 2.0x.",
       "Flujo libre positivo en 5 de los últimos 5 años.",
-      "El flujo libre cubre 1.94 veces el dividendo.",
+      "El flujo libre cubre 1.93 veces el dividendo.",
       "ROE de 19.5%.",
       "Dividendo real 6.0% anual y nominal 10.9% entre 2016 y 2026.",
       "Rentabilidad normalizada de 6.4%.",
-      "P/U de 9.4x."
+      "P/U de 9.5x."
     ],
     "reasons_casi": [
-      "Casi: payout de 82%, apenas fuera del rango 40–80%."
+      "Casi: payout de 83%, apenas fuera del rango 40–80%."
     ],
     "missing": [],
-    "sentence": "Enel Generación Chile pasa los filtros de calidad, pero el precio de hoy no alcanza la entrada. Precio máximo de compra: $499.43. Precio actual: $640.00. Está 28.1% sobre ese máximo. Se espera; no hay señal de venta. Pasa calidad con un casi: Casi: payout de 82%, apenas fuera del rango 40–80%."
+    "sentence": "Enel Generación Chile pasa los filtros de calidad, pero el precio de hoy no alcanza la entrada. Precio máximo de compra: $499.43. Precio actual: $643.00. Está 28.7% sobre ese máximo. Se espera; no hay señal de venta. Pasa calidad con un casi: Casi: payout de 83%, apenas fuera del rango 40–80%."
   },
   "note": {
     "titulo": "Utilities",
@@ -13649,13 +13649,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.109285,
     "dps_in_30y": 923.5228,
-    "yield_on_cost_30y": 1.443004,
+    "yield_on_cost_30y": 1.436272,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:07:55+00:00",
+  "updated_at": "2026-12-30T17:35:49+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-11",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

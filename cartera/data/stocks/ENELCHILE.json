@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 84.58,
+    "last_close": 83.7,
     "last_date": "2026-12-30",
     "first_date": "2016-04-21",
     "n": 2659,
-    "change_1d": -0.019362,
+    "change_1d": -0.029565,
     "dates": [
       "2016-04-21",
       "2016-04-22",
@@ -5333,7 +5333,7 @@
       86.25,
       86.25,
       86.25,
-      84.58
+      83.7
     ],
     "volume": [
       3291265,
@@ -7994,7 +7994,7 @@
       0,
       0,
       0,
-      2249131
+      28603702
     ]
   },
   "dividends": {
@@ -9033,32 +9033,32 @@
     }
   ],
   "metrics": {
-    "price": 84.58,
+    "price": 83.7,
     "price_date": "2026-12-30",
     "shares": 69166557219.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 4632837861655.402,
-    "ebitda": 1482685804450.248,
-    "net_income": 552327758580.614,
-    "equity": 5317377082480.454,
-    "fcf": 880835122808.604,
-    "debt": 2908424099905.184,
-    "cash": 474552986454.584,
-    "net_debt": 2433871113450.6,
+    "fx_used": 1022.549988,
+    "revenue": 4611237230735.436,
+    "ebitda": 1475772774081.264,
+    "net_income": 549752527498.45197,
+    "equity": 5292584783839.572,
+    "fcf": 876728224411.272,
+    "debt": 2894863557227.712,
+    "cash": 472340380656.912,
+    "net_debt": 2422523176570.8,
     "net_debt_ebitda": 1.6415,
-    "eps": 7.985474205862165,
-    "bvps": 76.87786260120194,
-    "pe": 10.5917,
-    "pb": 1.1002,
-    "ev_ebitda": 5.5871,
-    "market_cap": 5850107409583.02,
+    "eps": 7.948241890337075,
+    "bvps": 76.51941916209331,
+    "pe": 10.5306,
+    "pb": 1.0938,
+    "ev_ebitda": 5.5644,
+    "market_cap": 5789240839230.3,
     "roe": 0.103872,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 3.594694,
-    "yield_norm": 0.042501,
-    "payout": 0.531566,
-    "fcf_cover": 3.5427,
+    "yield_norm": 0.042947,
+    "payout": 0.534056,
+    "fcf_cover": 3.5262,
     "fcf_positive_years": 3,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -9084,15 +9084,15 @@
       },
       {
         "year": 2025,
-        "fcf": 880835122808.604,
+        "fcf": 876728224411.272,
         "positive": true
       }
     ],
-    "assets": 13256444598335.594,
-    "operating_income": 1084663481422.868,
+    "assets": 13194636355606.092,
+    "operating_income": 1079606232230.424,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 361059658390.666,
+    "dividends_paid": 359376215832.588,
     "earnings_cover": 1.5297,
     "commission_cover": null,
     "debt_equity": 0.547,
@@ -9124,7 +9124,7 @@
       },
       {
         "year": 2025,
-        "net_income": 552327758580.614,
+        "net_income": 549752527498.45197,
         "positive": true
       }
     ],
@@ -9170,7 +9170,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "pass",
-        "detail": "El flujo libre cubre 3.54 veces el dividendo."
+        "detail": "El flujo libre cubre 3.53 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -9200,7 +9200,7 @@
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 10.6x."
+        "detail": "P/U de 10.5x."
       },
       {
         "name": "Precio máximo",
@@ -9217,10 +9217,10 @@
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.64x, dentro del máximo de 2.0x.",
-      "El flujo libre cubre 3.54 veces el dividendo.",
+      "El flujo libre cubre 3.53 veces el dividendo.",
       "Payout de 53%, dentro de 40–80%.",
       "Dividendo real 0.8% anual y nominal 5.6% entre 2016 y 2026.",
-      "P/U de 10.6x."
+      "P/U de 10.5x."
     ],
     "reasons_casi": [],
     "missing": [],
@@ -9233,13 +9233,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.055556,
     "dps_in_30y": 18.2012,
-    "yield_on_cost_30y": 0.215195,
+    "yield_on_cost_30y": 0.217458,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:19:52+00:00",
+  "updated_at": "2026-12-30T17:32:02+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-15",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

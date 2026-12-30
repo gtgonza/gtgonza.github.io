@@ -13613,62 +13613,62 @@
     "price_date": "2026-12-30",
     "shares": 285637808.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 4701337808568.384,
-    "ebitda": 1525238225841.968,
-    "net_income": 604217672923.308,
-    "equity": 5846860909577.092,
-    "fcf": 449657457058.506,
-    "debt": 5289270088350.66,
-    "cash": 1798174716629.086,
-    "net_debt": 3491095371721.574,
+    "fx_used": 1022.549988,
+    "revenue": 4679417796285.312,
+    "ebitda": 1518126794584.2239,
+    "net_income": 601400504842.344,
+    "equity": 5819599889804.855,
+    "fcf": 447560926797.708,
+    "debt": 5264608838717.88,
+    "cash": 1789790717546.148,
+    "net_debt": 3474818121171.732,
     "net_debt_ebitda": 2.2889,
-    "eps": 2115.3280693265506,
-    "bvps": 20469.492293460997,
-    "pe": 23.0224,
-    "pb": 2.3792,
-    "ev_ebitda": 11.4091,
+    "eps": 2105.465341066978,
+    "bvps": 20374.053177879225,
+    "pe": 23.1303,
+    "pb": 2.3903,
+    "ev_ebitda": 11.4519,
     "market_cap": 13910561249600.0,
     "roe": 0.103341,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 1369.515025,
     "yield_norm": 0.028121,
-    "payout": 0.647424,
-    "fcf_cover": 1.1495,
+    "payout": 0.650457,
+    "fcf_cover": 1.1441,
     "fcf_positive_years": 4,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": 367584294514.732,
+        "fcf": 365870430806.376,
         "positive": true
       },
       {
         "year": 2022,
-        "fcf": 3259079886460.168,
+        "fcf": 3243884409331.8237,
         "positive": true
       },
       {
         "year": 2023,
-        "fcf": -1316937856355.706,
+        "fcf": -1310797626667.3079,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": 311166892941.876,
+        "fcf": 309716075665.368,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": 449657457058.506,
+        "fcf": 447560926797.708,
         "positive": true
       }
     ],
-    "assets": 14901525113231.36,
-    "operating_income": 1091121340449.144,
+    "assets": 14832046673940.48,
+    "operating_income": 1086033981454.992,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 4389823674.718,
+    "dividends_paid": 4369356098.724,
     "earnings_cover": 137.6405,
     "commission_cover": null,
     "debt_equity": 0.9046,
@@ -13680,27 +13680,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 601460292454.564,
+        "net_income": 598655980674.552,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 4013109409925.426,
+        "net_income": 3994398266174.268,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 2067693247349.322,
+        "net_income": 2058052616697.9958,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": -415414161311.794,
+        "net_income": -413477290597.692,
         "positive": false
       },
       {
         "year": 2025,
-        "net_income": 604217672923.308,
+        "net_income": 601400504842.344,
         "positive": true
       }
     ],
@@ -13746,7 +13746,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "casi",
-        "detail": "Casi: el flujo libre cubre 1.15 veces el dividendo, apenas bajo 1.2x."
+        "detail": "Casi: el flujo libre cubre 1.14 veces el dividendo, apenas bajo 1.2x."
       },
       {
         "name": "ROE",
@@ -13776,7 +13776,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 23.0x: el máximo de referencia es 12x."
+        "detail": "P/U de 23.1x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
@@ -13789,7 +13789,7 @@
       "Deuda neta / EBITDA de 2.29x: el máximo es 2.0x.",
       "ROE de 10.3%: el mínimo es 15%.",
       "Rentabilidad normalizada de 2.8%: el mínimo de precio es 6%.",
-      "P/U de 23.0x: el máximo de referencia es 12x.",
+      "P/U de 23.1x: el máximo de referencia es 12x.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
@@ -13798,7 +13798,7 @@
       "Dividendo real 5.0% anual y nominal 9.9% entre 2016 y 2026."
     ],
     "reasons_casi": [
-      "Casi: el flujo libre cubre 1.15 veces el dividendo, apenas bajo 1.2x."
+      "Casi: el flujo libre cubre 1.14 veces el dividendo, apenas bajo 1.2x."
     ],
     "missing": [],
     "sentence": "SQM no calza hoy: Deuda neta / EBITDA de 2.29x: el máximo es 2.0x."
@@ -13813,10 +13813,10 @@
     "yield_on_cost_30y": 0.481027,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:43:56+00:00",
+  "updated_at": "2026-12-30T17:38:40+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-09-07",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

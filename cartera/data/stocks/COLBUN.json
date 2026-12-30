@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      4048686
+      16440149
     ]
   },
   "dividends": {
@@ -13413,62 +13413,62 @@
     "price_date": "2026-12-30",
     "shares": 17536167720.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 1639189747530.722,
-    "ebitda": 534721206243.306,
-    "net_income": 192325233014.962,
-    "equity": 3334068512598.4062,
-    "fcf": 137635817264.918,
-    "debt": 2628135964321.37,
-    "cash": 186894713954.686,
-    "net_debt": 2441241250366.684,
+    "fx_used": 1022.549988,
+    "revenue": 1631547016703.196,
+    "ebitda": 532228065804.108,
+    "net_income": 191428515603.516,
+    "equity": 3318523400605.9077,
+    "fcf": 136994089542.324,
+    "debt": 2615882266551.66,
+    "cash": 186023316366.948,
+    "net_debt": 2429858950184.712,
     "net_debt_ebitda": 4.5654,
-    "eps": 10.9673468049473,
-    "bvps": 190.12526373113442,
-    "pe": 13.7681,
-    "pb": 0.7942,
-    "ev_ebitda": 9.5175,
+    "eps": 10.916211492730636,
+    "bvps": 189.23880368805618,
+    "pe": 13.8326,
+    "pb": 0.7979,
+    "ev_ebitda": 9.5407,
     "market_cap": 2647961325720.0,
     "roe": 0.057685,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 7.429115,
     "yield_norm": 0.049199,
-    "payout": 0.558397,
-    "fcf_cover": 1.0565,
+    "payout": 0.561013,
+    "fcf_cover": 1.0516,
     "fcf_positive_years": 5,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": 82885788456.88,
+        "fcf": 82499333031.84,
         "positive": true
       },
       {
         "year": 2022,
-        "fcf": 223485481523.708,
+        "fcf": 222443479289.544,
         "positive": true
       },
       {
         "year": 2023,
-        "fcf": 201938053076.824,
+        "fcf": 200996515841.232,
         "positive": true
       },
       {
         "year": 2024,
-        "fcf": 235483784986.622,
+        "fcf": 234385840599.396,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": 137635817264.918,
+        "fcf": 136994089542.324,
         "positive": true
       }
     ],
-    "assets": 7396378260835.538,
-    "operating_income": 276527043968.288,
+    "assets": 7361892608255.484,
+    "operating_income": 275237735169.984,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 106343041900.558,
+    "dividends_paid": 105847216907.844,
     "earnings_cover": 1.8085,
     "commission_cover": null,
     "debt_equity": 0.7883,
@@ -13480,27 +13480,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 560206428779.868,
+        "net_income": 557594463356.424,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 304060782397.054,
+        "net_income": 302643097398.372,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 404246975881.374,
+        "net_income": 402362172228.132,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": 259359165796.462,
+        "net_income": 258149902320.516,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 192325233014.962,
+        "net_income": 191428515603.516,
         "positive": true
       }
     ],
@@ -13513,7 +13513,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 10439963.0,
+      "median_volume_20d": 10902364.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -13546,7 +13546,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "fail",
-        "detail": "El flujo libre cubre 1.06 veces el dividendo; se pide al menos 1.2x."
+        "detail": "El flujo libre cubre 1.05 veces el dividendo; se pide al menos 1.2x."
       },
       {
         "name": "ROE",
@@ -13587,7 +13587,7 @@
     ],
     "reasons_fail": [
       "Deuda neta / EBITDA de 4.57x: sobre 4x se descarta.",
-      "El flujo libre cubre 1.06 veces el dividendo; se pide al menos 1.2x.",
+      "El flujo libre cubre 1.05 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 5.8%: el mínimo es 15%.",
       "Rentabilidad normalizada de 4.9%: el mínimo de precio es 6%.",
       "P/U de 13.8x: el máximo de referencia es 12x.",
@@ -13612,10 +13612,10 @@
     "yield_on_cost_30y": 0.546827,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:20:59+00:00",
+  "updated_at": "2026-12-30T17:32:06+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-12-03",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

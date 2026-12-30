@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 190.5,
+    "last_close": 189.7,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": -5.2e-05,
+    "change_1d": -0.004252,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       190.51,
       190.51,
       190.51,
-      190.5
+      189.7
     ],
     "volume": [
       15821370,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      5259304
+      24362217
     ]
   },
   "dividends": {
@@ -12229,6 +12229,8 @@
     }
   },
   "financials": {
+    "source": "yahoo",
+    "currency": "CLP",
     "annual": [
       {
         "period_end": "2021-12-31",
@@ -12556,10 +12558,7 @@
         "fcf": 427128000000.0,
         "dividends_paid": 0.0
       }
-    ],
-    "source": "yahoo",
-    "shares_outstanding": 101017081114.0,
-    "currency": "CLP"
+    ]
   },
   "history": [
     {
@@ -12639,7 +12638,7 @@
     }
   ],
   "metrics": {
-    "price": 190.5,
+    "price": 189.7,
     "price_date": "2026-12-30",
     "shares": 101017081114.0,
     "currency_eeff": "CLP",
@@ -12655,14 +12654,14 @@
     "net_debt_ebitda": null,
     "eps": 11.734777791314672,
     "bvps": 66.20510042705172,
-    "pe": 16.2338,
-    "pb": 2.8774,
+    "pe": 16.1656,
+    "pb": 2.8653,
     "ev_ebitda": null,
-    "market_cap": 19243753952217.0,
+    "market_cap": 19162940287325.8,
     "roe": 0.177249,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 9.925572,
-    "yield_norm": 0.052103,
+    "yield_norm": 0.052322,
     "payout": 0.83969,
     "fcf_cover": 0.7468,
     "fcf_positive_years": 4,
@@ -12848,13 +12847,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.125067,
     "dps_in_30y": 340.4922,
-    "yield_on_cost_30y": 1.78736,
+    "yield_on_cost_30y": 1.794898,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:32:05+00:00",
+  "updated_at": "2026-12-30T17:32:49+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-03-20",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

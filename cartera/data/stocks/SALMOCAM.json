@@ -7527,62 +7527,62 @@
     "price_date": "2026-12-29",
     "shares": 74195160.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 396245024886.2,
-    "ebitda": 67923609192.056,
-    "net_income": 26224907312.082,
-    "equity": 230178601402.198,
-    "fcf": 854746851.712,
-    "debt": 1517381129.782,
-    "cash": 10819944521.912,
-    "net_debt": -9302563392.130001,
+    "fx_used": 1022.549988,
+    "revenue": 394397530371.6,
+    "ebitda": 67606915006.608,
+    "net_income": 26102633543.676,
+    "equity": 229105392461.36398,
+    "fcf": 850761590.016,
+    "debt": 1510306332.276,
+    "cash": 10769496473.616,
+    "net_debt": -9259190141.34,
     "net_debt_ebitda": -0.137,
-    "eps": 353.4584642998546,
-    "bvps": 3102.339848073621,
-    "pe": 13.6554,
-    "pb": 1.5558,
-    "ev_ebitda": 5.1353,
+    "eps": 351.8104623492422,
+    "bvps": 3087.8751721994263,
+    "pe": 13.7193,
+    "pb": 1.5631,
+    "ev_ebitda": 5.16,
     "market_cap": 358110366675.516,
     "roe": 0.113933,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 95.878118,
     "yield_norm": 0.019865,
-    "payout": 0.111861,
-    "fcf_cover": 0.1202,
+    "payout": 0.112385,
+    "fcf_cover": 0.1196,
     "fcf_positive_years": 3,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": -34716899471.038,
+        "fcf": -34555031744.484,
         "positive": false
       },
       {
         "year": 2022,
-        "fcf": 48489419055.234,
+        "fcf": 48263336883.612,
         "positive": true
       },
       {
         "year": 2023,
-        "fcf": -21740568360.492,
+        "fcf": -21639202846.056,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": 33552923289.56,
+        "fcf": 33396482608.079998,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": 854746851.712,
+        "fcf": 850761590.016,
         "positive": true
       }
     ],
-    "assets": 471433982317.808,
-    "operating_income": 45441301376.112,
+    "assets": 469235918893.344,
+    "operating_income": 45229431069.215996,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 2943329002.59,
+    "dividends_paid": 2929605715.62,
     "earnings_cover": 8.9099,
     "commission_cover": null,
     "debt_equity": 0.0066,
@@ -7594,27 +7594,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": -9620011441.624,
+        "net_income": -9575158087.632,
         "positive": false
       },
       {
         "year": 2022,
-        "net_income": 45926205840.064,
+        "net_income": 45712074663.552,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": -6154793736.306,
+        "net_income": -6126096978.108,
         "positive": false
       },
       {
         "year": 2024,
-        "net_income": 14298517646.788,
+        "net_income": 14231850732.984,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 26224907312.082,
+        "net_income": 26102633543.676,
         "positive": true
       }
     ],
@@ -7726,10 +7726,10 @@
     "yield_on_cost_30y": 1.751294,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:37:50+00:00",
+  "updated_at": "2026-12-30T17:38:19+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-07",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

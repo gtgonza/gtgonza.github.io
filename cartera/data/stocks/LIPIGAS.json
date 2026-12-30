@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 10550.0,
+    "last_close": 10500.0,
     "last_date": "2026-12-30",
     "first_date": "2016-11-24",
     "n": 2510,
-    "change_1d": 0.024272,
+    "change_1d": 0.019417,
     "dates": [
       "2016-11-24",
       "2016-11-25",
@@ -5035,7 +5035,7 @@
       10300.0,
       10300.0,
       10300.0,
-      10550.0
+      10500.0
     ],
     "volume": [
       22339874,
@@ -7547,7 +7547,7 @@
       0,
       0,
       0,
-      1773
+      1993
     ]
   },
   "dividends": {
@@ -8884,7 +8884,7 @@
     }
   ],
   "metrics": {
-    "price": 10550.0,
+    "price": 10500.0,
     "price_date": "2026-12-30",
     "shares": 113574515.0,
     "currency_eeff": "CLP",
@@ -8900,14 +8900,14 @@
     "net_debt_ebitda": 1.2775,
     "eps": 694.9571653464687,
     "bvps": 2127.219482293189,
-    "pe": 15.1808,
-    "pb": 4.9595,
-    "ev_ebitda": 7.864,
-    "market_cap": 1198211133250.0,
+    "pe": 15.1088,
+    "pb": 4.936,
+    "ev_ebitda": 7.8328,
+    "market_cap": 1192532407500.0,
     "roe": 0.326697,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 502.0,
-    "yield_norm": 0.047583,
+    "yield_norm": 0.04781,
     "payout": 0.722347,
     "fcf_cover": 2.0719,
     "fcf_positive_years": 5,
@@ -9003,7 +9003,7 @@
     "verdict": "En seguimiento",
     "max_entry_price": 6095.7143,
     "yield_price": 7171.4286,
-    "price_vs_max": 0.730724,
+    "price_vs_max": 0.722522,
     "checks": [
       {
         "name": "Deuda neta / EBITDA",
@@ -9051,19 +9051,19 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 15.2x: el máximo de referencia es 12x."
+        "detail": "P/U de 15.1x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
         "group": "price",
         "status": "fail",
-        "detail": "El precio actual está 73.1% sobre el máximo de compra."
+        "detail": "El precio actual está 72.3% sobre el máximo de compra."
       }
     ],
     "reasons_fail": [
       "Rentabilidad normalizada de 4.8%: el mínimo de precio es 6%.",
-      "P/U de 15.2x: el máximo de referencia es 12x.",
-      "El precio actual está 73.1% sobre el máximo de compra."
+      "P/U de 15.1x: el máximo de referencia es 12x.",
+      "El precio actual está 72.3% sobre el máximo de compra."
     ],
     "reasons_pass": [
       "Deuda neta / EBITDA de 1.28x, dentro del máximo de 2.0x.",
@@ -9075,7 +9075,7 @@
     ],
     "reasons_casi": [],
     "missing": [],
-    "sentence": "Empresas Lipigas pasa los filtros de calidad, pero el precio de hoy no alcanza la entrada. Precio máximo de compra: $6,095.71. Precio actual: $10,550.00. Está 73.1% sobre ese máximo. Se espera; no hay señal de venta."
+    "sentence": "Empresas Lipigas pasa los filtros de calidad, pero el precio de hoy no alcanza la entrada. Precio máximo de compra: $6,095.71. Precio actual: $10,500.00. Está 72.3% sobre ese máximo. Se espera; no hay señal de venta."
   },
   "note": {
     "titulo": "Red de GLP y electrificación",
@@ -9084,13 +9084,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.306058,
     "dps_in_30y": 1512089.9552,
-    "yield_on_cost_30y": 143.326062,
+    "yield_on_cost_30y": 144.008567,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:25:30+00:00",
+  "updated_at": "2026-12-30T17:32:22+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-12-16",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

@@ -13435,62 +13435,62 @@
     "price_date": "2026-12-30",
     "shares": 149448112.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 1982775380439.694,
-    "ebitda": 454636973873.708,
-    "net_income": -44777639758.076,
-    "equity": 902521242150.898,
-    "fcf": 59270324658.438,
-    "debt": 2806998934421.868,
-    "cash": 322016630322.802,
-    "net_debt": 2484982304099.0664,
+    "fx_used": 1022.549988,
+    "revenue": 1973530679789.892,
+    "ebitda": 452517226589.544,
+    "net_income": -44568863776.968,
+    "equity": 898313232107.964,
+    "fcf": 58993976457.684,
+    "debt": 2793911287112.424,
+    "cash": 320515226088.636,
+    "net_debt": 2473396061023.788,
     "net_debt_ebitda": 5.4659,
-    "eps": -299.6199761832789,
-    "bvps": 6039.02739267056,
+    "eps": -298.2229964669477,
+    "bvps": 6010.8703956592235,
     "pe": null,
-    "pb": 0.1865,
-    "ev_ebitda": 5.836,
+    "pb": 0.1873,
+    "ev_ebitda": 5.8378,
     "market_cap": 168293518923.19998,
     "roe": -0.049614,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 99.8142,
     "yield_norm": 0.088637,
     "payout": null,
-    "fcf_cover": 3.9733,
+    "fcf_cover": 3.9548,
     "fcf_positive_years": 2,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": -12182197316.828,
+        "fcf": -12125397757.704,
         "positive": false
       },
       {
         "year": 2022,
-        "fcf": -199939876842.954,
+        "fcf": -199007656114.572,
         "positive": false
       },
       {
         "year": 2023,
-        "fcf": -54309299962.624,
+        "fcf": -54056082565.631996,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": 89524459317.172,
+        "fcf": 89107051054.296,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": 59270324658.438,
+        "fcf": 58993976457.684,
         "positive": true
       }
     ],
-    "assets": 7028033734745.966,
-    "operating_income": 27831667018.906,
+    "assets": 6995265490457.988,
+    "operating_income": 27701901724.908,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 936934048.992,
+    "dividends_paid": 932565589.056,
     "earnings_cover": -47.7917,
     "commission_cover": null,
     "debt_equity": 3.1102,
@@ -13502,27 +13502,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 576103487413.752,
+        "net_income": 573417401870.736,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 89133042790.126,
+        "net_income": 88717459508.868,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": -10638105347.93,
+        "net_income": -10588505125.74,
         "positive": false
       },
       {
         "year": 2024,
-        "net_income": -204887546119.21,
+        "net_income": -203932256856.78,
         "positive": false
       },
       {
         "year": 2025,
-        "net_income": -44777639758.076,
+        "net_income": -44568863776.968,
         "positive": false
       }
     ],
@@ -13570,7 +13570,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "pass",
-        "detail": "El flujo libre cubre 3.97 veces el dividendo."
+        "detail": "El flujo libre cubre 3.95 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -13621,7 +13621,7 @@
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "El flujo libre cubre 3.97 veces el dividendo.",
+      "El flujo libre cubre 3.95 veces el dividendo.",
       "Rentabilidad normalizada de 8.9%."
     ],
     "reasons_casi": [],
@@ -13640,10 +13640,10 @@
     "yield_on_cost_30y": 0.026939,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:19:25+00:00",
+  "updated_at": "2026-12-30T17:36:30+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2023-04-24",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

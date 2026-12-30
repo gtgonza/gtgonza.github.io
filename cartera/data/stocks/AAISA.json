@@ -5,14 +5,14 @@
   "kind": "holding",
   "eligible": true,
   "duplicate_group": null,
-  "last_price_date": "2026-12-29",
+  "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 567.0,
-    "last_date": "2026-12-29",
+    "last_close": 555.0,
+    "last_date": "2026-12-30",
     "first_date": "2022-06-22",
-    "n": 1122,
-    "change_1d": 0.0,
+    "n": 1123,
+    "change_1d": -0.021164,
     "dates": [
       "2022-06-22",
       "2022-06-23",
@@ -1135,7 +1135,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "close": [
       179.67,
@@ -2259,7 +2260,8 @@
       567.0,
       567.0,
       567.0,
-      567.0
+      567.0,
+      555.0
     ],
     "volume": [
       3550,
@@ -3383,7 +3385,8 @@
       0,
       0,
       0,
-      0
+      0,
+      4517
     ]
   },
   "dividends": {
@@ -3474,6 +3477,8 @@
     }
   },
   "financials": {
+    "source": "yahoo",
+    "currency": "CLP",
     "annual": [
       {
         "period_end": "2021-12-31",
@@ -3801,10 +3806,7 @@
         "fcf": null,
         "dividends_paid": null
       }
-    ],
-    "source": "yahoo",
-    "shares_outstanding": 1000000000.0,
-    "currency": "CLP"
+    ]
   },
   "history": [
     {
@@ -3884,8 +3886,8 @@
     }
   ],
   "metrics": {
-    "price": 567.0,
-    "price_date": "2026-12-29",
+    "price": 555.0,
+    "price_date": "2026-12-30",
     "shares": 1000000000.0,
     "currency_eeff": "CLP",
     "fx_used": null,
@@ -3900,14 +3902,14 @@
     "net_debt_ebitda": -1.2568,
     "eps": 48.397611,
     "bvps": 366.82054,
-    "pe": 11.7155,
-    "pb": 1.5457,
-    "ev_ebitda": 6.4913,
-    "market_cap": 567000000000.0,
+    "pe": 11.4675,
+    "pb": 1.513,
+    "ev_ebitda": 6.3273,
+    "market_cap": 555000000000.0,
     "roe": 0.131938,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 11.5,
-    "yield_norm": 0.020282,
+    "yield_norm": 0.020721,
     "payout": 0.237615,
     "fcf_cover": 20.3116,
     "fcf_positive_years": 4,
@@ -3988,7 +3990,7 @@
       "span": 4
     },
     "liquidity": {
-      "median_volume_20d": 33709.0,
+      "median_volume_20d": 31440.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -4051,13 +4053,13 @@
         "name": "Rentabilidad",
         "group": "price",
         "status": "fail",
-        "detail": "Rentabilidad normalizada de 2.0%: el mínimo de precio es 6%."
+        "detail": "Rentabilidad normalizada de 2.1%: el mínimo de precio es 6%."
       },
       {
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 11.7x."
+        "detail": "P/U de 11.5x."
       },
       {
         "name": "Precio máximo",
@@ -4070,14 +4072,14 @@
       "Falta utilidad de 5 años; no se imputa un valor.",
       "ROE de 13.2%: el mínimo es 15%.",
       "Payout de 24%: se busca un rango 40–80%.",
-      "Rentabilidad normalizada de 2.0%: el mínimo de precio es 6%.",
+      "Rentabilidad normalizada de 2.1%: el mínimo de precio es 6%.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Caja neta en el consolidado.",
       "La utilidad cubre 4.21 veces el dividendo.",
       "Dividendo real 40.1% anual y nominal 46.2% entre 2022 y 2026.",
-      "P/U de 11.7x."
+      "P/U de 11.5x."
     ],
     "reasons_casi": [],
     "missing": [
@@ -4092,13 +4094,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.462221,
     "dps_in_30y": 1025860.5879,
-    "yield_on_cost_30y": 1809.277933,
+    "yield_on_cost_30y": 1848.397456,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:41:23+00:00",
+  "updated_at": "2026-12-30T17:33:42+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-11",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

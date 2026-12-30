@@ -13465,62 +13465,62 @@
     "price_date": "2026-12-30",
     "shares": 125000000000.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 1639781495351.138,
-    "ebitda": 552368852179.254,
-    "net_income": 173298896844.642,
-    "equity": 4321138806611.138,
-    "fcf": 204146834003.724,
-    "debt": 2860617861927.34,
-    "cash": 205497786059.014,
-    "net_debt": 2655120075868.3257,
+    "fx_used": 1022.549988,
+    "revenue": 1632136005496.284,
+    "ebitda": 549793429497.972,
+    "net_income": 172490889825.756,
+    "equity": 4300991474176.284,
+    "fcf": 203194998315.432,
+    "debt": 2847280216086.12,
+    "cash": 204539651549.652,
+    "net_debt": 2642740564536.4683,
     "net_debt_ebitda": 4.8068,
-    "eps": 1.386391174757136,
-    "bvps": 34.569110452889106,
-    "pe": 7911.9084,
-    "pb": 317.3064,
-    "ev_ebitda": 2487.0702,
+    "eps": 1.379927118606048,
+    "bvps": 34.40793179341027,
+    "pe": 7948.9705,
+    "pb": 318.7928,
+    "ev_ebitda": 2498.698,
     "market_cap": 1371125000000000.0,
     "roe": 0.040105,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 320.7204,
     "yield_norm": 0.029239,
-    "payout": 591.065548,
+    "payout": 593.834304,
     "fcf_cover": 0.0051,
     "fcf_positive_years": 5,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": 262515154172.014,
+        "fcf": 261291175883.652,
         "positive": true
       },
       {
         "year": 2022,
-        "fcf": 378413485096.338,
+        "fcf": 376649130229.884,
         "positive": true
       },
       {
         "year": 2023,
-        "fcf": 278057780517.628,
+        "fcf": 276761334652.104,
         "positive": true
       },
       {
         "year": 2024,
-        "fcf": 299621646403.968,
+        "fcf": 298224658900.224,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": 204146834003.724,
+        "fcf": 203194998315.432,
         "positive": true
       }
     ],
-    "assets": 11021317538007.523,
-    "operating_income": 294069901227.704,
+    "assets": 10969930586963.832,
+    "operating_income": 292698798765.072,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 178393475736.036,
+    "dividends_paid": 177561715216.248,
     "earnings_cover": 0.9714,
     "commission_cover": null,
     "debt_equity": 0.662,
@@ -13532,27 +13532,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 448591078173.798,
+        "net_income": 446499519910.164,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 425226285327.06,
+        "net_income": 423243665533.08,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 342215161394.328,
+        "net_income": 340619581402.704,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": 250653486924.578,
+        "net_income": 249484813722.204,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 173298896844.642,
+        "net_income": 172490889825.756,
         "positive": true
       }
     ],
@@ -13612,7 +13612,7 @@
         "name": "Payout",
         "group": "quality",
         "status": "fail",
-        "detail": "Payout de 59107%: se busca un rango 40–80%."
+        "detail": "Payout de 59383%: se busca un rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13630,7 +13630,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 7911.9x: el máximo de referencia es 12x."
+        "detail": "P/U de 7949.0x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
@@ -13643,10 +13643,10 @@
       "Deuda neta / patrimonio de 0.61x: el máximo del holding es 0.50x.",
       "El flujo libre cubre 0.01 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 4.0%: el mínimo es 15%.",
-      "Payout de 59107%: se busca un rango 40–80%.",
+      "Payout de 59383%: se busca un rango 40–80%.",
       "El dividendo real (ajustado por UF) cayó -3.5% anual entre 2016 y 2026.",
       "Rentabilidad normalizada de 2.9%: el mínimo de precio es 6%.",
-      "P/U de 7911.9x: el máximo de referencia es 12x.",
+      "P/U de 7949.0x: el máximo de referencia es 12x.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
@@ -13666,10 +13666,10 @@
     "yield_on_cost_30y": 0.03955,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:25:33+00:00",
+  "updated_at": "2026-12-30T17:37:18+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-12-14",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

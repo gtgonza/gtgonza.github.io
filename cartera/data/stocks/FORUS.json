@@ -13432,7 +13432,7 @@
   "metrics": {
     "price": 1446.4,
     "price_date": "2026-12-29",
-    "shares": null,
+    "shares": 258469000.0,
     "currency_eeff": "CLP",
     "fx_used": null,
     "revenue": 403758469000.0,
@@ -13444,18 +13444,18 @@
     "cash": 28090756000.0,
     "net_debt": -27508826000.0,
     "net_debt_ebitda": -0.4051,
-    "eps": null,
-    "bvps": null,
-    "pe": null,
-    "pb": null,
-    "ev_ebitda": null,
-    "market_cap": null,
+    "eps": 106.21182811091465,
+    "bvps": 987.8822605418832,
+    "pe": 13.6181,
+    "pb": 1.4641,
+    "ev_ebitda": 5.1004,
+    "market_cap": 373849561600.0,
     "roe": 0.107515,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 42.778185,
     "yield_norm": 0.029576,
-    "payout": null,
-    "fcf_cover": null,
+    "payout": 0.441036,
+    "fcf_cover": 2.0085,
     "fcf_positive_years": 4,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -13566,10 +13566,8 @@
       {
         "name": "Cobertura con flujo libre",
         "group": "quality",
-        "status": "fail",
-        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "status": "pass",
+        "detail": "El flujo libre cubre 2.01 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -13580,10 +13578,8 @@
       {
         "name": "Payout",
         "group": "quality",
-        "status": "fail",
-        "detail": "Falta payout; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "status": "pass",
+        "detail": "Payout de 44%, dentro de 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13601,7 +13597,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "Falta P/U o la utilidad no es positiva."
+        "detail": "P/U de 13.6x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
@@ -13611,24 +13607,21 @@
       }
     ],
     "reasons_fail": [
-      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
       "ROE de 10.8%: el mínimo es 15%.",
-      "Falta payout; no se imputa un valor.",
       "El dividendo real (ajustado por UF) cayó -5.8% anual entre 2016 y 2026.",
       "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%.",
-      "Falta P/U o la utilidad no es positiva.",
+      "P/U de 13.6x: el máximo de referencia es 12x.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Caja neta: la empresa tiene más caja que deuda.",
-      "Flujo libre positivo en 4 de los últimos 5 años."
+      "Flujo libre positivo en 4 de los últimos 5 años.",
+      "El flujo libre cubre 2.01 veces el dividendo.",
+      "Payout de 44%, dentro de 40–80%."
     ],
     "reasons_casi": [],
-    "missing": [
-      "cobertura del dividendo con flujo libre",
-      "payout"
-    ],
-    "sentence": "Forus no calza hoy: Falta cobertura del dividendo con flujo libre; no se imputa un valor."
+    "missing": [],
+    "sentence": "Forus no calza hoy: ROE de 10.8%: el mínimo es 15%."
   },
   "note": {
     "titulo": "Retail",
@@ -13640,10 +13633,10 @@
     "yield_on_cost_30y": 0.019594,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:12:40+00:00",
+  "updated_at": "2026-12-30T17:36:06+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-12-07",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

@@ -1073,18 +1073,18 @@
     "price_date": null,
     "shares": 1410665600.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 894614833772.562,
-    "ebitda": 41649389561.606,
-    "net_income": 8756018530.218,
-    "equity": 241657070842.316,
-    "fcf": 54037054871.634,
-    "debt": 210661196728.13,
-    "cash": 8439597820.69,
-    "net_debt": 202221598907.44,
+    "fx_used": 1022.549988,
+    "revenue": 890443687400.316,
+    "ebitda": 41455199063.507996,
+    "net_income": 8715193547.723999,
+    "equity": 240530343477.288,
+    "fcf": 53785106818.812,
+    "debt": 209678987789.34,
+    "cash": 8400248151.42,
+    "net_debt": 201278739637.91998,
     "net_debt_ebitda": 4.8553,
-    "eps": 6.207012158103239,
-    "bvps": 171.30712682177548,
+    "eps": 6.1780719312387,
+    "bvps": 170.50840644110696,
     "pe": null,
     "pb": null,
     "ev_ebitda": null,
@@ -1100,32 +1100,32 @@
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": 78688077355.804,
+        "fcf": 78321193780.872,
         "positive": true
       },
       {
         "year": 2022,
-        "fcf": -73550350185.838,
+        "fcf": -73207421290.884,
         "positive": false
       },
       {
         "year": 2023,
-        "fcf": -75366687245.726,
+        "fcf": -75015289669.668,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": -6291429951.784,
+        "fcf": -6262096126.512,
         "positive": false
       },
       {
         "year": 2025,
-        "fcf": 54037054871.634,
+        "fcf": 53785106818.812,
         "positive": true
       }
     ],
-    "assets": 976155834213.948,
-    "operating_income": 41494261226.74,
+    "assets": 971604502497.864,
+    "operating_income": 41300794015.32,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
     "dividends_paid": null,
@@ -1140,27 +1140,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 51865258183.51,
+        "net_income": 51623436144.18,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 44547515605.692,
+        "net_income": 44339812579.656,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": -2521092276.564,
+        "net_income": -2509337670.552,
         "positive": false
       },
       {
         "year": 2024,
-        "net_income": -1282120277.568,
+        "net_income": -1276142385.024,
         "positive": false
       },
       {
         "year": 2025,
-        "net_income": 8756018530.218,
+        "net_income": 8715193547.723999,
         "positive": true
       }
     ],
@@ -1273,10 +1273,10 @@
     "nota": "Sin nota particular cargada. Revise hechos esenciales, deuda y sostenibilidad del dividendo antes de comprar."
   },
   "yield_on_cost": null,
-  "updated_at": "2026-12-30T16:28:01+00:00",
+  "updated_at": "2026-12-30T17:37:41+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

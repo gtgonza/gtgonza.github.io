@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 4725.0,
+    "last_close": 4740.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": -0.038657,
+    "change_1d": -0.035605,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       4915.0,
       4915.0,
       4915.0,
-      4725.0
+      4740.0
     ],
     "volume": [
       629874,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      105151
+      347235
     ]
   },
   "dividends": {
@@ -13503,7 +13503,7 @@
     }
   ],
   "metrics": {
-    "price": 4725.0,
+    "price": 4740.0,
     "price_date": "2026-12-30",
     "shares": 369502872.0,
     "currency_eeff": "CLP",
@@ -13519,14 +13519,14 @@
     "net_debt_ebitda": 5.0245,
     "eps": 317.0535762439216,
     "bvps": 3983.5402037145736,
-    "pe": 14.9028,
-    "pb": 1.1861,
-    "ev_ebitda": 10.0338,
-    "market_cap": 1745901070200.0,
+    "pe": 14.9502,
+    "pb": 1.1899,
+    "ev_ebitda": 10.0497,
+    "market_cap": 1751443613280.0,
     "roe": 0.079591,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 141.39679,
-    "yield_norm": 0.029925,
+    "yield_norm": 0.029831,
     "payout": 0.581242,
     "fcf_cover": 1.8503,
     "fcf_positive_years": 4,
@@ -13607,7 +13607,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 223749.0,
+      "median_volume_20d": 256540.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -13670,7 +13670,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 14.9x: el máximo de referencia es 12x."
+        "detail": "P/U de 15.0x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
@@ -13684,7 +13684,7 @@
       "ROE de 8.0%: el mínimo es 15%.",
       "El dividendo real (ajustado por UF) cayó -5.9% anual entre 2016 y 2026.",
       "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%.",
-      "P/U de 14.9x: el máximo de referencia es 12x.",
+      "P/U de 15.0x: el máximo de referencia es 12x.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
@@ -13703,13 +13703,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": -0.014404,
     "dps_in_30y": 91.4971,
-    "yield_on_cost_30y": 0.019364,
+    "yield_on_cost_30y": 0.019303,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:53:32+00:00",
+  "updated_at": "2026-12-30T17:34:43+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-20",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

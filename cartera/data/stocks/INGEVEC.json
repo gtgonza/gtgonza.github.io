@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 225.54,
+    "last_close": 221.25,
     "last_date": "2026-12-30",
     "first_date": "2012-03-22",
     "n": 3673,
-    "change_1d": 0.013435,
+    "change_1d": -0.005841,
     "dates": [
       "2012-03-22",
       "2012-03-23",
@@ -7361,7 +7361,7 @@
       222.55,
       222.55,
       222.55,
-      225.54
+      221.25
     ],
     "volume": [
       333607874,
@@ -11036,7 +11036,7 @@
       0,
       0,
       0,
-      48290
+      276522
     ]
   },
   "dividends": {
@@ -12279,7 +12279,7 @@
     }
   ],
   "metrics": {
-    "price": 225.54,
+    "price": 221.25,
     "price_date": "2026-12-30",
     "shares": 1080000000.0,
     "currency_eeff": "CLP",
@@ -12295,14 +12295,14 @@
     "net_debt_ebitda": 1.98,
     "eps": 17.30429074074074,
     "bvps": 89.7410324074074,
-    "pe": 13.0338,
-    "pb": 2.5132,
-    "ev_ebitda": 10.3323,
-    "market_cap": 243583200000.0,
+    "pe": 12.7858,
+    "pb": 2.4654,
+    "ev_ebitda": 10.1734,
+    "market_cap": 238950000000.0,
     "roe": 0.192825,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 3.40265,
-    "yield_norm": 0.015087,
+    "yield_norm": 0.015379,
     "payout": 0.196636,
     "fcf_cover": 11.3515,
     "fcf_positive_years": 5,
@@ -12446,7 +12446,7 @@
         "name": "P/U",
         "group": "price",
         "status": "fail",
-        "detail": "P/U de 13.0x: el máximo de referencia es 12x."
+        "detail": "P/U de 12.8x: el máximo de referencia es 12x."
       },
       {
         "name": "Precio máximo",
@@ -12458,7 +12458,7 @@
     "reasons_fail": [
       "Payout de 20%: se busca un rango 40–80%.",
       "Rentabilidad normalizada de 1.5%: el mínimo de precio es 6%.",
-      "P/U de 13.0x: el máximo de referencia es 12x.",
+      "P/U de 12.8x: el máximo de referencia es 12x.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
@@ -12479,13 +12479,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.134015,
     "dps_in_30y": 148.0407,
-    "yield_on_cost_30y": 0.656384,
+    "yield_on_cost_30y": 0.669111,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:18:19+00:00",
+  "updated_at": "2026-12-30T17:36:26+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-04",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

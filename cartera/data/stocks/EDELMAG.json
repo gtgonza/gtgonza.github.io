@@ -13371,10 +13371,10 @@
     "yield_on_cost_30y": 0.046034,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:18:37+00:00",
+  "updated_at": "2026-12-30T17:31:58+00:00",
   "cache": {
     "last_eeff_date": "2022-12-31",
     "last_dividend_date": "2026-12-14",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

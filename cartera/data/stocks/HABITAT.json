@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 1340.0,
+    "last_close": 1310.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": 0.05098,
+    "change_1d": 0.027451,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       1275.0,
       1275.0,
       1275.0,
-      1340.0
+      1310.0
     ],
     "volume": [
       872904,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      29439
+      41054
     ]
   },
   "dividends": {
@@ -12418,6 +12418,8 @@
     }
   },
   "financials": {
+    "source": "yahoo",
+    "currency": "CLP",
     "annual": [
       {
         "period_end": "2021-12-31",
@@ -12745,10 +12747,7 @@
         "fcf": 102622643000.0,
         "dividends_paid": 0.0
       }
-    ],
-    "source": "yahoo",
-    "shares_outstanding": 1000000000.0,
-    "currency": "CLP"
+    ]
   },
   "history": [
     {
@@ -12828,7 +12827,7 @@
     }
   ],
   "metrics": {
-    "price": 1340.0,
+    "price": 1310.0,
     "price_date": "2026-12-30",
     "shares": 1000000000.0,
     "currency_eeff": "CLP",
@@ -12844,14 +12843,14 @@
     "net_debt_ebitda": 0.1928,
     "eps": 168.950637,
     "bvps": 400.766647,
-    "pe": 7.9313,
-    "pb": 3.3436,
-    "ev_ebitda": 5.524,
-    "market_cap": 1340000000000.0,
+    "pe": 7.7537,
+    "pb": 3.2687,
+    "ev_ebitda": 5.4047,
+    "market_cap": 1310000000000.0,
     "roe": 0.421569,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 40.0,
-    "yield_norm": 0.029851,
+    "yield_norm": 0.030534,
     "payout": 0.443917,
     "fcf_cover": 3.2203,
     "fcf_positive_years": 4,
@@ -12932,7 +12931,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 34540.0,
+      "median_volume_20d": 38900.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -12989,13 +12988,13 @@
         "name": "Rentabilidad",
         "group": "price",
         "status": "fail",
-        "detail": "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%."
+        "detail": "Rentabilidad normalizada de 3.1%: el mínimo de precio es 6%."
       },
       {
         "name": "P/U",
         "group": "price",
         "status": "pass",
-        "detail": "P/U de 7.9x."
+        "detail": "P/U de 7.8x."
       },
       {
         "name": "Precio máximo",
@@ -13009,12 +13008,12 @@
       "Falta utilidad sin resultado del encaje; no se imputa un valor.",
       "Falta dividendo cubierto por utilidad de comisiones; no se imputa un valor.",
       "El dividendo real (ajustado por UF) cayó -6.0% anual entre 2016 y 2026.",
-      "Rentabilidad normalizada de 3.0%: el mínimo de precio es 6%.",
+      "Rentabilidad normalizada de 3.1%: el mínimo de precio es 6%.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
       "Payout de 44%, dentro de 40–80%.",
-      "P/U de 7.9x."
+      "P/U de 7.8x."
     ],
     "reasons_casi": [],
     "missing": [
@@ -13030,13 +13029,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": -0.015997,
     "dps_in_30y": 24.6577,
-    "yield_on_cost_30y": 0.018401,
+    "yield_on_cost_30y": 0.018823,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:32:15+00:00",
+  "updated_at": "2026-12-30T17:32:51+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-10-16",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

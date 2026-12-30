@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 26918.0,
+    "last_close": 26800.0,
     "last_date": "2026-12-30",
     "first_date": "2012-07-20",
     "n": 3592,
-    "change_1d": 0.01754,
+    "change_1d": 0.013079,
     "dates": [
       "2012-07-20",
       "2012-07-23",
@@ -7199,7 +7199,7 @@
       26454.0,
       26454.0,
       26454.0,
-      26918.0
+      26800.0
     ],
     "volume": [
       41599578,
@@ -10793,7 +10793,7 @@
       0,
       0,
       0,
-      5794
+      14078
     ]
   },
   "dividends": {
@@ -12184,9 +12184,9 @@
     }
   ],
   "metrics": {
-    "price": 26918.0,
+    "price": 26800.0,
     "price_date": "2026-12-30",
-    "shares": null,
+    "shares": 98000200.0,
     "currency_eeff": "CLP",
     "fx_used": null,
     "revenue": 1606214270000.0,
@@ -12198,18 +12198,18 @@
     "cash": 195701207000.0,
     "net_debt": null,
     "net_debt_ebitda": null,
-    "eps": null,
-    "bvps": null,
-    "pe": null,
-    "pb": null,
+    "eps": 2856.69444552154,
+    "bvps": 12850.969151083365,
+    "pe": 9.3815,
+    "pb": 2.0854,
     "ev_ebitda": null,
-    "market_cap": null,
+    "market_cap": 2626405360000.0,
     "roe": 0.222294,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 600.0,
-    "yield_norm": 0.02229,
-    "payout": null,
-    "fcf_cover": null,
+    "yield_norm": 0.022388,
+    "payout": 0.210033,
+    "fcf_cover": 4.723,
     "fcf_positive_years": 3,
     "fcf_observed_years": 5,
     "fcf_years": [
@@ -12322,10 +12322,8 @@
       {
         "name": "Cobertura con flujo libre",
         "group": "quality",
-        "status": "fail",
-        "detail": "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "status": "pass",
+        "detail": "El flujo libre cubre 4.72 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -12337,9 +12335,7 @@
         "name": "Payout",
         "group": "quality",
         "status": "fail",
-        "detail": "Falta payout; no se imputa un valor.",
-        "exempted": null,
-        "substitute": null
+        "detail": "Payout de 21%: se busca un rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -12356,8 +12352,8 @@
       {
         "name": "P/U",
         "group": "price",
-        "status": "fail",
-        "detail": "Falta P/U o la utilidad no es positiva."
+        "status": "pass",
+        "detail": "P/U de 9.4x."
       },
       {
         "name": "Precio máximo",
@@ -12369,22 +12365,20 @@
     "reasons_fail": [
       "Falta deuda neta / patrimonio; no se imputa un valor.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
-      "Falta cobertura del dividendo con flujo libre; no se imputa un valor.",
-      "Falta payout; no se imputa un valor.",
+      "Payout de 21%: se busca un rango 40–80%.",
       "Rentabilidad normalizada de 2.2%: el mínimo de precio es 6%.",
-      "Falta P/U o la utilidad no es positiva.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "ROE de 22.2%."
+      "El flujo libre cubre 4.72 veces el dividendo.",
+      "ROE de 22.2%.",
+      "P/U de 9.4x."
     ],
     "reasons_casi": [
       "Casi: el dividendo real cayó -1.0% anual entre 2016 y 2026. El mínimo es no perder poder de compra."
     ],
     "missing": [
-      "deuda neta / patrimonio",
-      "cobertura del dividendo con flujo libre",
-      "payout"
+      "deuda neta / patrimonio"
     ],
     "sentence": "Inversiones La Construcción no calza hoy: Falta deuda neta / patrimonio; no se imputa un valor."
   },
@@ -12395,13 +12389,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.036656,
     "dps_in_30y": 1766.8156,
-    "yield_on_cost_30y": 0.065637,
+    "yield_on_cost_30y": 0.065926,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:33:43+00:00",
+  "updated_at": "2026-12-30T17:32:56+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-22",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

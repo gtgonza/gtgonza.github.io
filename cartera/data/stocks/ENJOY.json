@@ -13175,7 +13175,7 @@
   "metrics": {
     "price": 0.06,
     "price_date": "2026-12-29",
-    "shares": null,
+    "shares": 52338864527.0,
     "currency_eeff": "CLP",
     "fx_used": null,
     "revenue": 49051897000.0,
@@ -13187,12 +13187,12 @@
     "cash": 3024003000.0,
     "net_debt": 368265874000.0,
     "net_debt_ebitda": 6.4483,
-    "eps": null,
-    "bvps": null,
-    "pe": null,
+    "eps": 0.5678012939059724,
+    "bvps": -2.3832225847324793,
+    "pe": 0.1057,
     "pb": null,
-    "ev_ebitda": null,
-    "market_cap": null,
+    "ev_ebitda": 6.5032,
+    "market_cap": 3140331871.62,
     "roe": -0.238249,
     "last_eeff_date": "2026-09-30",
     "dps_norm": null,
@@ -13328,8 +13328,8 @@
       {
         "name": "P/U",
         "group": "price",
-        "status": "fail",
-        "detail": "Falta P/U o la utilidad no es positiva."
+        "status": "pass",
+        "detail": "P/U de 0.1x."
       },
       {
         "name": "Precio máximo",
@@ -13344,10 +13344,11 @@
       "Falta payout; no se imputa un valor.",
       "Historia de dividendos demasiado corta para un horizonte de 30 años.",
       "No hay dividendo normalizado para medir la renta de hoy.",
-      "Falta P/U o la utilidad no es positiva.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
-    "reasons_pass": [],
+    "reasons_pass": [
+      "P/U de 0.1x."
+    ],
     "reasons_casi": [],
     "missing": [
       "payout",
@@ -13360,10 +13361,10 @@
     "nota": "Sin nota particular cargada. Revise hechos esenciales, deuda y sostenibilidad del dividendo antes de comprar."
   },
   "yield_on_cost": null,
-  "updated_at": "2026-12-30T16:10:09+00:00",
+  "updated_at": "2026-12-30T17:35:57+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2016-05-23",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

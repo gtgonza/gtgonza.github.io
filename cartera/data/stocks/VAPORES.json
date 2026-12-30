@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      5015898
+      5043687
     ]
   },
   "dividends": {
@@ -13197,62 +13197,62 @@
     "price_date": "2026-12-30",
     "shares": 51319876188.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
+    "fx_used": 1022.549988,
     "revenue": null,
-    "ebitda": -14078666894.064,
-    "net_income": 218916900694.906,
-    "equity": 7201342904990.268,
-    "fcf": 327447149383.078,
-    "debt": 1125964602.736,
-    "cash": 332957800960.702,
-    "net_debt": -331831836357.966,
+    "ebitda": -14013025035.552,
+    "net_income": 217896199492.908,
+    "equity": 7167766605783.624,
+    "fcf": 325920425325.204,
+    "debt": 1120714786.848,
+    "cash": 331405383460.836,
+    "net_debt": -330284668673.988,
     "net_debt_ebitda": null,
-    "eps": 4.265733219872709,
-    "bvps": 140.32268664502624,
-    "pe": 11.3697,
-    "pb": 0.3456,
+    "eps": 4.24584421627771,
+    "bvps": 139.66843137980223,
+    "pe": 11.4229,
+    "pb": 0.3473,
     "ev_ebitda": null,
     "market_cap": 2489013995118.0,
     "roe": 0.030399,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 6.705327,
     "yield_norm": 0.138254,
-    "payout": 2.756601,
-    "fcf_cover": 0.9516,
+    "payout": 2.769514,
+    "fcf_cover": 0.9471,
     "fcf_positive_years": 1,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": -19552334232.912,
+        "fcf": -19461171371.616,
         "positive": false
       },
       {
         "year": 2022,
-        "fcf": -31846511606.034,
+        "fcf": -31698027078.012,
         "positive": false
       },
       {
         "year": 2023,
-        "fcf": -728385063233.966,
+        "fcf": -724988964041.988,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": -404338409138.348,
+        "fcf": -402453179177.06396,
         "positive": false
       },
       {
         "year": 2025,
-        "fcf": 327447149383.078,
+        "fcf": 325920425325.204,
         "positive": true
       }
     ],
-    "assets": 7278129376069.006,
-    "operating_income": -14677606094.242,
+    "assets": 7244195059536.708,
+    "operating_income": -14609171678.556,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 610750527767.102,
+    "dividends_paid": 607902900216.036,
     "earnings_cover": 0.3584,
     "commission_cover": null,
     "debt_equity": 0.0002,
@@ -13264,27 +13264,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 3297840396037.382,
+        "net_income": 3282464197829.076,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 5715306944910.894,
+        "net_income": 5688659296191.492,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 265155417884.634,
+        "net_income": 263919129352.81198,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": 398962339096.27,
+        "net_income": 397102175089.86,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 218916900694.906,
+        "net_income": 217896199492.908,
         "positive": true
       }
     ],
@@ -13344,7 +13344,7 @@
         "name": "Payout",
         "group": "quality",
         "status": "fail",
-        "detail": "Payout de 276%: se busca un rango 40–80%."
+        "detail": "Payout de 277%: se busca un rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13376,7 +13376,7 @@
       "Flujo libre positivo en 1 de 5 años; se piden al menos 4.",
       "El flujo libre cubre 0.95 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 3.0%: el mínimo es 15%.",
-      "Payout de 276%: se busca un rango 40–80%.",
+      "Payout de 277%: se busca un rango 40–80%.",
       "El dividendo real (ajustado por UF) cayó -3.1% anual entre 2011 y 2026.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
@@ -13400,10 +13400,10 @@
     "yield_on_cost_30y": 0.187662,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:46:02+00:00",
+  "updated_at": "2026-12-30T17:38:47+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-15",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      7832
+      12652
     ]
   },
   "dividends": {
@@ -12372,6 +12372,8 @@
     }
   },
   "financials": {
+    "source": "yahoo",
+    "currency": "CLP",
     "annual": [
       {
         "period_end": "2021-12-31",
@@ -12699,10 +12701,7 @@
         "fcf": null,
         "dividends_paid": null
       }
-    ],
-    "source": "yahoo",
-    "shares_outstanding": 220569255.0,
-    "currency": "CLP"
+    ]
   },
   "history": [
     {
@@ -12886,7 +12885,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 10640.0,
+      "median_volume_20d": 12652.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -12971,10 +12970,10 @@
     "yield_on_cost_30y": 0.630556,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:37:15+00:00",
+  "updated_at": "2026-12-30T17:33:12+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-23",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

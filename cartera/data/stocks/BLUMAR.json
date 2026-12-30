@@ -5,14 +5,14 @@
   "kind": "operating",
   "eligible": true,
   "duplicate_group": null,
-  "last_price_date": "2026-12-29",
+  "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 402.0,
-    "last_date": "2026-12-29",
+    "last_close": 392.25,
+    "last_date": "2026-12-30",
     "first_date": "2010-12-16",
-    "n": 3993,
-    "change_1d": 0.0,
+    "n": 3994,
+    "change_1d": -0.024254,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -4006,7 +4006,8 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "close": [
       350.0,
@@ -8001,7 +8002,8 @@
       402.0,
       402.0,
       402.0,
-      402.0
+      402.0,
+      392.25
     ],
     "volume": [
       561326,
@@ -11996,7 +11998,8 @@
       0,
       0,
       0,
-      0
+      0,
+      50000
     ]
   },
   "dividends": {
@@ -13268,66 +13271,66 @@
     }
   ],
   "metrics": {
-    "price": 402.0,
-    "price_date": "2026-12-29",
+    "price": 392.25,
+    "price_date": "2026-12-30",
     "shares": 0.1617,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 732302310524.324,
-    "ebitda": 72052488515.41,
-    "net_income": 18610263484.09,
-    "equity": 480950232422.866,
-    "fcf": 5291828164.866,
-    "debt": 294737672205.604,
-    "cash": 35742184757.106,
-    "net_debt": 258995487448.498,
+    "fx_used": 1022.549988,
+    "revenue": 728887947146.2319,
+    "ebitda": 71716543408.38,
+    "net_income": 18523493032.62,
+    "equity": 478707799432.188,
+    "fcf": 5267154988.188,
+    "debt": 293363456257.272,
+    "cash": 35575536632.508,
+    "net_debt": 257787919624.76398,
     "net_debt_ebitda": 3.5945,
-    "eps": 115091301695.05257,
-    "bvps": 2974336625991.75,
+    "eps": 114554687894.9907,
+    "bvps": 2960468765814.397,
     "pe": 0.0,
     "pb": 0.0,
     "ev_ebitda": 3.5945,
-    "market_cap": 65.0034,
+    "market_cap": 63.426825,
     "roe": 0.038695,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 3.869267,
-    "yield_norm": 0.009625,
+    "yield_norm": 0.009864,
     "payout": 0.0,
-    "fcf_cover": 8457987016.3123,
+    "fcf_cover": 8418551607.3209,
     "fcf_positive_years": 2,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": -17786336831.358,
+        "fcf": -17703407942.244,
         "positive": false
       },
       {
         "year": 2022,
-        "fcf": 59377168014.902,
+        "fcf": 59100321656.436,
         "positive": true
       },
       {
         "year": 2023,
-        "fcf": -3635756139.674,
+        "fcf": -3618804407.532,
         "positive": false
       },
       {
         "year": 2024,
-        "fcf": -6168149155.864,
+        "fcf": -6139390127.952,
         "positive": false
       },
       {
         "year": 2025,
-        "fcf": 5291828164.866,
+        "fcf": 5267154988.188,
         "positive": true
       }
     ],
-    "assets": 1042542542816.868,
-    "operating_income": 40939497645.1,
+    "assets": 1037681682722.424,
+    "operating_income": 40748617021.8,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
-    "dividends_paid": 4387768994.786,
+    "dividends_paid": 4367310998.748,
     "earnings_cover": 4.2414,
     "commission_cover": null,
     "debt_equity": 0.6128,
@@ -13339,27 +13342,27 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 49968788606.274,
+        "net_income": 49735808866.332,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 65257661980.286,
+        "net_income": 64953397787.748,
         "positive": true
       },
       {
         "year": 2023,
-        "net_income": 13505411193.036,
+        "net_income": 13442442142.248,
         "positive": true
       },
       {
         "year": 2024,
-        "net_income": 18361647212.318,
+        "net_income": 18276035935.524,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 18610263484.09,
+        "net_income": 18523493032.62,
         "positive": true
       }
     ],
@@ -13372,7 +13375,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 25389.0,
+      "median_volume_20d": 34535.0,
       "sessions_with_volume_20d": 10,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -13405,7 +13408,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "pass",
-        "detail": "El flujo libre cubre 8457987016.31 veces el dividendo."
+        "detail": "El flujo libre cubre 8418551607.32 veces el dividendo."
       },
       {
         "name": "ROE",
@@ -13453,7 +13456,7 @@
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
     ],
     "reasons_pass": [
-      "El flujo libre cubre 8457987016.31 veces el dividendo.",
+      "El flujo libre cubre 8418551607.32 veces el dividendo.",
       "Dividendo real 140.1% anual y nominal 151.3% entre 2016 y 2026.",
       "P/U de 0.0x."
     ],
@@ -13468,13 +13471,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 1.513433,
     "dps_in_30y": 3941377965594.8066,
-    "yield_on_cost_30y": 9804422799.987082,
+    "yield_on_cost_30y": 10048127382.013529,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:48:51+00:00",
+  "updated_at": "2026-12-30T17:34:27+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-13",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

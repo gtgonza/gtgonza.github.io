@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 6310.0,
+    "last_close": 6302.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": -0.00174,
+    "change_1d": -0.003006,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       6321.0,
       6321.0,
       6321.0,
-      6310.0
+      6302.0
     ],
     "volume": [
       318698,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      212316
+      577720
     ]
   },
   "dividends": {
@@ -13334,43 +13334,43 @@
     }
   ],
   "metrics": {
-    "price": 6310.0,
+    "price": 6302.0,
     "price_date": "2026-12-30",
     "shares": 1299853848.0,
     "currency_eeff": "USD",
-    "fx_used": 1027.339966,
-    "revenue": 30448252599989.633,
-    "ebitda": 2591768129524.97,
-    "net_income": 900824076527.066,
-    "equity": 14709759780497.867,
-    "fcf": -163411777011.858,
-    "debt": 12893730922599.668,
-    "cash": 2529286340132.816,
-    "net_debt": 10364444582466.852,
+    "fx_used": 1022.549988,
+    "revenue": 30306287461944.574,
+    "ebitda": 2579683996976.46,
+    "net_income": 896623979527.788,
+    "equity": 14641175448080.424,
+    "fcf": -162649868741.244,
+    "debt": 12833613834292.824,
+    "cash": 2517493529256.288,
+    "net_debt": 10316120305036.535,
     "net_debt_ebitda": 3.999,
-    "eps": 693.0195097803535,
-    "bvps": 11316.472081173442,
-    "pe": 9.1051,
-    "pb": 0.5576,
-    "ev_ebitda": 7.1637,
-    "market_cap": 8202077780880.0,
+    "eps": 689.788302667538,
+    "bvps": 11263.708970518372,
+    "pe": 9.1361,
+    "pb": 0.5595,
+    "ev_ebitda": 7.1744,
+    "market_cap": 8191678950096.0,
     "roe": 0.06124,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 112.29532,
-    "yield_norm": 0.017796,
-    "payout": 0.358333,
-    "fcf_cover": -1.1195,
+    "yield_norm": 0.017819,
+    "payout": 0.360011,
+    "fcf_cover": -1.1143,
     "fcf_positive_years": 3,
     "fcf_observed_years": 5,
     "fcf_years": [
       {
         "year": 2021,
-        "fcf": 169202892400.2,
+        "fcf": 168413983023.6,
         "positive": true
       },
       {
         "year": 2022,
-        "fcf": -526904176442.012,
+        "fcf": -524447482945.416,
         "positive": false
       },
       {
@@ -13380,17 +13380,17 @@
       },
       {
         "year": 2024,
-        "fcf": 854725277572.714,
+        "fcf": 850740116466.252,
         "positive": true
       },
       {
         "year": 2025,
-        "fcf": -163411777011.858,
+        "fcf": -162649868741.244,
         "positive": false
       }
     ],
-    "assets": 34117701381188.566,
-    "operating_income": 1493837579781.178,
+    "assets": 33958627418883.023,
+    "operating_income": 1486872554201.004,
     "earnings_ex_encaje": null,
     "commission_earnings": null,
     "dividends_paid": null,
@@ -13405,12 +13405,12 @@
     "income_years": [
       {
         "year": 2021,
-        "net_income": 1829641112447.7,
+        "net_income": 1821110401128.5999,
         "positive": true
       },
       {
         "year": 2022,
-        "net_income": 1506227299771.138,
+        "net_income": 1499204507056.284,
         "positive": true
       },
       {
@@ -13420,12 +13420,12 @@
       },
       {
         "year": 2024,
-        "net_income": 1141538049280.594,
+        "net_income": 1136215622116.092,
         "positive": true
       },
       {
         "year": 2025,
-        "net_income": 900824076527.066,
+        "net_income": 896623979527.788,
         "positive": true
       }
     ],
@@ -13471,7 +13471,7 @@
         "name": "Cobertura con flujo libre",
         "group": "quality",
         "status": "fail",
-        "detail": "El flujo libre cubre -1.12 veces el dividendo; se pide al menos 1.2x."
+        "detail": "El flujo libre cubre -1.11 veces el dividendo; se pide al menos 1.2x."
       },
       {
         "name": "ROE",
@@ -13482,8 +13482,8 @@
       {
         "name": "Payout",
         "group": "quality",
-        "status": "fail",
-        "detail": "Payout de 36%: se busca un rango 40–80%."
+        "status": "casi",
+        "detail": "Casi: payout de 36%, apenas fuera del rango 40–80%."
       },
       {
         "name": "Crecimiento del dividendo",
@@ -13513,9 +13513,8 @@
     "reasons_fail": [
       "Deuda neta / EBITDA de 4.00x: el máximo es 2.0x.",
       "Flujo libre positivo en 3 de 5 años; se piden al menos 4.",
-      "El flujo libre cubre -1.12 veces el dividendo; se pide al menos 1.2x.",
+      "El flujo libre cubre -1.11 veces el dividendo; se pide al menos 1.2x.",
       "ROE de 6.1%: el mínimo es 15%.",
-      "Payout de 36%: se busca un rango 40–80%.",
       "El dividendo real (ajustado por UF) cayó -7.3% anual entre 2016 y 2026.",
       "Rentabilidad normalizada de 1.8%: el mínimo de precio es 6%.",
       "No hay precio máximo de compra porque la calidad no alcanza o falta el dividendo."
@@ -13523,7 +13522,9 @@
     "reasons_pass": [
       "P/U de 9.1x."
     ],
-    "reasons_casi": [],
+    "reasons_casi": [
+      "Casi: payout de 36%, apenas fuera del rango 40–80%."
+    ],
     "missing": [],
     "sentence": "Empresas Copec no calza hoy: Deuda neta / EBITDA de 4.00x: el máximo es 2.0x."
   },
@@ -13534,13 +13535,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": -0.029457,
     "dps_in_30y": 45.7936,
-    "yield_on_cost_30y": 0.007257,
+    "yield_on_cost_30y": 0.007267,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T15:39:48+00:00",
+  "updated_at": "2026-12-30T17:33:21+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-08",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

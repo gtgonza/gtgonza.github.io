@@ -12264,6 +12264,8 @@
     }
   },
   "financials": {
+    "source": "yahoo",
+    "currency": "CLP",
     "annual": [
       {
         "period_end": "2021-12-31",
@@ -12591,10 +12593,7 @@
         "fcf": null,
         "dividends_paid": null
       }
-    ],
-    "source": "yahoo",
-    "shares_outstanding": 188446126794.0,
-    "currency": "CLP"
+    ]
   },
   "history": [
     {
@@ -12885,10 +12884,10 @@
     "yield_on_cost_30y": 0.265347,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:47:22+00:00",
+  "updated_at": "2026-12-30T17:38:56+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-04-30",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

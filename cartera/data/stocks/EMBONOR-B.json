@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 1814.9,
+    "last_close": 1820.0,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": 0.027806,
+    "change_1d": 0.030694,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       1765.8,
       1765.8,
       1765.8,
-      1814.9
+      1820.0
     ],
     "volume": [
       0,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      5244
+      36508
     ]
   },
   "dividends": {
@@ -13346,7 +13346,7 @@
     }
   ],
   "metrics": {
-    "price": 1814.9,
+    "price": 1820.0,
     "price_date": "2026-12-30",
     "shares": 510853230.0,
     "currency_eeff": "CLP",
@@ -13362,14 +13362,14 @@
     "net_debt_ebitda": 1.3515,
     "eps": 117.45550086861543,
     "bvps": 1169.9737143680193,
-    "pe": 15.4518,
-    "pb": 1.5512,
-    "ev_ebitda": 6.5981,
-    "market_cap": 927147527127.0,
+    "pe": 15.4952,
+    "pb": 1.5556,
+    "ev_ebitda": 6.6129,
+    "market_cap": 929752878600.0,
     "roe": 0.100392,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 66.0,
-    "yield_norm": 0.036366,
+    "yield_norm": 0.036264,
     "payout": 0.561915,
     "fcf_cover": 2.0321,
     "fcf_positive_years": 5,
@@ -13450,7 +13450,7 @@
       "span": 10
     },
     "liquidity": {
-      "median_volume_20d": 16237.0,
+      "median_volume_20d": 16493.0,
       "sessions_with_volume_20d": 13,
       "note": "La liquidez se muestra solo como información; no entra al filtro."
     },
@@ -13546,13 +13546,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.111667,
     "dps_in_30y": 1580.4667,
-    "yield_on_cost_30y": 0.870829,
+    "yield_on_cost_30y": 0.868388,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:04:07+00:00",
+  "updated_at": "2026-12-30T17:35:37+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-11-16",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

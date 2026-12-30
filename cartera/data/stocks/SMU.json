@@ -7424,7 +7424,7 @@
       0,
       0,
       0,
-      8151565
+      12251644
     ]
   },
   "dividends": {
@@ -8909,10 +8909,10 @@
     "yield_on_cost_30y": 0.016213,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:40:31+00:00",
+  "updated_at": "2026-12-30T17:38:28+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-08-28",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

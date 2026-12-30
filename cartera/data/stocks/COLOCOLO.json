@@ -1257,10 +1257,10 @@
     "nota": "Sin nota particular cargada. Revise hechos esenciales, deuda y sostenibilidad del dividendo antes de comprar."
   },
   "yield_on_cost": null,
-  "updated_at": "2026-12-30T15:58:13+00:00",
+  "updated_at": "2026-12-30T17:35:14+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": null,
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }

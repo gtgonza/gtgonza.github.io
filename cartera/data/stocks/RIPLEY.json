@@ -8,11 +8,11 @@
   "last_price_date": "2026-12-30",
   "last_eeff_date": "2026-09-30",
   "prices": {
-    "last_close": 415.0,
+    "last_close": 414.5,
     "last_date": "2026-12-30",
     "first_date": "2010-12-16",
     "n": 3994,
-    "change_1d": -0.018913,
+    "change_1d": -0.020095,
     "dates": [
       "2010-12-16",
       "2010-12-17",
@@ -8003,7 +8003,7 @@
       423.0,
       423.0,
       423.0,
-      415.0
+      414.5
     ],
     "volume": [
       7620788,
@@ -11999,7 +11999,7 @@
       0,
       0,
       0,
-      48071
+      1456176
     ]
   },
   "dividends": {
@@ -13269,7 +13269,7 @@
     }
   ],
   "metrics": {
-    "price": 415.0,
+    "price": 414.5,
     "price_date": "2026-12-30",
     "shares": 1936052298.0,
     "currency_eeff": "CLP",
@@ -13285,14 +13285,14 @@
     "net_debt_ebitda": 1.0178,
     "eps": 61.57117301177367,
     "bvps": 597.4713158290933,
-    "pe": 6.7402,
-    "pb": 0.6946,
-    "ev_ebitda": 4.4978,
-    "market_cap": 803461703670.0,
+    "pe": 6.732,
+    "pb": 0.6938,
+    "ev_ebitda": 4.4936,
+    "market_cap": 802493677521.0,
     "roe": 0.103053,
     "last_eeff_date": "2026-09-30",
     "dps_norm": 9.695668,
-    "yield_norm": 0.023363,
+    "yield_norm": 0.023391,
     "payout": 0.101509,
     "fcf_cover": 7.748,
     "fcf_positive_years": 4,
@@ -13469,13 +13469,13 @@
   "yield_on_cost": {
     "assumed_nominal_cagr": 0.012337,
     "dps_in_30y": 14.0065,
-    "yield_on_cost_30y": 0.033751,
+    "yield_on_cost_30y": 0.033791,
     "note": "Ilustración mecánica: supone que el crecimiento nominal histórico se mantiene 30 años. No es una proyección."
   },
-  "updated_at": "2026-12-30T16:35:26+00:00",
+  "updated_at": "2026-12-30T17:38:11+00:00",
   "cache": {
     "last_eeff_date": "2026-09-30",
     "last_dividend_date": "2026-05-22",
-    "fundamentals_refreshed": true
+    "fundamentals_refreshed": false
   }
 }
