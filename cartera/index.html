@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cartera — Gonzalo González Melo</title>
+<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <a href="../index.html" class="mark">GGM</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../cv.html">Resume</a>
+      <a href="../research.html">Research</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="./" aria-current="page">Cartera</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+  <div class="rule"></div>
+  <main id="app">
+    <nav class="tabs" aria-label="Cartera">
+      <a href="./" aria-current="page">Filtro</a>
+      <a href="portafolio.html">Mi portafolio</a>
+    </nav>
+    <p class="label">Cartera de dividendos</p>
+    <h1>Comprar para <em>30 años</em>.</h1>
+    <p class="lead">Esta página busca empresas chilenas cuyo dividendo pueda crecer y sostenerse. No hay señales de venta: o hay un precio de entrada, o se espera, o la empresa no calza.</p>
+    <p class="meta" id="updated">Cargando última actualización…</p>
+    <p class="disclaimer">Herramienta de análisis, no es consejo de inversión. Los filtros y el precio máximo se pueden editar en <code>cartera/config.json</code>.</p>
+    <div id="content"></div>
+  </main>
+  <footer class="colophon">
+    <div class="who">
+      <img src="../foto_gg.png" alt="Gonzalo González Melo">
+      <div>
+        <div class="nm">Gonzalo González Melo</div>
+        <div class="sub">Applied economist · Santiago</div>
+      </div>
+    </div>
+    <div class="clock"><span class="pulse"></span><span id="clock">Santiago · --:--:--</span></div>
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,926 @@
+{
+  "updated_at": "2026-12-30T16:55:48+00:00",
+  "updated_at_santiago": "2026-12-30 13:55",
+  "mode": "full",
+  "n_stocks": 97,
+  "n_comprar": 1,
+  "n_seguimiento": 0,
+  "n_no_calza": 96,
+  "run_stats": {
+    "prices": 97,
+    "new_eeff": 96,
+    "new_div": 86,
+    "cached": 0
+  },
+  "filters": {
+    "min_yield": 0.06,
+    "max_net_debt_ebitda": 2.0,
+    "discard_net_debt_ebitda": 4.0,
+    "min_roe": 0.15,
+    "max_pe": 12.0,
+    "min_fcf_positive_years": 4,
+    "fcf_lookback_years": 5,
+    "min_fcf_dividend_cover": 1.2,
+    "min_payout": 0.4,
+    "max_payout": 0.8,
+    "min_dividend_years": 5,
+    "require_non_negative_real_cagr": true,
+    "required_yield": 0.07,
+    "extra_margin": 0.15
+  },
+  "portfolio_limits": {
+    "max_weight_company": 0.1,
+    "max_weight_illiquid": 0.05,
+    "max_weight_sector": 0.2
+  },
+  "pipeline": [
+    "Cada día hábil, después del cierre, se bajan precios.",
+    "Se revisa si la CMF publicó EEFF nuevos o si hubo dividendos nuevos.",
+    "Solo esas empresas reextraen fundamentos y recalculan ROE, deuda, FCF, cobertura, payout, dividendo normalizado, precio máximo y filtro.",
+    "Para todas se recalculan renta, P/U, P/B, EV/EBITDA, precio versus máximo y el veredicto COMPRAR / En seguimiento / No calza.",
+    "El repositorio solo se actualiza si algo cambió."
+  ],
+  "sources": {
+    "prices": "Yahoo Finance, tickers .SN",
+    "dividends": "Yahoo Finance; pagos atípicos se marcan como eventuales o sospechosos",
+    "eeff": "CMF XBRL cuando existe; Yahoo Finance como respaldo, sobre todo bancos",
+    "uf": "mindicador.cl",
+    "fx": "Yahoo Finance USDCLP=X"
+  },
+  "coverage": [
+    {
+      "ticker": "AAISA",
+      "price_n": 1122,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "AFPCAPITAL",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "COMPRAR"
+    },
+    {
+      "ticker": "AGUAS-A",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ALMENDRAL",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ANDINA-A",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ANDINA-B",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ANTARCHILE",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "AZULAZUL",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BANVIDA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BCI",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BESALCO",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BICE",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BLUMAR",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "BSANTANDER",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CAMANCHACA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CAP",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CAROZZI",
+      "price_n": 3769,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CCU",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CEMENTOS",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 0,
+      "eeff_last": null,
+      "eeff_source": null,
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CENCOMALLS",
+      "price_n": 1868,
+      "price_last": "2026-12-30",
+      "eeff_annual": 7,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CENCOSUD",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CGE",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 10,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CHILE",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CMPC",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "COLBUN",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "COLOCOLO",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CONCHATORO",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "COPEC",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 13,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "COPEVAL",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CRISTALES",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "CUPRUM",
+      "price_n": 2985,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "DUNCANFOX",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ECL",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "EDELMAG",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 11,
+      "eeff_last": "2022-12-31",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "EDELPA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ELECMETAL",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "EMBONOR-B",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "EMILIANA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENAEX",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENELAM",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENELCHILE",
+      "price_n": 2659,
+      "price_last": "2026-12-30",
+      "eeff_annual": 10,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENELDXCH",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENELGXCH",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENJOY",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ENTEL",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "FALABELLA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "FORUS",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "FROWARD",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "GASCO",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "GASCOINV",
+      "price_n": 1351,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "HABITAT",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "HITES",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "IAM",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "IANSA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ILC",
+      "price_n": 3592,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "INDISA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "INGEVEC",
+      "price_n": 3673,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "INVERCAP",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ITAUCL",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "LASCONDES",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "LIPIGAS",
+      "price_n": 2510,
+      "price_last": "2026-12-30",
+      "eeff_annual": 12,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "LTM",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MALLPLAZA",
+      "price_n": 2095,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MANQUEHUE",
+      "price_n": 1975,
+      "price_last": "2026-12-30",
+      "eeff_annual": 4,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MASISA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 13,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MINERA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MOLYMET",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "MULTI X",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "NAVIERA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "NUTRAVALOR",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ORO BLANCO",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "OXIQUIM",
+      "price_n": 2940,
+      "price_last": "2026-12-29",
+      "eeff_annual": 11,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PAMPA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PARAUCO",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PAZ",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PEHUENCHE",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PLANVITAL",
+      "price_n": 3658,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "POLPAICO",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PROVIDA",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "PUCOBRE",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 4,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "QUINENCO",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "RIPLEY",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SALFACORP",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SALMOCAM",
+      "price_n": 2214,
+      "price_last": "2026-12-29",
+      "eeff_annual": 9,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SECURITY",
+      "price_n": 0,
+      "price_last": null,
+      "eeff_annual": 13,
+      "eeff_last": "2025-06-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SK",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SMSAAM",
+      "price_n": 3687,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SMU",
+      "price_n": 2469,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SOCOVESA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SONDA",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SOQUICOM",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "SQM-B",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "TRICOT",
+      "price_n": 2330,
+      "price_last": "2026-12-30",
+      "eeff_annual": 9,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "VAPORES",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "VSPT",
+      "price_n": 3993,
+      "price_last": "2026-12-29",
+      "eeff_annual": 14,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "cmf_xbrl",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "WATTS",
+      "price_n": 3126,
+      "price_last": "2026-12-29",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    },
+    {
+      "ticker": "ZOFRI",
+      "price_n": 3994,
+      "price_last": "2026-12-30",
+      "eeff_annual": 5,
+      "eeff_last": "2026-09-30",
+      "eeff_source": "yahoo",
+      "verdict": "No calza"
+    }
+  ],
+  "disclaimer": "Herramienta de análisis, no es consejo de inversión."
+}
